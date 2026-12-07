@@ -17,7 +17,9 @@ export default function Contact() {
         <ContactFormSection data={sections.ContactFormSection.variants.RealEstateContactForm1} />
         <ContactInfoSection contact={contact} />
       </PageBody>
-      <MapSection contact={contact} settings={sections.MapSettings.variants.MapSection} cta={sections.CtaBanner.variants.CtaBanner} />
+      <div className="pb-[var(--section-padding)]">
+        <MapSection contact={contact} settings={sections.MapSettings.variants.MapSection} cta={sections.CtaBanner.variants.CtaBanner} />
+      </div>
     </>
   );
 }

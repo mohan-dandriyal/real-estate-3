@@ -5,6 +5,6 @@ export const editorialGrid = "grid items-start gap-6 lg:grid-cols-[minmax(0,2.4f
 export const splitGrid = "grid items-stretch gap-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.45fr)] lg:gap-5";
 
 export default function PageBody({ children, className = "" }: { children: ReactNode; className?: string }) {
-  return <section className="bg-bg-light py-10 lg:py-20"><div className={`${shell} ${className}`}>{children}</div></section>;
+  return <section className="bg-bg-light section-space"><div className={`${shell} ${className}`}>{children}</div></section>;
 }
 

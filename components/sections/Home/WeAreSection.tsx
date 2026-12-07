@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
+import CountUp from "@/components/common/CountUp";
 import type { HomeWeAreData } from "@/type/section";
 import { heading, kicker, shell } from "./HomeStyles";
 import { Reveal } from "./HomeMotion";
@@ -14,7 +15,7 @@ export default function WeAreSection({ data: { weAre, stats } }: { data: HomeWeA
 
   return (
     <section className="border-b border-border bg-bg-alt">
-      <div className={`${shell} grid gap-6 py-10 lg:grid-cols-[1.15fr_1fr] lg:items-center lg:gap-12 lg:py-14`}>
+      <div className={`${shell} section-space grid gap-6 lg:grid-cols-[1.15fr_1fr] lg:items-center lg:gap-12`}>
         <Reveal>
           <p className={kicker}>{weAre.tagline}</p>
           <h2 className={`${heading} mt-3 !text-[clamp(2.2rem,4vw,4.1rem)]`}>{weAre.title}</h2>
@@ -25,7 +26,7 @@ export default function WeAreSection({ data: { weAre, stats } }: { data: HomeWeA
           {metrics.map(([label, value], index) => (
             <Reveal key={label} delay={index * .06} className="flex flex-col-reverse gap-1 bg-bg-alt p-4 sm:p-5">
               <dt className="text-[.65rem] font-bold uppercase tracking-widest text-text-light sm:text-xs">{label}</dt>
-              <dd className="font-heading text-[clamp(2.1rem,4.4vw,4.4rem)] font-bold leading-none tracking-[-.08em] text-accent">{value}</dd>
+              <dd className="font-heading text-[clamp(2.1rem,4.4vw,4.4rem)] font-bold leading-none tracking-[-.08em] text-accent"><CountUp value={value} /></dd>
             </Reveal>
           ))}
         </dl>

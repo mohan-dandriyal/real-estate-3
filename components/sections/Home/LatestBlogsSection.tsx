@@ -6,7 +6,7 @@ import { Photo, Reveal } from "./HomeMotion";
 
 export default function LatestBlogsSection({ data }: { data: HomeBlogData }) {
   return (
-    <section className="bg-bg-alt py-12 lg:py-24">
+    <section className="bg-bg-alt section-space">
       <div className={shell}>
         <Reveal className="mb-6 flex flex-wrap items-end justify-between gap-4 border-b border-border pb-5">
           <div><p className={kicker}>{data.subtitle}</p><h2 className={`${heading} mt-3`}>{data.title}</h2></div>

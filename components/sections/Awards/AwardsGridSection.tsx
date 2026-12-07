@@ -6,10 +6,10 @@ export default function AwardsGridSection({ data }: { data: AwardsData }) {
   return (
     <>
       
-      <section className="awards-section bg-bg-light py-12 lg:py-20">
-        <div className="section-container [width:100%] [max-width:1320px] [margin:0_auto] [padding:0_24px] max-[768px]:[padding:0_16px] max-[768px]:[overflow-x:hidden] max-[768px]:[width:100%] max-[768px]:[padding:0_20px]">
+      <section className="awards-section bg-bg-light section-space">
+        <div className="section-container section-shell">
           <div className="awards-header mb-8 border-b border-border pb-7 text-left">
-            <div className="awards-subtitle [color:var(--color-accent)] [font-weight:600] [letter-spacing:0.1em] [margin-bottom:16px] [text-transform:uppercase]">
+            <div className="awards-subtitle section-kicker mb-3">
               {data.ui.subtitle}
             </div>
             <h2 className="awards-title mb-2">

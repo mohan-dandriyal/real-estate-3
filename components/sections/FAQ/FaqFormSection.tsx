@@ -20,7 +20,7 @@ export default function FaqFormSection({ data }: { data: FaqFormData }) {
       
       <div className="w-full-mobile faq-form-wrapper max-[768px]:[width:100%] max-[768px]:[max-width:100%] max-[768px]:[flex:1_1_100%] [flex:0_0_400px]">
         <div className="faq-header [margin-bottom:24px]">
-          <div className="faq-subtitle [color:var(--color-accent)] [font-weight:600] [font-size:0.9rem] [margin-bottom:8px]">
+          <div className="faq-subtitle section-kicker mb-3">
             {data.subtitle}
           </div>
           <h2 className="faq-title [margin-bottom:16px]">
@@ -34,7 +34,7 @@ export default function FaqFormSection({ data }: { data: FaqFormData }) {
 
         <div className="faq-form-box [background-color:var(--color-bg-alt)] [padding:40px] [border-radius:4px]">
           <div className="faq-form-header [text-align:center] [margin-bottom:32px]">
-            <div className="faq-form-subtitle [color:var(--color-accent)] [font-weight:600] [font-size:0.9rem] [margin-bottom:8px]">
+            <div className="faq-form-subtitle section-kicker mb-3 justify-center">
               {data.formSubtitle}
             </div>
             <h3 className="faq-form-title [font-size:1.5rem]">{data.formTitle}</h3>
@@ -67,7 +67,7 @@ export default function FaqFormSection({ data }: { data: FaqFormData }) {
               <svg className="faq-icon faq-icon-top [position:absolute] [right:16px] [color:var(--color-text-light)] [top:16px]" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>
             </div>
             
-            <button type="submit" disabled={isSubmitting} className="btn-primary faq-submit-btn [display:inline-flex] [align-items:center] [justify-content:center] [background-color:var(--color-accent)] [color:#fff] [padding:14px_28px] [border-radius:4px] [font-weight:500] [font-size:0.95rem] [transition:all_0.3s_ease] hover:[background-color:var(--color-accent-hover)] hover:[transform:translateY(-2px)] max-[768px]:[font-size:0.95rem] max-[768px]:[padding:8px_16px] [width:100%] [padding:16px] [margin-top:8px] [opacity:1] disabled:[opacity:0.7]">
+            <button type="submit" disabled={isSubmitting} className="btn-primary faq-submit-btn [display:inline-flex] [align-items:center] [justify-content:center] [background-color:var(--color-accent)] [color:#fff] [padding:14px_28px] [border-radius:4px] [font-weight:500] [font-size:0.95rem] [transition:all_0.3s_ease] hover:[background-color:var(--color-accent-hover)] max-[768px]:[font-size:0.95rem] max-[768px]:[padding:8px_16px] [width:100%] [padding:16px] [margin-top:8px] [opacity:1] disabled:[opacity:0.7]">
               {isSubmitting ? (data.submittingText) : (data.submitButtonText)} <span className="faq-submit-icon [margin-left:8px]">→</span>
             </button>
           </form>

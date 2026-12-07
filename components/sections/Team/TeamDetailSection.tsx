@@ -19,7 +19,7 @@ export default function TeamDetailSection({ member, data }: { member: TeamItem; 
   ];
 
   return (
-    <div className="section-container [width:100%] [max-width:1320px] [margin:0_auto] [padding:0_24px] max-[768px]:[padding:0_16px] max-[768px]:[overflow-x:hidden] max-[768px]:[width:100%] max-[768px]:[padding:0_20px]">
+    <div className="section-container section-shell">
       <div className="team-detail-container grid items-stretch gap-4 lg:grid-cols-[.85fr_1.15fr] lg:gap-7">
         <div className="team-detail-left [flex:0_0_450px]">
           <div className="team-detail-img-wrap [width:100%] [height:550px] [border-radius:4px] [overflow:hidden]">

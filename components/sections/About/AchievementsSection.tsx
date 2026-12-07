@@ -1,4 +1,5 @@
 "use client";
+import CountUp from "@/components/common/CountUp";
 import type { AchievementsData } from '@/type/section';
 import React from 'react';
 import Link from 'next/link';
@@ -7,14 +8,14 @@ export default function AchievementsSection({ data }: { data: AchievementsData }
   return (
     <>
       
-      <section className="[padding:30px_0] [background-color:var(--color-bg-alt)] [position:relative] [z-index:1]" >
-      <div className="section-container [width:100%] [max-width:1320px] [margin:0_auto] [padding:0_24px] max-[768px]:[padding:0_16px] max-[768px]:[overflow-x:hidden] max-[768px]:[width:100%] max-[768px]:[padding:0_20px]">
+      <section className="section-space [background-color:var(--color-bg-alt)] [position:relative] [z-index:1]" >
+      <div className="section-container section-shell">
         <div className="flex-responsive [display:flex] max-[768px]:[flex-direction:column] max-[768px]:[align-items:stretch] max-[768px]:[gap:24px] [display:flex] [background-color:var(--color-surface)] [box-shadow:0px_10px_40px_rgba(0,_0,_0,_0.05)] [overflow:hidden] [position:relative]" >
 
           {/* Left Side (Plain White Background) */}
-          <div className="p-mobile [flex:0_0_42%] [background-color:var(--color-surface)] [padding:80px_40px_80px_60px] [display:flex] [flex-direction:column] [justify-content:center]" >
+          <div className="p-mobile [flex:0_0_42%] [background-color:var(--color-surface)] p-5 sm:p-8 lg:p-12 [display:flex] [flex-direction:column] [justify-content:center]" >
             <div className="[position:relative] [z-index:1]" >
-              <span className="[display:inline-block] [color:var(--color-accent)] [padding:6px_0] [font-weight:600] [font-size:0.95rem] [margin-bottom:20px]" >
+              <span className="section-kicker mb-3" >
                 {data.tagline}
               </span>
               <h2 className="[font-size:2.8rem] [font-weight:800] [color:var(--color-primary)] [line-height:1.2] [margin-bottom:40px] [padding-right:20px]"  dangerouslySetInnerHTML={{ __html: data.title }}>
@@ -41,7 +42,7 @@ export default function AchievementsSection({ data }: { data: AchievementsData }
                   <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--color-text)" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path><rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect><path d="M9 14h6"></path><path d="M9 10h6"></path></svg>
                 </div>
                 <div>
-                  <h3 className="[font-size:2.5rem] [font-weight:800] [margin:0] [color:var(--color-primary)] [line-height:1]" ><span className="counter-number">{data.stats[0].value}</span>{data.stats[0].suffix}<span className="[color:var(--color-accent)]" >{data.stats[0].symbol}</span></h3>
+                  <h3 className="[font-size:2.5rem] [font-weight:800] [margin:0] [color:var(--color-primary)] [line-height:1]" ><CountUp value={data.stats[0].value} />{data.stats[0].suffix}<span className="[color:var(--color-accent)]" >{data.stats[0].symbol}</span></h3>
                   <p className="[margin:8px_0_0] [color:var(--color-text-light)] [font-size:1rem]" >{data.stats[0].label}</p>
                 </div>
               </div>
@@ -52,7 +53,7 @@ export default function AchievementsSection({ data }: { data: AchievementsData }
                   <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--color-text)" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
                 </div>
                 <div>
-                  <h3 className="[font-size:2.5rem] [font-weight:800] [margin:0] [color:var(--color-primary)] [line-height:1]" ><span className="counter-number">{data.stats[1].value}</span>{data.stats[1].suffix}<span className="[color:var(--color-accent)]" >{data.stats[1].symbol}</span></h3>
+                  <h3 className="[font-size:2.5rem] [font-weight:800] [margin:0] [color:var(--color-primary)] [line-height:1]" ><CountUp value={data.stats[1].value} />{data.stats[1].suffix}<span className="[color:var(--color-accent)]" >{data.stats[1].symbol}</span></h3>
                   <p className="[margin:8px_0_0] [color:var(--color-text-light)] [font-size:1rem]" >{data.stats[1].label}</p>
                 </div>
               </div>
@@ -63,7 +64,7 @@ export default function AchievementsSection({ data }: { data: AchievementsData }
                   <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--color-text)" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
                 </div>
                 <div>
-                  <h3 className="[font-size:2.5rem] [font-weight:800] [margin:0] [color:var(--color-primary)] [line-height:1]" ><span className="counter-number">{data.stats[2].value}</span>{data.stats[2].suffix}<span className="[color:var(--color-accent)]" >{data.stats[2].symbol}</span></h3>
+                  <h3 className="[font-size:2.5rem] [font-weight:800] [margin:0] [color:var(--color-primary)] [line-height:1]" ><CountUp value={data.stats[2].value} />{data.stats[2].suffix}<span className="[color:var(--color-accent)]" >{data.stats[2].symbol}</span></h3>
                   <p className="[margin:8px_0_0] [color:var(--color-text-light)] [font-size:1rem]" >{data.stats[2].label}</p>
                 </div>
               </div>
@@ -74,7 +75,7 @@ export default function AchievementsSection({ data }: { data: AchievementsData }
                   <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--color-text)" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
                 </div>
                 <div>
-                  <h3 className="[font-size:2.5rem] [font-weight:800] [margin:0] [color:var(--color-primary)] [line-height:1]" ><span className="counter-number">{data.stats[3].value}</span>{data.stats[3].suffix}<span className="[color:var(--color-accent)]" >{data.stats[3].symbol}</span></h3>
+                  <h3 className="[font-size:2.5rem] [font-weight:800] [margin:0] [color:var(--color-primary)] [line-height:1]" ><CountUp value={data.stats[3].value} />{data.stats[3].suffix}<span className="[color:var(--color-accent)]" >{data.stats[3].symbol}</span></h3>
                   <p className="[margin:8px_0_0] [color:var(--color-text-light)] [font-size:1rem]" >{data.stats[3].label}</p>
                 </div>
               </div>

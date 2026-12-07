@@ -10,8 +10,8 @@ function FeatureIcon({ type }: { type: string }) {
 
 export default function EnquiryFeaturesSection({ data }: { data: EnquiryFeaturesData }) {
   return (
-    <section className="enquiry-features-section [background-color:var(--color-surface)] [padding:0_0_40px] [margin-top:-50px] [position:relative] [z-index:10]">
-      <div className="section-container [width:100%] [max-width:1320px] [margin:0_auto] [padding:0_24px] max-[768px]:[padding:0_20px]">
+    <section className="enquiry-features-section [background-color:var(--color-surface)] section-space [position:relative] [z-index:10]">
+      <div className="section-container section-shell">
         <div className="grid-responsive-4 enquiry-features-grid [display:grid] [grid-template-columns:repeat(4,_1fr)] max-[992px]:[grid-template-columns:repeat(2,_1fr)] max-[768px]:[grid-template-columns:1fr] [background-color:var(--color-surface)] [border-radius:16px] [padding:32px_40px] [box-shadow:0_10px_40px_rgba(0,0,0,0.05)] [border:1px_solid_rgba(0,0,0,0.04)]">
           {data.features.map((feature, i: number) => (
             <div key={feature.title} className={`enquiry-features-item [display:flex] [align-items:center] [gap:16px] max-[992px]:[border-right:none] max-[992px]:[padding-right:0] max-[992px]:[padding-left:0] ${i !== data.features.length - 1 ? '[border-right:1px_solid_rgba(0,0,0,0.06)] [padding-right:24px]' : ''} ${i !== 0 ? '[padding-left:24px]' : ''}`}>

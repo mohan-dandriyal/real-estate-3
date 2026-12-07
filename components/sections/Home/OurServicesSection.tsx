@@ -6,7 +6,7 @@ import { Photo, Reveal } from "./HomeMotion";
 
 export default function OurServicesSection({ data }: { data: ServiceListingData }) {
   return (
-    <section className="bg-bg-alt py-12 lg:py-24">
+    <section className="bg-bg-alt section-space">
       <div className={shell}>
         <Reveal className="mb-7 border-b border-border pb-5"><p className={kicker}>What we build</p><h2 className={`${heading} mt-3`}>{data.title}</h2></Reveal>
         <div className="grid grid-cols-2 gap-px border border-border bg-border lg:grid-cols-3">

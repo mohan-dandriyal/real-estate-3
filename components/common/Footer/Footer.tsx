@@ -38,14 +38,19 @@ export default function Footer({ data }: { data: FooterData }) {
               {data.contact.phone && <a href={`tel:${data.contact.phone}`} className={link}>{data.contact.phone}</a>}
               {data.contact.email && <a href={`mailto:${data.contact.email}`} className={link}>{data.contact.email}</a>}
               <div className="mt-1 flex flex-wrap gap-1.5">
-                {data.contact.social.map((social) => <a key={social.label} href={social.url} title={social.label} className="grid size-8 place-items-center border border-border text-xs font-bold hover:bg-accent hover:text-on-accent">{social.label}</a>)}
+                {data.contact.social.map((social) => <a key={social.label} href={social.url} title={social.label} className="button-motion grid size-8 place-items-center border border-border text-xs font-bold hover:bg-accent hover:text-on-accent">{social.label}</a>)}
               </div>
             </div>
           </div>
         </div>
 
         <div className="flex flex-wrap justify-between gap-4 border-t border-border py-5 text-xs text-text-light">
-          <p>{data.copyright}</p>
+          <p>
+            {data.copyright}
+            {data.designCredit && (
+              <>{" | Designed by "}<a href={data.designCredit.url} className="font-bold underline underline-offset-4 hover:text-accent">{data.designCredit.label}</a></>
+            )}
+          </p>
           <div className="flex flex-wrap gap-x-4 gap-y-2">{data.legalLinks.map((item) => <Link key={item.url} href={item.url} className="hover:text-accent hover:underline">{item.label}</Link>)}</div>
         </div>
       </div>

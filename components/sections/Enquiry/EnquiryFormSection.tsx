@@ -79,7 +79,7 @@ export default function EnquiryFormSection({ data }: { data: EnquiryFormData }) 
               <div className="enquiry-char-count [text-align:right] [font-size:0.8rem] [color:var(--color-text-light)] [margin-top:4px]">0/500</div>
             </div>
 
-            <button type="submit" disabled={isSubmitting} className="btn-primary enquiry-submit-btn [display:inline-flex] [align-items:center] [justify-content:center] [background-color:var(--color-accent)] [color:#fff] [padding:14px_28px] [border-radius:4px] [font-weight:500] [font-size:0.95rem] [transition:all_0.3s_ease] hover:[background-color:var(--color-accent-hover)] hover:[transform:translateY(-2px)] max-[768px]:[font-size:0.95rem] max-[768px]:[padding:8px_16px] [width:100%] [padding:18px] [display:flex] [gap:8px] [border-radius:8px] [font-weight:700] [margin-top:8px] [opacity:1] disabled:[opacity:0.7]">
+            <button type="submit" disabled={isSubmitting} className="btn-primary enquiry-submit-btn [display:inline-flex] [align-items:center] [justify-content:center] [background-color:var(--color-accent)] [color:#fff] [padding:14px_28px] [border-radius:4px] [font-weight:500] [font-size:0.95rem] [transition:all_0.3s_ease] hover:[background-color:var(--color-accent-hover)] max-[768px]:[font-size:0.95rem] max-[768px]:[padding:8px_16px] [width:100%] [padding:18px] [display:flex] [gap:8px] [border-radius:8px] [font-weight:700] [margin-top:8px] [opacity:1] disabled:[opacity:0.7]">
               {isSubmitting ? (data.submittingText) : (data.submitButtonText)}
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
             </button>

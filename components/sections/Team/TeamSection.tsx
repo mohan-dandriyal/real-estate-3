@@ -7,11 +7,11 @@ export default function TeamSection({ data }: { data: TeamData }) {
   return (
     <>
       
-      <section className="team-home-section bg-bg-alt py-12 lg:py-20">
-        <div className="section-container [width:100%] [max-width:1320px] [margin:0_auto] [padding:0_24px] max-[768px]:[padding:0_16px] max-[768px]:[overflow-x:hidden] max-[768px]:[width:100%] max-[768px]:[padding:0_20px]">
+      <section className="team-home-section bg-bg-alt section-space">
+        <div className="section-container section-shell">
           <div className="team-home-header mb-7 border-b border-border pb-6 text-left">
-            <div className="team-home-subtitle [color:var(--color-accent)] [font-weight:600] [letter-spacing:0.05em] [margin-bottom:16px] [font-size:0.9rem] [text-transform:uppercase] [display:flex] [align-items:center] [justify-content:center] [gap:8px]">
-              <span className="team-home-subtitle-icon [color:var(--color-accent)] [opacity:0.5]"></span> {data.subtitle}
+            <div className="team-home-subtitle section-kicker mb-3">
+              {data.subtitle}
             </div>
             <h2 className="team-home-title [font-weight:800] text-text">
               {data.title}

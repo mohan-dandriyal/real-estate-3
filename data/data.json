@@ -237,9 +237,9 @@
             }
           ],
           "contact": {
-            "address": "Broadway, New York,\nNY, United States",
-            "phone": "(555) 555-5555",
-            "email": "contact@example.com",
+            "address": "123 Main St, New York, NY, USA",
+            "phone": "+1 (000) 000-0000",
+            "email": "info@xyz.com",
             "social": [
               {
                 "label": "f",
@@ -256,7 +256,8 @@
             ]
           },
           "logo": "/images/property_logo.webp",
-          "copyright": "© 2026 Real Estate. All Rights Reserved | Designed by Lestow",
+          "copyright": "© 2026 Real Estate. All Rights Reserved",
+          "designCredit": { "label": "Lestow", "url": "https://www.lestow.com/" },
           "legalLinks": [
             {
               "label": "Terms & Conditions",
@@ -943,7 +944,7 @@
               "titleStart": "Need Immediate ",
               "titleHighlight": "Assistance?",
               "description": "Our team is available to help you. Call us now for quick support and details.",
-              "phone": "+91 123 456 7890",
+              "phone": "+1 (000) 000 0000",
               "phoneLink": "tel:+911234567890"
             }
           }
@@ -1023,8 +1024,8 @@
               "title": "We Are",
               "description": "We are a full-service general contractor specializing in residential and commercial remodeling, renovations, and new construction. We have over 15 years of experience delivering top-notch projects for our clients.",
               "learnMoreText": "LEARN MORE",
-              "image": "/bathroom_reno.png",
-              "imageAlt": "Interior",
+              "image": "/images/greenfield-residence.webp",
+              "imageAlt": "A contemporary stone and glass residence framed by a landscaped garden",
               "learnMoreUrl": "/about"
             }
           }
@@ -1073,13 +1074,15 @@
         "LatestProjects": {
           "variants": {
             "RealEstateLatestProject1": {
+              "summary": "Browse kitchens, interiors, and outdoor spaces from our project portfolio.",
               "properties": [
                 {
                   "id": "modern-villa",
                   "title": "Modern Villa",
+                  "summary": "A bright kitchen with a generous island and views to the garden.",
                   "price": "$1,200,000",
                   "location": "New York",
-                  "image": "/kitchen_reno.png",
+                  "image": "/images/hero-coastal-villa.jpg",
                   "beds": 4,
                   "baths": 3,
                   "sqft": 3500,
@@ -1100,6 +1103,7 @@
                 {
                   "id": "luxury-apartment",
                   "title": "Luxury Apartment",
+                  "summary": "A bathroom with a freestanding tub, warm finishes, and plenty of daylight.",
                   "price": "$850,000",
                   "location": "Los Angeles",
                   "image": "/bathroom_reno.png",
@@ -1123,9 +1127,10 @@
                 {
                   "id": "cozy-cottage",
                   "title": "Cozy Cottage",
+                  "summary": "A quiet home office with built-in shelves and a window-side workspace.",
                   "price": "$450,000",
                   "location": "Austin",
-                  "image": "/office_reno.png",
+                  "image": "/images/lakeside-residence.webp",
                   "beds": 2,
                   "baths": 1,
                   "sqft": 1200,
@@ -1146,9 +1151,10 @@
                 {
                   "id": "penthouse-suite",
                   "title": "Penthouse Suite",
+                  "summary": "An outdoor living area with shaded seating and room to gather.",
                   "price": "$2,500,000",
                   "location": "Miami",
-                  "image": "/outdoors_reno.png",
+                  "image": "/images/terrace-retreat.webp",
                   "beds": 5,
                   "baths": 4,
                   "sqft": 5000,
@@ -1169,9 +1175,10 @@
                 {
                   "id": "suburban-home",
                   "title": "Suburban Home",
+                  "summary": "A look at the spaces and details that make a home work day to day.",
                   "price": "$600,000",
                   "location": "Chicago",
-                  "image": "/hero_worker.png",
+                  "image": "/images/greenfield-residence.webp",
                   "beds": 4,
                   "baths": 2.5,
                   "sqft": 2800,
@@ -1192,18 +1199,21 @@
                 {
                   "id": "lakeside-residence",
                   "title": "Lakeside Residence",
+                  "summary": "A timber-and-glass home framed by trees and reflected in the water.",
                   "image": "/images/lakeside-residence.webp",
                   "tab": "OUTDOORS"
                 },
                 {
                   "id": "greenfield-residence",
                   "title": "Greenfield Residence",
+                  "summary": "A contemporary stone residence with wide windows and landscaped grounds.",
                   "image": "/images/greenfield-residence.webp",
                   "tab": "OUTDOORS"
                 },
                 {
                   "id": "terrace-retreat",
                   "title": "Terrace Retreat",
+                  "summary": "A shaded stone terrace with relaxed seating and views across the hills.",
                   "image": "/images/terrace-retreat.webp",
                   "tab": "OUTDOORS"
                 }
@@ -1450,7 +1460,7 @@
                 {
                   "id": "how-to-increase-your-property-value",
                   "title": "How to Increase Your Property Value",
-                  "image": "/bathroom_reno.png",
+                  "image": "/images/greenfield-residence.webp",
                   "date": "Aug 12, 2026",
                   "excerpt": "Simple renovations that add massive value.",
                   "author": "Admin"
@@ -1458,7 +1468,7 @@
                 {
                   "id": "sustainable-architecture-innovations",
                   "title": "Sustainable Architecture Innovations",
-                  "image": "/office_reno.png",
+                  "image": "/images/residential-solar.webp",
                   "date": "Aug 15, 2026",
                   "excerpt": "Building for the future with green tech.",
                   "author": "Admin"
@@ -1574,11 +1584,11 @@
         "Contact": {
           "variants": {
             "RealEstateContact1": {
-              "address": "123, Business Park, Sector 62, Noida, Uttar Pradesh - 201301, India",
-              "phone1": "+91 123 456 7890",
-              "phone2": "+91 987 654 3210",
-              "email1": "info@associatesproperty.com",
-              "email2": "support@associatesproperty.com",
+              "address": "123 Main St, New York, NY, USA",
+              "phone1": "+1 (000) 000 0000",
+              "phone2": "+1 (000) 000 0000",
+              "email1": "info@xyz.com",
+              "email2": "info@xyz.com",
               "hours": "Monday - Saturday\n10:00 AM - 07:00 PM",
               "mapSrc": "/kitchen_reno.png",
               "introText": "We're here to help! Whether you have a question, need support, or want to discuss your next property investment, feel free to reach out to us.",
@@ -1602,13 +1612,13 @@
               "experienceYears": "25+",
               "experienceText": "Years Experiences<br />Of Construction<br />Company",
               "shapeImage": "/about_1_shape1.png",
-              "image1": "/about_1_1.png",
+              "image1": "/images/company-project-team.webp",
               "image2": "/about_1_2.png",
               "worldwideServicesLabel": "WORLDWIDE SERVICES",
               "worldwideServicesDescription": "They provide clients with transparent cost estimates and adhere to the agreed-upon budgets and timelines effectively.",
               "ui": {
                 "shapeAlt": "Decorative shape",
-                "image1Alt": "About",
+                "image1Alt": "Three construction and design professionals reviewing plans inside a home under renovation",
                 "image2Alt": "About"
               }
             }
@@ -1714,7 +1724,7 @@
                 {
                   "id": "how-to-increase-your-property-value",
                   "title": "How to Increase Your Property Value",
-                  "image": "/team3.jpg",
+                  "image": "/images/greenfield-residence.webp",
                   "date": "Aug 12, 2026",
                   "excerpt": "Simple renovations that add massive value.",
                   "author": "Admin",
@@ -1731,7 +1741,7 @@
                 {
                   "id": "sustainable-architecture-innovations",
                   "title": "Sustainable Architecture Innovations",
-                  "image": "/team4.jpg",
+                  "image": "/images/residential-solar.webp",
                   "date": "Aug 15, 2026",
                   "excerpt": "Building for the future with green tech.",
                   "author": "Admin",
@@ -1839,7 +1849,7 @@
                   "beds": 4,
                   "baths": 3,
                   "sqft": 3500,
-                  "address": "10765 Hillshire Ave, Baton Rouge, LA 70810, USA",
+                  "address": "Riverdale, Bronx, New York, USA",
                   "gallery": [
                     "/office_reno.png",
                     "/kitchen_reno.png",
@@ -1861,7 +1871,7 @@
                   "beds": 3,
                   "baths": 2,
                   "sqft": 2100,
-                  "address": "10765 Hillshire Ave, Baton Rouge, LA 70810, USA",
+                  "address": "Century City, Los Angeles, California, USA",
                   "gallery": [
                     "/office_reno.png",
                     "/kitchen_reno.png",
@@ -1883,7 +1893,7 @@
                   "beds": 2,
                   "baths": 1,
                   "sqft": 1200,
-                  "address": "10765 Hillshire Ave, Baton Rouge, LA 70810, USA",
+                  "address": "Hyde Park, Austin, Texas, USA",
                   "gallery": [
                     "/office_reno.png",
                     "/kitchen_reno.png",
@@ -1905,7 +1915,7 @@
                   "beds": 5,
                   "baths": 4,
                   "sqft": 5000,
-                  "address": "10765 Hillshire Ave, Baton Rouge, LA 70810, USA",
+                  "address": "Brickell, Miami, Florida, USA",
                   "gallery": [
                     "/office_reno.png",
                     "/kitchen_reno.png",
@@ -1927,7 +1937,7 @@
                   "beds": 4,
                   "baths": 2.5,
                   "sqft": 2800,
-                  "address": "10765 Hillshire Ave, Baton Rouge, LA 70810, USA",
+                  "address": "Beverly, Chicago, Illinois, USA",
                   "gallery": [
                     "/office_reno.png",
                     "/kitchen_reno.png",
@@ -2077,11 +2087,11 @@
         "ContactDetails": {
           "variants": {
             "RealEstateContactDetails1": {
-              "address": "123, Business Park, Sector 62, Noida, Uttar Pradesh - 201301, India",
-              "phone1": "+91 123 456 7890",
-              "phone2": "+91 987 654 3210",
-              "email1": "info@associatesproperty.com",
-              "email2": "support@associatesproperty.com",
+              "address": "123 Main St, New York, NY, USA",
+              "phone1": "+1 (000) 000 0000",
+              "phone2": "+1 (000) 000 0000",
+              "email1": "info@xyz.com",
+              "email2": "info@xyz.com",
               "hours": "Monday - Saturday\n10:00 AM - 07:00 PM",
               "mapSrc": "/kitchen_reno.png",
               "introText": "We're here to help! Whether you have a question, need support, or want to discuss your next property investment, feel free to reach out to us.",
@@ -2489,7 +2499,7 @@
                   "id": "balcony",
                   "title": "Balcony",
                   "desc": "Creative balcony designs to enhance your outdoor living.",
-                  "image": "/outdoors_reno.png",
+                  "image": "/images/terrace-retreat.webp",
                   "detailImage": "/office_reno.png",
                   "description1": "Professional and comprehensive balcony services tailored to your specific needs. Our expert team ensures that every aspect is handled with precision and care, delivering exceptional results that exceed expectations.",
                   "description2": "We leverage the latest technologies and industry best practices to bring your vision to life. From initial consultation to final delivery, our process is designed to be seamless, transparent, and highly efficient.",
@@ -2555,7 +2565,7 @@
                   "id": "building-construction",
                   "title": "Building Construction",
                   "desc": "Quality construction with safety compliance & durability.",
-                  "image": "/kitchen_reno.png",
+                  "image": "/hero_worker.png",
                   "detailImage": "/kitchen_reno.png",
                   "description1": "Professional and comprehensive building construction services tailored to your specific needs. Our expert team ensures that every aspect is handled with precision and care, delivering exceptional results that exceed expectations.",
                   "description2": "We leverage the latest technologies and industry best practices to bring your vision to life. From initial consultation to final delivery, our process is designed to be seamless, transparent, and highly efficient.",
@@ -2588,7 +2598,7 @@
                   "id": "interior-designing",
                   "title": "Interior Designing",
                   "desc": "Innovative interior designs that bring your space to life.",
-                  "image": "/bathroom_reno.png",
+                  "image": "/kitchen_reno.png",
                   "detailImage": "/bathroom_reno.png",
                   "description1": "Professional and comprehensive interior designing services tailored to your specific needs. Our expert team ensures that every aspect is handled with precision and care, delivering exceptional results that exceed expectations.",
                   "description2": "We leverage the latest technologies and industry best practices to bring your vision to life. From initial consultation to final delivery, our process is designed to be seamless, transparent, and highly efficient.",
@@ -2621,7 +2631,7 @@
                   "id": "general-contracting",
                   "title": "General Contracting",
                   "desc": "End-to-end contracting services delivered with excellence.",
-                  "image": "/office_reno.png",
+                  "image": "/hero_worker.png",
                   "detailImage": "/outdoors_reno.png",
                   "description1": "Professional and comprehensive general contracting services tailored to your specific needs. Our expert team ensures that every aspect is handled with precision and care, delivering exceptional results that exceed expectations.",
                   "description2": "We leverage the latest technologies and industry best practices to bring your vision to life. From initial consultation to final delivery, our process is designed to be seamless, transparent, and highly efficient.",
@@ -2654,7 +2664,7 @@
                   "id": "architecture-design",
                   "title": "Architecture Design",
                   "desc": "Smart and sustainable architecture for the future.",
-                  "image": "/outdoors_reno.png",
+                  "image": "/images/hero-coastal-villa.jpg",
                   "detailImage": "/office_reno.png",
                   "description1": "Professional and comprehensive architecture design services tailored to your specific needs. Our expert team ensures that every aspect is handled with precision and care, delivering exceptional results that exceed expectations.",
                   "description2": "We leverage the latest technologies and industry best practices to bring your vision to life. From initial consultation to final delivery, our process is designed to be seamless, transparent, and highly efficient.",
@@ -2687,11 +2697,11 @@
                   "id": "solar-power-energy",
                   "title": "Solar Power Energy",
                   "desc": "Efficient solar energy solutions for a greener tomorrow.",
-                  "image": "/hero_worker.png",
-                  "detailImage": "/hero_worker.png",
+                  "image": "/images/residential-solar.webp",
+                  "detailImage": "/images/residential-solar.webp",
                   "description1": "Professional and comprehensive solar power energy services tailored to your specific needs. Our expert team ensures that every aspect is handled with precision and care, delivering exceptional results that exceed expectations.",
                   "description2": "We leverage the latest technologies and industry best practices to bring your vision to life. From initial consultation to final delivery, our process is designed to be seamless, transparent, and highly efficient.",
-                  "benefitsImage": "/kitchen_reno.png",
+                  "benefitsImage": "/images/residential-solar.webp",
                   "benefits": [
                     "Expert consultation for your solar power energy project",
                     "High-quality materials and craftsmanship",
@@ -3075,106 +3085,6 @@
                   "id": "p4",
                   "name": "DLF",
                   "filename": "dlf.png"
-                },
-                {
-                  "id": "p5",
-                  "name": "Prestige",
-                  "filename": "prestige.png"
-                },
-                {
-                  "id": "p6",
-                  "name": "Mahindra",
-                  "filename": "mahindra.png"
-                },
-                {
-                  "id": "p7",
-                  "name": "Godrej",
-                  "filename": "godrej.png"
-                },
-                {
-                  "id": "p8",
-                  "name": "DLF",
-                  "filename": "dlf.png"
-                },
-                {
-                  "id": "p9",
-                  "name": "Prestige",
-                  "filename": "prestige.png"
-                },
-                {
-                  "id": "p10",
-                  "name": "Mahindra",
-                  "filename": "mahindra.png"
-                },
-                {
-                  "id": "p11",
-                  "name": "Godrej",
-                  "filename": "godrej.png"
-                },
-                {
-                  "id": "p12",
-                  "name": "DLF",
-                  "filename": "dlf.png"
-                },
-                {
-                  "id": "p13",
-                  "name": "Prestige",
-                  "filename": "prestige.png"
-                },
-                {
-                  "id": "p14",
-                  "name": "Mahindra",
-                  "filename": "mahindra.png"
-                },
-                {
-                  "id": "p15",
-                  "name": "Godrej",
-                  "filename": "godrej.png"
-                },
-                {
-                  "id": "p16",
-                  "name": "DLF",
-                  "filename": "dlf.png"
-                },
-                {
-                  "id": "p17",
-                  "name": "Prestige",
-                  "filename": "prestige.png"
-                },
-                {
-                  "id": "p18",
-                  "name": "Mahindra",
-                  "filename": "mahindra.png"
-                },
-                {
-                  "id": "p19",
-                  "name": "Godrej",
-                  "filename": "godrej.png"
-                },
-                {
-                  "id": "p20",
-                  "name": "DLF",
-                  "filename": "dlf.png"
-                },
-                {
-                  "id": "p21",
-                  "name": "Prestige",
-                  "filename": "prestige.png"
-                },
-                {
-                  "id": "p22",
-                  "name": "Mahindra",
-                  "filename": "mahindra.png"
-                },
-                {
-                  "id": "p23",
-                  "name": "Godrej",
-                  "filename": "godrej.png"
-                },
-                {
-                  "id": "p24",
-                  "name": "DLF",
-                  "filename": "dlf.png"
                 }
               ],
               "logoBasePath": "/images/partners",
@@ -3366,7 +3276,7 @@
           "variants": {
             "RealEstateAboutPageBanner1": {
               "title": "About Us",
-              "backgroundImage": "/office_reno.png",
+              "backgroundImage": "/images/greenfield-residence.webp",
               "backgroundImageAlt": "",
               "breadcrumbs": [
                 {
@@ -3380,7 +3290,7 @@
             },
             "RealEstateAwardsPageBanner1": {
               "title": "Our Awards",
-              "backgroundImage": "/office_reno.png",
+              "backgroundImage": "/images/hero-coastal-villa.jpg",
               "backgroundImageAlt": "",
               "breadcrumbs": [
                 {
@@ -3394,7 +3304,7 @@
             },
             "RealEstateBlogPageBanner1": {
               "title": "Our Blogs",
-              "backgroundImage": "/office_reno.png",
+              "backgroundImage": "/kitchen_reno.png",
               "backgroundImageAlt": "",
               "breadcrumbs": [
                 {
@@ -3408,7 +3318,7 @@
             },
             "RealEstateBuyPropertyPageBanner1": {
               "title": "Properties",
-              "backgroundImage": "/office_reno.png",
+              "backgroundImage": "/images/hero-coastal-villa.jpg",
               "backgroundImageAlt": "",
               "breadcrumbs": [
                 {
@@ -3422,7 +3332,7 @@
             },
             "RealEstateCareersPageBanner1": {
               "title": "Careers",
-              "backgroundImage": "/office_reno.png",
+              "backgroundImage": "/images/company-project-team.webp",
               "backgroundImageAlt": "",
               "breadcrumbs": [
                 {
@@ -3436,7 +3346,7 @@
             },
             "RealEstateCommunityPageBanner1": {
               "title": "Community",
-              "backgroundImage": "/office_reno.png",
+              "backgroundImage": "/images/lakeside-residence.webp",
               "backgroundImageAlt": "",
               "breadcrumbs": [
                 {
@@ -3450,7 +3360,7 @@
             },
             "RealEstateContactPageBanner1": {
               "title": "Contact Us",
-              "backgroundImage": "/office_reno.png",
+              "backgroundImage": "/images/project-consultation.webp",
               "backgroundImageAlt": "",
               "breadcrumbs": [
                 {
@@ -3464,7 +3374,7 @@
             },
             "RealEstateCookiePolicyPageBanner1": {
               "title": "Cookie Policy",
-              "backgroundImage": "/office_reno.png",
+              "backgroundImage": "/images/architecture-documents.webp",
               "backgroundImageAlt": "",
               "breadcrumbs": [
                 {
@@ -3478,7 +3388,7 @@
             },
             "RealEstateDisclaimerPageBanner1": {
               "title": "Disclaimer",
-              "backgroundImage": "/office_reno.png",
+              "backgroundImage": "/images/architecture-documents.webp",
               "backgroundImageAlt": "",
               "breadcrumbs": [
                 {
@@ -3492,7 +3402,7 @@
             },
             "RealEstateGalleryPageBanner1": {
               "title": "Our Gallery",
-              "backgroundImage": "/office_reno.png",
+              "backgroundImage": "/images/terrace-retreat.webp",
               "backgroundImageAlt": "",
               "breadcrumbs": [
                 {
@@ -3506,7 +3416,7 @@
             },
             "RealEstateMissionPageBanner1": {
               "title": "About Us",
-              "backgroundImage": "/office_reno.png",
+              "backgroundImage": "/images/company-project-team.webp",
               "backgroundImageAlt": "",
               "breadcrumbs": [
                 {
@@ -3520,7 +3430,7 @@
             },
             "RealEstateProjectsPageBanner1": {
               "title": "Our Gallery",
-              "backgroundImage": "/office_reno.png",
+              "backgroundImage": "/images/hero-coastal-villa.jpg",
               "backgroundImageAlt": "",
               "breadcrumbs": [
                 {
@@ -3534,7 +3444,7 @@
             },
             "RealEstatePropertiesPageBanner1": {
               "title": "Properties",
-              "backgroundImage": "/office_reno.png",
+              "backgroundImage": "/images/greenfield-residence.webp",
               "backgroundImageAlt": "",
               "breadcrumbs": [
                 {
@@ -3548,7 +3458,7 @@
             },
             "RealEstatePrivacyPageBanner1": {
               "title": "Privacy Policy",
-              "backgroundImage": "/office_reno.png",
+              "backgroundImage": "/images/architecture-documents.webp",
               "backgroundImageAlt": "",
               "breadcrumbs": [
                 {
@@ -3562,7 +3472,7 @@
             },
             "RealEstateRefundPolicyPageBanner1": {
               "title": "Refund Policy",
-              "backgroundImage": "/office_reno.png",
+              "backgroundImage": "/images/architecture-documents.webp",
               "backgroundImageAlt": "",
               "breadcrumbs": [
                 {
@@ -3576,7 +3486,7 @@
             },
             "RealEstateRentPageBanner1": {
               "title": "Rent",
-              "backgroundImage": "/office_reno.png",
+              "backgroundImage": "/images/lakeside-residence.webp",
               "backgroundImageAlt": "",
               "breadcrumbs": [
                 {
@@ -3590,7 +3500,7 @@
             },
             "RealEstateServicesPageBanner1": {
               "title": "Our Services",
-              "backgroundImage": "/office_reno.png",
+              "backgroundImage": "/hero_worker.png",
               "backgroundImageAlt": "",
               "breadcrumbs": [
                 {
@@ -3604,7 +3514,7 @@
             },
             "RealEstateSitemapPageBanner1": {
               "title": "Sitemap",
-              "backgroundImage": "/office_reno.png",
+              "backgroundImage": "/images/architecture-documents.webp",
               "backgroundImageAlt": "",
               "breadcrumbs": [
                 {
@@ -3618,7 +3528,7 @@
             },
             "RealEstateTermsPageBanner1": {
               "title": "Terms & Conditions",
-              "backgroundImage": "/office_reno.png",
+              "backgroundImage": "/images/architecture-documents.webp",
               "backgroundImageAlt": "",
               "breadcrumbs": [
                 {
@@ -3632,7 +3542,7 @@
             },
             "RealEstateTeamsPageBanner1": {
               "title": "Our Team",
-              "backgroundImage": "/office_reno.png",
+              "backgroundImage": "/images/company-project-team.webp",
               "backgroundImageAlt": "",
               "breadcrumbs": [
                 {
@@ -3646,7 +3556,7 @@
             },
             "RealEstateTeamDetailPageBanner1": {
               "title": "Team Member",
-              "backgroundImage": "/office_reno.png",
+              "backgroundImage": "/images/company-project-team.webp",
               "backgroundImageAlt": "",
               "breadcrumbs": [
                 {
@@ -3661,7 +3571,7 @@
             },
             "RealEstatePackagePageBanner1": {
               "title": "Our Package",
-              "backgroundImage": "/office_reno.png",
+              "backgroundImage": "/bathroom_reno.png",
               "backgroundImageAlt": "",
               "breadcrumbs": [
                 {
@@ -3675,7 +3585,7 @@
             },
             "RealEstatePartnersPageBanner1": {
               "title": "Our Partners",
-              "backgroundImage": "/office_reno.png",
+              "backgroundImage": "/images/project-consultation.webp",
               "backgroundImageAlt": "",
               "breadcrumbs": [
                 {
@@ -3689,7 +3599,7 @@
             },
             "RealEstateFaqPageBanner1": {
               "title": "Frequently Asked Question",
-              "backgroundImage": "/office_reno.png",
+              "backgroundImage": "/images/project-consultation.webp",
               "backgroundImageAlt": "",
               "breadcrumbs": [
                 {
@@ -3703,7 +3613,7 @@
             },
             "RealEstateBrochurePageBanner1": {
               "title": "Our Brochures",
-              "backgroundImage": "/office_reno.png",
+              "backgroundImage": "/images/architecture-documents.webp",
               "backgroundImageAlt": "",
               "breadcrumbs": [
                 {
@@ -3717,7 +3627,7 @@
             },
             "RealEstateQuotePageBanner1": {
               "title": "Get A Quotes",
-              "backgroundImage": "/office_reno.png",
+              "backgroundImage": "/images/architecture-documents.webp",
               "backgroundImageAlt": "",
               "breadcrumbs": [
                 {
@@ -3731,7 +3641,7 @@
             },
             "RealEstateEnquiryPageBanner1": {
               "title": "Enquiry Now",
-              "backgroundImage": "/office_reno.png",
+              "backgroundImage": "/images/project-consultation.webp",
               "backgroundImageAlt": "",
               "breadcrumbs": [
                 {
@@ -3745,7 +3655,7 @@
             },
             "RealEstateTestimonialPageBanner1": {
               "title": "Testimonial",
-              "backgroundImage": "/office_reno.png",
+              "backgroundImage": "/images/project-consultation.webp",
               "backgroundImageAlt": "",
               "breadcrumbs": [
                 {
@@ -3759,7 +3669,7 @@
             },
             "RealEstateBlogDetailPageBanner1": {
               "title": "Blog Details",
-              "backgroundImage": "/office_reno.png",
+              "backgroundImage": "/kitchen_reno.png",
               "backgroundImageAlt": "",
               "breadcrumbs": [
                 {
@@ -3777,7 +3687,7 @@
             },
             "RealEstateCareerDetailPageBanner1": {
               "title": "Apply Now",
-              "backgroundImage": "/office_reno.png",
+              "backgroundImage": "/images/company-project-team.webp",
               "backgroundImageAlt": "",
               "breadcrumbs": [
                 {
@@ -3795,7 +3705,7 @@
             },
             "RealEstateServiceDetailPageBanner1": {
               "title": "Service Details",
-              "backgroundImage": "/office_reno.png",
+              "backgroundImage": "/hero_worker.png",
               "backgroundImageAlt": "",
               "breadcrumbs": [
                 {
@@ -3810,7 +3720,7 @@
             },
             "RealEstateBlogCategoryPageBanner1": {
               "title": "Blogs",
-              "backgroundImage": "/office_reno.png",
+              "backgroundImage": "/kitchen_reno.png",
               "backgroundImageAlt": "",
               "breadcrumbs": [
                 {
@@ -3829,7 +3739,7 @@
           "variants": {
             "HistoryTabsSection": {
               "subtitle": "Why Choose Our Company",
-              "title": "We Help You Build On Your Past And Prepare For The Feature",
+              "title": "We Help You Build On Your Past And Prepare For The Future",
               "defaultTab": "history",
               "tabs": [
                 {

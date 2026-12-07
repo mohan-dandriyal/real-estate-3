@@ -19,7 +19,7 @@ export default function GalleryGridSection({ data }: { data: GalleryData }) {
   }
 
   return (
-    <section className="bg-bg-light py-12 lg:py-20">
+    <section className="bg-bg-light section-space">
       <div className={shell}>
         <Reveal className="mb-7 flex flex-wrap items-end justify-between gap-5 border-b border-border pb-6">
           <div><p className={kicker}>{ui.subtitle}</p><h2 className={`${heading} mt-3`}>{ui.title}</h2></div>
@@ -28,7 +28,7 @@ export default function GalleryGridSection({ data }: { data: GalleryData }) {
         {selected && (
           <>
             <div className="grid border border-border bg-surface lg:grid-cols-[1.65fr_.75fr]">
-              <button type="button" aria-label="Enlarge gallery photo" onClick={() => dialog.current?.showModal()} className="group relative aspect-[1.75] overflow-hidden bg-primary">
+              <button type="button" data-button-motion="photo" aria-label="Enlarge gallery photo" onClick={() => dialog.current?.showModal()} className="group relative aspect-[1.75] overflow-hidden bg-primary">
                 <AnimatePresence initial={false}>
                   <motion.div key={index} className="absolute inset-0" initial={reduce ? false : { clipPath: "inset(0 0 100% 0)" }} animate={{ clipPath: "inset(0)" }} exit={{ opacity: 0 }} transition={{ duration: reduce ? 0 : .7, ease: [0.22, 1, 0.36, 1] }}>
                     <Photo src={selected.image} alt={selected.title} sizes="(max-width: 1023px) 95vw, 65vw" className={imageZoom} />
@@ -47,7 +47,7 @@ export default function GalleryGridSection({ data }: { data: GalleryData }) {
             </div>
             <div className="mt-3 flex gap-2 overflow-x-auto pb-2" role="group" aria-label="Choose a gallery photo">
               {portfolio.map((item, position) => (
-                <button key={`${item.image}-${position}`} type="button" aria-label={item.title} aria-pressed={index === position} onClick={() => setIndex(position)} className="group relative aspect-[1.45] w-20 shrink-0 overflow-hidden border-2 border-transparent opacity-65 hover:opacity-100 aria-pressed:border-accent aria-pressed:opacity-100 sm:w-28">
+                <button key={`${item.image}-${position}`} type="button" data-button-motion="photo" aria-label={item.title} aria-pressed={index === position} onClick={() => setIndex(position)} className="group relative aspect-[1.45] w-20 shrink-0 overflow-hidden border-2 border-transparent opacity-65 hover:opacity-100 aria-pressed:border-accent aria-pressed:opacity-100 sm:w-28">
                   <Photo src={item.image} alt="" sizes="112px" className={imageZoom} />
                 </button>
               ))}

@@ -59,6 +59,7 @@ export interface FooterData {
     };
     logo: string;
     copyright: string;
+    designCredit?: { label: string; url: string };
     legalLinks: Array<{
       label: string;
       url: string;
@@ -152,11 +153,13 @@ export interface HighlightData {
   }
 
 export interface LatestProjectsData {
+    summary: string;
     properties: Array<{
       id: string;
       title: string;
       image: string;
       tab: string;
+      summary: string;
       location?: string;
       price?: string;
     }>;

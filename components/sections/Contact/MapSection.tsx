@@ -6,11 +6,10 @@ export default function MapSection({ contact, settings, cta }: { contact: Contac
   return (
     <>
       
-      <div className="section-container map-section-container [width:100%] [max-width:1320px] [margin:0_auto] [padding:0_24px] max-[768px]:[padding:0_16px] max-[768px]:[overflow-x:hidden] max-[768px]:[width:100%] max-[768px]:[padding:0_20px] [margin-top:80px]">
-        <div className="map-section-heading [color:var(--color-accent)] [font-weight:600] [font-size:1.5rem] [margin-bottom:16px]">
+      <div className="section-container map-section-container section-shell">
+        <h2 className="map-section-heading mb-6">
           {settings.prefix} <span className="map-section-highlight [color:var(--color-accent)]">{settings.title}</span>
-        </div>
-        <div className="map-section-divider [width:40px] [height:2px] [background-color:var(--color-accent)] [margin-bottom:32px]"></div>
+        </h2>
         
         <div className="map-section-iframe-box [width:100%] [height:400px] [background-color:var(--color-bg-alt)] [border-radius:8px] [overflow:hidden] [position:relative] [margin-bottom:24px]">
           <iframe

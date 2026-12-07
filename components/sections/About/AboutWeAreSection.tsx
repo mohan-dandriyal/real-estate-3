@@ -5,7 +5,7 @@ import { heading, imageZoom, kicker, shell } from "../Home/HomeStyles";
 
 export default function AboutWeAreSection({ data }: { data: AboutStoryData }) {
   return (
-    <section className="bg-bg-light py-12 lg:py-20">
+    <section className="bg-bg-light section-space">
       <div className={shell}>
         <Reveal image className="group relative isolate grid min-h-96 items-end overflow-hidden bg-primary lg:min-h-[520px]">
           <Photo src={data.image1} alt={data.ui.image1Alt} sizes="95vw" className={`-z-20 ${imageZoom}`} />

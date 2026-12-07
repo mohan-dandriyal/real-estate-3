@@ -40,7 +40,8 @@ export default function PropertyDetailContentSection({ property, data }: { prope
 
         {/* Google Map */}
         <div className="prop-detail-map-wrapper mt-7 aspect-[1.8] w-full overflow-hidden rounded-lg border border-border bg-bg-alt">
-          <iframe 
+          <iframe
+            title={`Map of ${property.address}`}
             src={`https://maps.google.com/maps?q=${encodeURIComponent(property.address)}&t=&z=14&ie=UTF8&iwloc=&output=embed`}
             className="prop-detail-map-iframe [border:0] [width:100%] [height:100%]"
             allowFullScreen={true} 

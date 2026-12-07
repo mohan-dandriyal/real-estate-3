@@ -7,11 +7,11 @@ export default function TeamsGridSection({ data }: { data: TeamData }) {
   return (
     <>
       
-      <section className="teams-grid-section bg-bg-light py-12 lg:py-20">
-        <div className="section-container [width:100%] [max-width:1320px] [margin:0_auto] [padding:0_24px] max-[768px]:[padding:0_16px] max-[768px]:[overflow-x:hidden] max-[768px]:[width:100%] max-[768px]:[padding:0_20px]">
+      <section className="teams-grid-section bg-bg-light section-space">
+        <div className="section-container section-shell">
           <div className="teams-grid-header mb-8 border-b border-border pb-6 text-left">
-            <div className="teams-grid-subtitle text-xs font-bold uppercase tracking-widest text-bronze">
-              <span className="teams-grid-subtitle-icon [color:var(--color-accent)] [opacity:0.5]"></span> {data.ui.subtitle}
+            <div className="teams-grid-subtitle section-kicker mb-3">
+              {data.ui.subtitle}
             </div>
             <h2>
               {data.ui.title}

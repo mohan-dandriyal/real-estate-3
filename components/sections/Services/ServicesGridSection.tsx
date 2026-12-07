@@ -6,7 +6,7 @@ import { heading, imageZoom, kicker, shell } from "../Home/HomeStyles";
 
 export default function ServicesGridSection({ data, services = [] }: { data: ServicesOverviewData; services?: ServiceItem[] }) {
   return (
-    <section className="bg-bg-light py-12 lg:py-20">
+    <section className="bg-bg-light section-space">
       <div className={shell}>
         <Reveal className="mb-8 grid gap-4 border-b border-border pb-7 lg:grid-cols-[1.25fr_.65fr] lg:items-end lg:gap-10">
           <div><p className={kicker}>{data.tagline}</p><h2 className={`${heading} mt-2`}>{data.title}</h2></div>

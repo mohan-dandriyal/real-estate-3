@@ -40,10 +40,9 @@ export default function HomeHero({ data }: { data: HomeHeroData }) {
           </motion.div>
         </AnimatePresence>
       </motion.div>
-      <div className="absolute inset-0 -z-20 bg-[linear-gradient(90deg,rgba(248,248,243,.86),rgba(248,248,243,.51)_40%,rgba(248,248,243,0)_78%)]" />
-      <div className="absolute inset-0 -z-10 bg-[linear-gradient(0deg,#f8f8f3_5%,rgba(248,248,243,.98)_14%,rgba(248,248,243,.83)_31%,transparent_69%)]" />
+      <div aria-hidden="true" className="home-hero-overlay pointer-events-none absolute inset-0 -z-10" />
 
-      <div className="mx-auto grid w-full max-w-[1560px] items-end gap-8 px-5 pb-9 pt-24 sm:px-10 sm:pb-12 lg:grid-cols-[minmax(0,1fr)_minmax(240px,320px)] lg:gap-12 lg:px-14 lg:pb-16">
+      <div className="section-shell grid items-end gap-8 pb-9 pt-24 sm:pb-12 lg:grid-cols-[minmax(0,1fr)_minmax(240px,320px)] lg:gap-12 lg:pb-16">
         <div>
           <motion.p initial={reduced ? false : { opacity: 0, x: -18 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: .6, ease }} className="mb-5 inline-flex items-center gap-2 border border-border bg-surface px-3 py-2 text-[.72rem] font-bold uppercase tracking-[.18em]">
             <span className="size-2 rounded-full bg-accent" aria-hidden="true" /> Residential design &amp; renovation
@@ -73,8 +72,8 @@ export default function HomeHero({ data }: { data: HomeHeroData }) {
       </div>
 
       <div className="border-t border-border bg-bg-light backdrop-blur-md">
-        <div className="mx-auto flex max-w-[1560px] flex-wrap items-center justify-between gap-2 px-5 py-2 sm:px-10 lg:px-14">
-          <Link href={data.secondaryBtnLink} className="group flex min-h-11 items-center gap-2 text-xs font-bold uppercase tracking-[.13em] text-text hover:text-accent">
+        <div className="section-shell flex flex-wrap items-center justify-between gap-2 py-2">
+          <Link href={data.secondaryBtnLink} className="button-motion group flex min-h-11 items-center gap-2 text-xs font-bold uppercase tracking-[.13em] text-text hover:text-accent">
             <ArrowDown size={16} aria-hidden="true" className="text-accent motion-safe:transition-transform motion-safe:group-hover:translate-y-1" />{data.secondaryBtnText}
           </Link>
           {data.slides.length > 1 && (

@@ -7,9 +7,11 @@ export default function TestimonialsSection({ data }: { data: TestimonialData })
   const [featured, ...rest] = data.testimonials;
 
   return (
-    <section className="border-b border-border bg-bg-light py-12 lg:py-24">
+    <section className="border-b border-border bg-bg-light section-space">
       <div className={`${shell} grid gap-7 lg:grid-cols-[.75fr_1.5fr] lg:gap-10`}>
-        <Reveal><p className={kicker}>From our clients</p><h2 className={`${heading} mt-3`}>{data.ui.sectionTitle}</h2></Reveal>
+        <div className="lg:sticky lg:top-24 lg:self-start">
+          <Reveal><p className={kicker}>From our clients</p><h2 className={`${heading} mt-3`}>{data.ui.sectionTitle}</h2></Reveal>
+        </div>
         <div className="grid gap-2">
           {[...(featured ? [featured] : []), ...rest.slice(0, 2)].map((person, index) => (
             <Reveal key={person.id} delay={index * .05}>

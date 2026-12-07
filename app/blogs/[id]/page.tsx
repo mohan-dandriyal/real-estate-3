@@ -15,7 +15,7 @@ export default async function BlogDetail({ params }: { params: Promise<{ id: str
   const blog = blogs.find((item) => item.id === id);
   if (!blog) notFound();
   return <>
-    <PageBanner data={sections.PageBanner.variants.RealEstateBlogDetailPageBanner1} />
+    <PageBanner data={{ ...sections.PageBanner.variants.RealEstateBlogDetailPageBanner1, backgroundImage: blog.image, backgroundImageAlt: "" }} />
     <PageBody className={editorialGrid}>
         <BlogDetailSection blog={blog} data={sections.BlogDetail.variants.RealEstateBlogDetail1} />
         <aside className="grid min-w-0 gap-3 lg:sticky lg:top-36">

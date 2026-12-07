@@ -10,10 +10,10 @@ function PerkIcon({ type }: { type: string }) {
 
 export default function CareerIntroSection({ data }: { data: CareerIntroData }) {
   return (
-    <section className="career-intro-section bg-bg-light py-12 lg:py-20">
+    <section className="career-intro-section bg-bg-light section-space">
       <div className="career-intro-container mx-auto grid max-w-[1440px] items-center gap-7 px-5 sm:px-8 lg:grid-cols-[1.15fr_.85fr] lg:px-12">
         <div className="career-intro-content [flex:1]">
-          <div className="career-intro-tagline [color:var(--color-accent)] [font-weight:600] [letter-spacing:0.1em] [margin-bottom:16px] [text-transform:uppercase]">{data.tagline}</div>
+          <div className="career-intro-tagline section-kicker mb-3">{data.tagline}</div>
           <h2 className="career-intro-title [margin-bottom:24px]">{data.title}</h2>
           <div className="heading-decorator [display:flex] [align-items:center] [gap:6px] [margin-bottom:32px]"><div className="decorator-line [width:45px] [height:5px] [background-color:var(--color-accent)] [border-radius:10px]"/><div className="decorator-dot [width:8px] [height:8px] [background-color:var(--color-accent)] [border-radius:50%]"/></div>
           <p className="career-intro-desc [color:var(--color-text-light)] [font-size:1.05rem] [line-height:1.8] [margin-bottom:24px]">{data.description}</p>

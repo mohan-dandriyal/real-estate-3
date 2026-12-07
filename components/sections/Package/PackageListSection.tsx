@@ -7,10 +7,10 @@ export default function PackageListSection({ data }: { data: PackageData }) {
   return (
     <>
       
-      <section className="pkg-section bg-bg-light py-12 lg:py-20">
-        <div className="section-container [width:100%] [max-width:1320px] [margin:0_auto] [padding:0_24px] max-[768px]:[padding:0_16px] max-[768px]:[overflow-x:hidden] max-[768px]:[width:100%] max-[768px]:[padding:0_20px]">
+      <section className="pkg-section bg-bg-light section-space">
+        <div className="section-container section-shell">
           <div className="pkg-header mb-8 border-b border-border pb-6 text-left">
-            <div className="pkg-subtitle [color:var(--color-accent)] [font-weight:600] [letter-spacing:0.05em] [margin-bottom:16px] [display:inline-block] [padding:4px_16px] [background-color:rgba(var(--accent-rgb),0.1)] [border-radius:20px]">
+            <div className="pkg-subtitle section-kicker mb-3">
               {data.ui.subtitle}
             </div>
             <h2 className="pkg-title max-w-prose">

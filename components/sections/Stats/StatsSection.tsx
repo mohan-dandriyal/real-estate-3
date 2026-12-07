@@ -11,7 +11,7 @@ export default function StatsSection({ data }: { data: StatsData }) {
       <section className="stats-section relative overflow-hidden bg-bg-alt py-10 text-text lg:py-14">
         <img src={data.backgroundImage} alt="" className="[position:absolute] [inset:0] [width:100%] [height:100%] [object-fit:cover] [z-index:0]" />
         <div className="[position:absolute] [inset:0] [background:rgba(237,242,237,0.92)] [z-index:0]"></div>
-        <div className="section-container [position:relative] [z-index:1] [width:100%] [max-width:1320px] [margin:0_auto] [padding:0_24px] max-[768px]:[padding:0_16px] max-[768px]:[overflow-x:hidden] max-[768px]:[width:100%] max-[768px]:[padding:0_20px]">
+        <div className="section-container [position:relative] [z-index:1] section-shell">
           <div className="stats-grid grid grid-cols-2 gap-5 lg:grid-cols-4">
             {stats.map((stat, index: number) => (
               <div key={index} className={`stat-box max-[768px]:[border-right:none] max-[768px]:[padding-right:0] ${index !== stats.length - 1 ? '[border-right:1px_solid_var(--color-border)] [padding-right:40px]' : '[border-right:none] [padding-right:0]'}`} >

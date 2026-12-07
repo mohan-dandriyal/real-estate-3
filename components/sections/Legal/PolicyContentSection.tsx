@@ -11,7 +11,7 @@ export default function PolicyContentSection({ policyData, terms, introText }: {
         <nav className="border border-border bg-bg-alt p-4 lg:p-5" aria-label="On this page">
           <ul className="flex flex-wrap gap-2">
             {terms.map((term, index) => (
-              <li key={term.title}><a href={`#${id}-${index}`} className="block border border-border px-3 py-2 text-xs font-bold hover:border-accent hover:text-accent">{term.title}</a></li>
+              <li key={term.title}><a href={`#${id}-${index}`} className="button-motion block border border-border px-3 py-2 text-xs font-bold hover:border-accent hover:text-accent">{term.title}</a></li>
             ))}
           </ul>
         </nav>

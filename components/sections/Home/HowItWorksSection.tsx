@@ -16,7 +16,7 @@ export default function HowItWorksSection({ data }: { data: HighlightData }) {
   const step = data.steps[active];
 
   return (
-    <section ref={region} className="interior-rule overflow-hidden border-y border-border bg-bg-alt py-12 lg:py-24">
+    <section ref={region} className="interior-rule overflow-hidden border-y border-border bg-bg-alt section-space">
       <div className={shell}>
         <Reveal className="mb-8"><p className={kicker}>{data.tagline}</p><h2 className={`${heading} mt-3`}>{data.title}</h2></Reveal>
         <div className="relative mb-4 pt-3">

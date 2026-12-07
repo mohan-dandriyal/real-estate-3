@@ -5,10 +5,10 @@ export default function TestimonialGridSection({ data }: { data: TestimonialData
   return (
     <>
       
-      <section className="testigrid-section bg-bg-alt py-12 lg:py-20">
-        <div className="section-container [width:100%] [max-width:1320px] [margin:0_auto] [padding:0_24px] max-[768px]:[padding:0_16px] max-[768px]:[overflow-x:hidden] max-[768px]:[width:100%] max-[768px]:[padding:0_20px]">
+      <section className="testigrid-section bg-bg-alt section-space">
+        <div className="section-container section-shell">
           <div className="testigrid-header mb-8 border-b border-border pb-6 text-left">
-            <div className="testigrid-subtitle [color:var(--color-accent)] [font-weight:600] [letter-spacing:0.1em] [margin-bottom:16px] [text-transform:uppercase]">
+            <div className="testigrid-subtitle section-kicker mb-3">
               {data.gridSubtitle}
             </div>
             <h2 className="testigrid-title [margin-bottom:24px]">{data.gridTitle}</h2>

@@ -43,35 +43,23 @@ export default function ServiceDetailContentSection({ service, data }: { service
           </div>
         </div>
 
-        <div>
-          <h3 className="service-detail-title [font-size:1.5rem] [margin-bottom:24px] [margin-bottom:32px]" >{data.processTitle}</h3>
-          <p className="service-detail-desc [color:var(--color-text-light)] [margin-bottom:24px] [line-height:1.6]">
-            {service.processDesc}
-          </p>
-
-          <div className="service-process-grid mb-6 grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
-            {service.processSteps.map((step, i: number) => (
-              <div key={i} className="service-process-step [display:flex] [flex-direction:column] [align-items:center]">
-                <div className="service-process-circle [width:220px] [height:220px] [border-radius:50%] [border:2px_dotted_var(--color-accent)] [display:flex] [align-items:center] [justify-content:center] [position:relative] [padding:8px]">
-                  {/* Inner solid border containing text */}
-                  <div className="service-process-inner-circle [width:100%] [height:100%] [border-radius:50%] [border:1px_solid_var(--color-accent)] [display:flex] [flex-direction:column] [align-items:center] [justify-content:center] [padding:16px]">
-                    <h4 className="service-process-step-title [font-size:1.25rem] [margin-bottom:12px] [font-weight:700] [color:var(--color-text)]">{step.title}</h4>
-                    <p className="service-process-step-desc [font-size:0.85rem] [color:var(--color-text-light)] [line-height:1.6] [margin:0]">{step.desc}</p>
-                  </div>
-                  
-                  {/* Overlapping icon circle at top-left */}
-                  <div className="service-process-icon-box [position:absolute] [top:-10px] [left:0px] [width:64px] [height:64px] [background-color:var(--color-accent)] [color:#fff] [border-radius:50%] [display:flex] [align-items:center] [justify-content:center] [box-shadow:0_4px_12px_rgba(var(--accent-rgb),0.3)]">
-                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d={step.iconPath} /></svg>
-                  </div>
+        <section className="border-t border-border pt-6" aria-labelledby="service-process-title">
+          <h3 id="service-process-title" className="font-heading text-2xl font-bold">{data.processTitle}</h3>
+          <p className="mb-5 mt-3 text-sm leading-relaxed text-text-light">{service.processDesc}</p>
+          <ol className="divide-y divide-border border-y border-border">
+            {service.processSteps.map((step, index) => (
+              <li key={step.title} className="grid grid-cols-[auto_1fr] items-start gap-4 py-4">
+                <span aria-hidden="true" className="grid size-10 place-items-center bg-accent-soft font-heading text-sm font-bold text-accent">{String(index + 1).padStart(2, "0")}</span>
+                <div>
+                  <h4 className="font-heading text-lg font-bold">{step.title}</h4>
+                  <p className="mt-1 text-sm leading-relaxed text-text-light">{step.desc}</p>
                 </div>
-              </div>
+              </li>
             ))}
-          </div>
-          
-          <p className="service-detail-desc [color:var(--color-text-light)] [margin-bottom:24px] [line-height:1.6] [margin-bottom:0]" >
-            {data.closingText}
-          </p>
-        </div>
+          </ol>
+          <p className="mt-5 text-sm leading-relaxed text-text-light">{data.closingText}</p>
+        </section>
+
       </div>
     </>
   );

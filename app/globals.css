@@ -4,6 +4,7 @@
 
 @layer base {
   :root {
+    --section-padding: 2rem;
     color-scheme: light;
     --font-primary: var(--site-body), Arial, sans-serif;
     --font-heading: var(--site-heading), Arial, sans-serif;
@@ -51,7 +52,51 @@
 }
 
 .site-interior h1 { font-size: clamp(2.35rem, 6.3vw, 5.45rem); }
-.site-interior h2 { font-size: clamp(1.85rem, 3.8vw, 3.55rem); }
+.section-heading,
+.site-interior h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(2.15rem, 4.6vw, 4.9rem);
+  font-weight: 700;
+  line-height: .91;
+  letter-spacing: -.075em;
+  text-wrap: balance;
+}
+
+.section-kicker {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  color: var(--color-accent);
+  font-size: .7rem;
+  font-weight: 800;
+  letter-spacing: .19em;
+  text-transform: uppercase;
+}
+
+.section-kicker::before {
+  content: "";
+  flex: 0 0 1.25rem;
+  height: 1px;
+  background: currentColor;
+}
+
+.section-shell {
+  width: 100%;
+  max-width: 1560px;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+.section-space { padding-block: var(--section-padding); }
+
+@media (min-width: 640px) {
+  .section-shell { padding-inline: 2.5rem; }
+}
+
+@media (min-width: 1024px) {
+  .section-shell { padding-inline: 3.5rem; }
+  :root { --section-padding: 3.5rem; }
+}
 
 .site-interior :is(.cta-banner-title, .contact-form-title, .form-section-title, .faq-form-title),
 .site-interior aside h2 { font-size: clamp(1.4rem, 2.6vw, 2.15rem); }
@@ -127,6 +172,51 @@
   }
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  :root :where(
+    button:not([data-button-motion="card"]), input:is([type="button"], [type="reset"], [type="submit"]),
+    summary, [role="button"], a[href]:is(.button-motion, .inline-flex, .bg-accent, [class*="btn-"], .cta-banner-phone-link),
+    article:has(> button[data-button-motion="card"])
+  ) {
+    transition-property: translate, scale, background-color, border-color, color, box-shadow, opacity;
+    transition-duration: 190ms;
+    transition-timing-function: cubic-bezier(.22, 1, .36, 1);
+  }
+
+  @media (hover: hover) {
+    :where(
+      button:not([data-button-motion="card"]), input:is([type="button"], [type="reset"], [type="submit"]),
+      summary, [role="button"], a[href]:is(.button-motion, .inline-flex, .bg-accent, [class*="btn-"], .cta-banner-phone-link),
+      article:has(> button[data-button-motion="card"])
+    ):not(:disabled, [aria-disabled="true"]):hover {
+      translate: 0 var(--button-lift, -2px);
+    }
+  }
+
+  :where(
+    button:not([data-button-motion="card"]), input:is([type="button"], [type="reset"], [type="submit"]),
+    summary, [role="button"], a[href]:is(.button-motion, .inline-flex, .bg-accent, [class*="btn-"], .cta-banner-phone-link)
+  ):not(:disabled, [aria-disabled="true"]):is(:active, :focus-visible),
+  article:has(> button[data-button-motion="card"]:is(:active, :focus-visible)) {
+    translate: 0 var(--button-lift, -2px);
+  }
+
+  :where(
+    button:not([data-button-motion="card"]), input:is([type="button"], [type="reset"], [type="submit"]),
+    summary, [role="button"], a[href]:is(.button-motion, .inline-flex, .bg-accent, [class*="btn-"], .cta-banner-phone-link)
+  ):not(:disabled, [aria-disabled="true"]):active,
+  article:has(> button[data-button-motion="card"]:active) {
+    translate: 0 0;
+    scale: var(--button-press, .97);
+    transition-duration: 85ms;
+  }
+
+  [data-button-motion="photo"], article:has(> button[data-button-motion="card"]) {
+    --button-lift: -1px;
+    --button-press: .99;
+  }
+}
+
 @keyframes title-enter {
   from { opacity: .35; translate: 0 28px; }
   to { opacity: 1; translate: 0 0; }
@@ -140,3 +230,32 @@
   to { opacity: 1; translate: 0 0; }
 }
 
+
+.home-hero-overlay {
+  background: linear-gradient(
+    to top,
+    color-mix(in srgb, var(--color-bg-light) 84%, transparent) 8%,
+    color-mix(in srgb, var(--color-bg-light) 80%, transparent) 26%,
+    color-mix(in srgb, var(--color-bg-light) 66%, transparent) 55%,
+    color-mix(in srgb, var(--color-bg-light) 22%, transparent) 75%,
+    transparent 94%
+  );
+}
+
+@media (min-width: 1024px) {
+  .home-hero-overlay {
+    background:
+      radial-gradient(
+        ellipse at 10% 76%,
+        color-mix(in srgb, var(--color-bg-light) 82%, transparent),
+        transparent 68%
+      ),
+      linear-gradient(
+        to top,
+        color-mix(in srgb, var(--color-bg-light) 80%, transparent) 8%,
+        color-mix(in srgb, var(--color-bg-light) 75%, transparent) 22%,
+        color-mix(in srgb, var(--color-bg-light) 45%, transparent) 42%,
+        transparent 70%
+      );
+  }
+}

@@ -95,7 +95,7 @@ export default function CareerApplyFormSection({ data }: { data: CareerFormData 
               <textarea placeholder={data.coverLetterPlaceholder} rows={5} className="career-input career-textarea [width:100%] [padding:12px] [border:1px_solid_var(--color-border)] [border-radius:4px] [resize:vertical]"></textarea>
             </div>
 
-            <button type="submit" disabled={isSubmitting} className="btn-primary career-submit-btn [display:inline-flex] [align-items:center] [justify-content:center] [background-color:var(--color-accent)] [color:#fff] [padding:14px_28px] [border-radius:4px] [font-weight:500] [font-size:0.95rem] [transition:all_0.3s_ease] hover:[background-color:var(--color-accent-hover)] hover:[transform:translateY(-2px)] max-[768px]:[font-size:0.95rem] max-[768px]:[padding:8px_16px] [padding:16px_32px] [display:inline-block] [margin-top:16px] [width:fit-content] [opacity:1] disabled:[opacity:0.7]">
+            <button type="submit" disabled={isSubmitting} className="btn-primary career-submit-btn [display:inline-flex] [align-items:center] [justify-content:center] [background-color:var(--color-accent)] [color:#fff] [padding:14px_28px] [border-radius:4px] [font-weight:500] [font-size:0.95rem] [transition:all_0.3s_ease] hover:[background-color:var(--color-accent-hover)] max-[768px]:[font-size:0.95rem] max-[768px]:[padding:8px_16px] [padding:16px_32px] [display:inline-block] [margin-top:16px] [width:fit-content] [opacity:1] disabled:[opacity:0.7]">
               {isSubmitting ? (data.submittingText) : (data.submitButtonText)}
             </button>
           </div>

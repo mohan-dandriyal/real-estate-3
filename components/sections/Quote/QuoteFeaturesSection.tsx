@@ -11,7 +11,7 @@ function QuoteIcon({ type }: { type: string }) {
 export default function QuoteFeaturesSection({ data }: { data: QuoteFeaturesData }) {
   return (
     <section className="quote-features-section [background-color:var(--color-bg-alt)] [padding:0_0_20px_0]">
-      <div className="section-container [width:100%] [max-width:1320px] [margin:0_auto] [padding:0_24px] max-[768px]:[padding:0_20px]">
+      <div className="section-container section-shell">
         <div className="grid-responsive-4 quote-features-grid [display:grid] [grid-template-columns:repeat(4,_1fr)] max-[992px]:[grid-template-columns:repeat(2,_1fr)] max-[768px]:[grid-template-columns:1fr] [background-color:var(--color-surface)] [border:1px_solid_var(--color-border)] [border-radius:16px] [box-shadow:0_4px_24px_rgba(0,0,0,0.03)] [padding:32px]">
           {data.features.map((feature) => (
             <div key={feature.title} className="feature-item quote-feature-item [display:flex] [align-items:center] [gap:20px] max-[992px]:[border-right:none] max-[992px]:[padding:0]">

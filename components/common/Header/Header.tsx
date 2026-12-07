@@ -32,7 +32,7 @@ export default function Header({ data }: { data: HeaderData }) {
 
   return (
     <header className="sticky top-0 z-[100] border-b border-border bg-bg-light text-text backdrop-blur-md">
-      <div className="mx-auto flex min-h-[66px] max-w-[1560px] items-center justify-between gap-3 px-5 sm:px-10 lg:px-14">
+      <div className="section-shell flex min-h-[66px] items-center justify-between gap-3">
         <Link href={data.logoUrl} onClick={() => setOpen(false)} aria-label="Associates Property home" className="flex shrink-0 items-center gap-2 font-heading text-[.9rem] font-bold leading-none tracking-[-.03em] sm:text-lg">
           <svg className="size-8 text-accent sm:size-9" viewBox="0 0 36 36" fill="none" aria-hidden="true">
             <path d="M4 29 18 5l14 24H4Z" stroke="currentColor" strokeWidth="1.6" /><path d="M10 29 23 14m-7 15 10-10M13 17h10" stroke="currentColor" strokeWidth="1.6" />
@@ -68,7 +68,7 @@ export default function Header({ data }: { data: HeaderData }) {
       <AnimatePresence>
         {open && (
           <motion.div id="site-menu" initial={reduce ? false : { opacity: 0, y: -14, clipPath: "inset(0 0 100% 0)" }} animate={{ opacity: 1, y: 0, clipPath: "inset(0 0 0% 0)" }} exit={{ opacity: 0, y: -10 }} transition={{ duration: reduce ? 0 : .42, ease: easing }} className="absolute inset-x-0 top-full max-h-[calc(100dvh-66px)] overflow-y-auto border-b border-border bg-surface">
-            <div className="mx-auto grid max-w-[1560px] gap-8 px-5 py-7 sm:px-10 lg:grid-cols-[1.4fr_1fr] lg:px-14">
+            <div className="section-shell grid gap-8 py-7 lg:grid-cols-[1.4fr_1fr]">
               <nav className="grid content-start gap-x-6 sm:grid-cols-2" aria-label="Site menu">
                 {data.navigation.map((item) => (
                   <div key={`${item.label}-${item.url}`} className="border-b border-border py-2">

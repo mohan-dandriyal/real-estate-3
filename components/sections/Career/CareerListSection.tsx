@@ -7,10 +7,10 @@ export default function CareerListSection({ data }: { data: CareerJobsData }) {
   return (
     <>
       
-      <section className="career-list-section bg-bg-alt py-12 lg:py-20">
-        <div className="section-container [width:100%] [max-width:1320px] [margin:0_auto] [padding:0_24px] max-[768px]:[padding:0_16px] max-[768px]:[overflow-x:hidden] max-[768px]:[width:100%] max-[768px]:[padding:0_20px]">
+      <section className="career-list-section bg-bg-alt section-space">
+        <div className="section-container section-shell">
           <div className="career-list-header mb-7 border-b border-border pb-6 text-left">
-            <div className="career-list-tagline [color:var(--color-accent)] [font-weight:600] [letter-spacing:0.1em] [margin-bottom:16px] [text-transform:uppercase]">
+            <div className="career-list-tagline section-kicker mb-3">
               {data.ui.tagline}
             </div>
             <h2>{data.ui.title}</h2>

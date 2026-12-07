@@ -1,10 +1,10 @@
 import type { BrochureIntroData } from '@/type/section';
 export default function BrochureIntroSection({ data }: { data: BrochureIntroData }) {
   return (
-    <section className="brochure-intro-section bg-bg-light py-10 lg:py-16">
+    <section className="brochure-intro-section bg-bg-light section-space">
       <div className="brochure-intro-container mx-auto grid w-full max-w-[1440px] items-center gap-6 px-5 sm:px-8 lg:grid-cols-[.85fr_1fr] lg:gap-12 lg:px-12">
         <div className="brochure-intro-text [flex:1]">
-          <div className="brochure-intro-tagline [color:var(--color-accent)] [font-weight:600] [letter-spacing:0.1em] [margin-bottom:16px] [text-transform:uppercase]">{data.tagline}</div>
+          <div className="brochure-intro-tagline section-kicker mb-3">{data.tagline}</div>
           <h2 className="brochure-intro-title [margin-bottom:24px]">{data.titleStart}<br />{data.titleEnd}</h2>
           <div className="heading-decorator [display:flex] [align-items:center] [gap:6px] [margin-bottom:32px]"><div className="decorator-line [width:45px] [height:5px] [background-color:var(--color-accent)] [border-radius:10px]"/><div className="decorator-dot [width:8px] [height:8px] [background-color:var(--color-accent)] [border-radius:50%]"/></div>
           <p className="brochure-intro-desc [color:var(--color-text-light)] [font-size:1.05rem] [line-height:1.8] [max-width:500px]">{data.description}</p>

@@ -151,7 +151,7 @@ export default function QuoteFormSection({ data }: { data: QuoteFormData }) {
             </div>
           </div>
 
-          <button type="submit" disabled={isSubmitting} className="btn-primary quote-submit-btn [display:inline-flex] [align-items:center] [justify-content:center] [background-color:var(--color-accent)] [color:#fff] [padding:14px_28px] [border-radius:4px] [font-weight:500] [font-size:0.95rem] [transition:all_0.3s_ease] hover:[background-color:var(--color-accent-hover)] hover:[transform:translateY(-2px)] max-[768px]:[font-size:0.95rem] max-[768px]:[padding:8px_16px] [width:100%] [padding:16px] [display:flex] [gap:8px] [font-size:1.1rem] [opacity:1] disabled:[opacity:0.7]">
+          <button type="submit" disabled={isSubmitting} className="btn-primary quote-submit-btn [display:inline-flex] [align-items:center] [justify-content:center] [background-color:var(--color-accent)] [color:#fff] [padding:14px_28px] [border-radius:4px] [font-weight:500] [font-size:0.95rem] [transition:all_0.3s_ease] hover:[background-color:var(--color-accent-hover)] max-[768px]:[font-size:0.95rem] max-[768px]:[padding:8px_16px] [width:100%] [padding:16px] [display:flex] [gap:8px] [font-size:1.1rem] [opacity:1] disabled:[opacity:0.7]">
             {isSubmitting ? (data.submittingText) : (data.submitButtonText)}
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
           </button>
