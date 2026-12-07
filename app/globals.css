@@ -1,0 +1,149 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-primary: var(--site-body), Arial, sans-serif;
+    --font-heading: var(--site-heading), Georgia, serif;
+    --color-primary: #201f1d;
+    --color-accent: #bb482b;
+    --accent-rgb: 187, 72, 43;
+    --color-accent-hover: #96351f;
+    --color-accent-soft: #efe0d4;
+    --color-bronze: #8b5032;
+    --color-text: #272421;
+    --color-text-light: #625b54;
+    --color-bg-light: #f7f3ed;
+    --color-bg-alt: #f1eae1;
+    --color-surface: #fffcf7;
+    --color-border: #ded5cb;
+  }
+
+  body {
+    font-family: var(--font-primary);
+    background-color: var(--color-bg-light);
+    color: var(--color-text);
+  }
+
+  :where(a, button, summary, input, select, textarea):focus-visible {
+    outline: 2px solid var(--color-bronze);
+    outline-offset: 3px;
+  }
+}
+
+.site-interior > :is(section, main > section).bg-surface,
+.site-interior > :is(section, main > section)[class~="[background-color:var(--color-surface)]"] {
+  background-color: var(--color-bg-light);
+}
+
+.site-interior :is(h1, h2, .contact-form-title, .form-section-title, .faq-form-title, .cta-banner-title) {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  line-height: 1.04;
+  letter-spacing: -.025em;
+  text-wrap: balance;
+}
+
+.site-interior h1 {
+  font-size: clamp(2.65rem, 6vw, 5.65rem);
+}
+
+.site-interior h2 {
+  font-size: clamp(2rem, 4vw, 3.65rem);
+}
+
+.site-interior :is(.cta-banner-title, .contact-form-title, .form-section-title, .faq-form-title),
+.site-interior aside h2 {
+  font-size: clamp(1.75rem, 3vw, 2.65rem);
+}
+
+.site-interior :is(input, select, textarea):not([type="checkbox"], [type="radio"], [type="range"], [type="hidden"]) {
+  border-color: var(--color-border);
+  border-radius: .5rem;
+  background-color: var(--color-surface);
+}
+
+.site-interior :is(input, select, textarea):focus {
+  border-color: var(--color-bronze);
+}
+
+.site-interior :is(a, button):is([type="submit"], .bg-accent, [class*="bg-[var(--color-accent)]"], [class*="background-color:var(--color-accent)"]) {
+  border-radius: 9999px;
+}
+
+.site-interior :is([class$="-card"], [class*="-card "], .pkg-card, .sidebar-widget, .enquiry-form-box, .faq-form-box) {
+  border-color: var(--color-border);
+}
+
+.site-interior :is(.prop-list-card, .services-grid-card, .award-card, .testigrid-card, .pkg-card, .teams-grid-card, .brochure-list-card, .sitemap-group-card, .career-list-job-card, .partner-logo-box) {
+  border-radius: .65rem;
+  box-shadow: 0 4px 16px rgb(54 37 21 / 7%);
+}
+
+.site-interior .cta-banner {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  border-radius: .65rem;
+}
+
+.site-interior .cta-banner :is(.cta-banner-title, .cta-banner-desc) {
+  color: var(--color-bg-light);
+}
+
+.site-interior .cta-banner .cta-banner-title-highlight {
+  color: #efbd8c;
+}
+
+.site-interior .cta-banner .cta-banner-phone-link {
+  border-radius: 9999px;
+  border-color: var(--color-border);
+  color: var(--color-primary);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .site-interior :is([data-page-enter], [data-page-enter-image]) {
+    animation: site-enter 650ms cubic-bezier(.22, 1, .36, 1);
+  }
+
+  .site-interior [data-scroll-enter] {
+    animation: site-enter 540ms cubic-bezier(.22, 1, .36, 1);
+  }
+
+  .site-interior :is(.prop-list-card, .services-grid-card, .award-card, .pkg-card, .teams-grid-card, .gallery-portfolio-card, .brochure-list-card, .career-list-job-card, .partner-logo-box) {
+    transition: translate 260ms ease, box-shadow 260ms ease;
+  }
+
+  .site-interior :is(.prop-list-card, .services-grid-card, .award-card, .pkg-card, .teams-grid-card, .gallery-portfolio-card, .brochure-list-card, .career-list-job-card, .partner-logo-box):is(:hover, :focus-within) {
+    translate: 0 -4px;
+    box-shadow: 0 12px 24px rgb(54 37 21 / 12%);
+  }
+
+  .site-interior :is(a, button):is([type="submit"], .bg-accent, [class*="bg-[var(--color-accent)]"], [class*="background-color:var(--color-accent)"]):hover {
+    translate: 0 -2px;
+  }
+
+  .site-interior .cta-banner-phone-link {
+    transition: background-color 200ms, color 200ms;
+  }
+
+  .site-interior .cta-banner-phone-link:hover {
+    background-color: #efbd8c;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-interior *,
+  .site-interior *::before,
+  .site-interior *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@keyframes site-enter {
+  from { opacity: .5; translate: 0 14px; }
+  to { opacity: 1; translate: 0 0; }
+}
+

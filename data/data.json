@@ -1,0 +1,4257 @@
+{
+  "common": {
+    "Metadata": {
+      "title": "re/room | Real Estate Themes",
+      "description": "Homes built for life and growth.",
+      "language": "en"
+    },
+    "Header": {
+      "variants": {
+        "RealEstateHeader1": {
+          "logoText": "Daniel Aureon",
+          "navigation": [
+            {
+              "label": "Home",
+              "url": "/"
+            },
+            {
+              "label": "Company",
+              "url": "#",
+              "dropdown": true,
+              "dropdownItems": [
+                {
+                  "label": "About Us",
+                  "url": "/about"
+                },
+                {
+                  "label": "Our Team",
+                  "url": "/teams"
+                },
+                {
+                  "label": "Careers",
+                  "url": "/career"
+                },
+                {
+                  "label": "Testimonials",
+                  "url": "/testimonial"
+                },
+                {
+                  "label": "Awards",
+                  "url": "/awards"
+                },
+                {
+                  "label": "Partners",
+                  "url": "/partners"
+                }
+              ]
+            },
+            {
+              "label": "Services",
+              "url": "#",
+              "dropdown": true,
+              "dropdownItems": [
+                {
+                  "label": "All Services",
+                  "url": "/services"
+                },
+                {
+                  "label": "Building Construction",
+                  "url": "/services/building-construction"
+                },
+                {
+                  "label": "House Renovation",
+                  "url": "/services/house-renovation"
+                },
+                {
+                  "label": "Architecture Design",
+                  "url": "/services/architecture-design"
+                },
+                {
+                  "label": "Interior Design",
+                  "url": "/services/interior-design"
+                },
+                {
+                  "label": "Fixing & Support",
+                  "url": "/services/fixing-support"
+                }
+              ]
+            },
+            {
+              "label": "Properties",
+              "url": "/properties"
+            },
+            {
+              "label": "Gallery",
+              "url": "/gallery"
+            },
+            {
+              "label": "Resources",
+              "url": "#",
+              "dropdown": true,
+              "dropdownItems": [
+                {
+                  "label": "Blogs",
+                  "url": "/blogs"
+                },
+                {
+                  "label": "Brochure",
+                  "url": "/brochure"
+                },
+                {
+                  "label": "Pricing Packages",
+                  "url": "/package"
+                },
+                {
+                  "label": "FAQs",
+                  "url": "/faq"
+                }
+              ]
+            },
+            {
+              "label": "Contact Us",
+              "url": "/contact"
+            }
+          ],
+          "ctaText": "Get a Quote",
+          "ctaUrl": "/quote",
+          "links": [
+            {
+              "label": "Home",
+              "url": "/home-02"
+            },
+            {
+              "label": "About",
+              "url": "/about-02"
+            },
+            {
+              "label": "Our Work",
+              "url": "/properties"
+            },
+            {
+              "label": "Contact",
+              "url": "/contact-02"
+            }
+          ],
+          "logo": "/images/logo.png",
+          "logoAlt": "Property Logo",
+          "contactPhone": "(555) 555-5555",
+          "servicesNav": [
+            {
+              "label": "KITCHEN",
+              "icon": "kitchen",
+              "url": "/services/kitchen"
+            },
+            {
+              "label": "BATHROOM",
+              "icon": "bathroom",
+              "url": "/services/bathroom"
+            },
+            {
+              "label": "OUTDOORS",
+              "icon": "outdoors",
+              "url": "/services/outdoors"
+            },
+            {
+              "label": "BALCONY",
+              "icon": "balcony",
+              "url": "/services/balcony"
+            },
+            {
+              "label": "HOME OFFICE",
+              "icon": "home-office",
+              "url": "/services/home-office"
+            }
+          ],
+          "logoUrl": "/"
+        }
+      }
+    },
+    "Footer": {
+      "variants": {
+        "RealEstateFooter1": {
+          "description": "We bring pride and passion to every project that we undertake, with a professional team of designers, project managers and tradespeople.",
+          "company": [
+            {
+              "label": "Home",
+              "url": "/"
+            },
+            {
+              "label": "About Us",
+              "url": "/about"
+            },
+            {
+              "label": "Services",
+              "url": "/services"
+            },
+            {
+              "label": "Properties",
+              "url": "/properties"
+            },
+            {
+              "label": "Gallery",
+              "url": "/gallery"
+            }
+          ],
+          "services": [
+            {
+              "label": "Contact Us",
+              "url": "/contact"
+            },
+            {
+              "label": "Brochure",
+              "url": "/brochure"
+            },
+            {
+              "label": "Pricing Packages",
+              "url": "/package"
+            },
+            {
+              "label": "Our Team",
+              "url": "/teams"
+            },
+            {
+              "label": "Careers",
+              "url": "/career"
+            }
+          ],
+          "explore": [
+            {
+              "label": "Blogs",
+              "url": "/blogs"
+            },
+            {
+              "label": "Testimonials",
+              "url": "/testimonial"
+            },
+            {
+              "label": "Awards",
+              "url": "/awards"
+            },
+            {
+              "label": "Partners",
+              "url": "/partners"
+            },
+            {
+              "label": "Get a Quote",
+              "url": "/quote"
+            }
+          ],
+          "contact": {
+            "address": "Broadway, New York,\nNY, United States",
+            "phone": "(555) 555-5555",
+            "email": "contact@example.com",
+            "social": [
+              {
+                "label": "f",
+                "url": "#"
+              },
+              {
+                "label": "X",
+                "url": "#"
+              },
+              {
+                "label": "O",
+                "url": "#"
+              }
+            ]
+          },
+          "logo": "/images/property_logo.webp",
+          "copyright": "© 2026 Real Estate. All Rights Reserved | Designed by Lestow",
+          "legalLinks": [
+            {
+              "label": "Terms & Conditions",
+              "url": "/terms"
+            },
+            {
+              "label": "Privacy Policy",
+              "url": "/privacy-policy"
+            },
+            {
+              "label": "Cookie Policy",
+              "url": "/cookies-policy"
+            },
+            {
+              "label": "Sitemap",
+              "url": "/sitemap"
+            }
+          ],
+          "columnTitles": {
+            "company": "Company",
+            "services": "Services",
+            "explore": "Explore",
+            "contact": "Contact"
+          },
+          "logoUrl": "/"
+        }
+      }
+    },
+    "NotFound": {
+      "code": "404",
+      "title": "Page Not Found",
+      "description": "The page you are looking for does not exist.",
+      "buttonText": "Back to Home",
+      "buttonUrl": "/"
+    }
+  },
+  "categories": {
+    "Realestate": {
+      "templateComponents": {
+        "template-1": {
+          "shared": {
+            "Header": "RealEstateHeader1",
+            "Footer": "RealEstateFooter1",
+            "CtaBanner": "CtaBanner",
+            "Stats": "Stats"
+          },
+          "pages": {
+            "home": {
+              "components": [
+                {
+                  "key": "Banner",
+                  "component": "RealEstateBanner1"
+                },
+                {
+                  "key": "Features",
+                  "component": "RealEstateFeatures1"
+                },
+                {
+                  "key": "Highlight",
+                  "component": "RealEstateHighlight1"
+                },
+                {
+                  "key": "Featured",
+                  "component": "RealEstateFeatured1"
+                },
+                {
+                  "key": "LatestProjects",
+                  "component": "RealEstateLatestProject1"
+                },
+                {
+                  "key": "CitiesWeServe",
+                  "component": "RealEstateCities1"
+                },
+                {
+                  "key": "WhyChooseUs",
+                  "component": "RealEstateWhyChooseUs1"
+                },
+                {
+                  "key": "FeaturedDevelopers",
+                  "component": "RealEstateFeaturedDevelopers1"
+                },
+                {
+                  "key": "PropertyProcess",
+                  "component": "RealEstatePropertyProcess1"
+                },
+                {
+                  "key": "Testimonial",
+                  "component": "RealEstateTestimonial1"
+                },
+                {
+                  "key": "Awards",
+                  "component": "RealEstateAwards1"
+                },
+                {
+                  "key": "CompanyStatistics",
+                  "component": "RealEstateStats1"
+                },
+                {
+                  "key": "Blog",
+                  "component": "RealEstateBlog1"
+                },
+                {
+                  "key": "FAQ",
+                  "component": "RealEstateFAQ1"
+                },
+                {
+                  "key": "Contact",
+                  "component": "RealEstateContact1"
+                },
+                {
+                  "key": "InvestmentOpportunities",
+                  "component": "RealEstateInvestmentOpportunities1"
+                }
+              ]
+            },
+            "about": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "RealEstateAboutPageBanner1"
+                },
+                {
+                  "key": "AboutStory",
+                  "component": "RealEstateAboutStory1"
+                },
+                {
+                  "key": "ExperienceStats",
+                  "component": "RealEstateAboutStats1"
+                },
+                {
+                  "key": "PropertySearchCTA",
+                  "component": "RealEstateAboutCTA1"
+                },
+                {
+                  "key": "CompanyStatistics",
+                  "component": "RealEstateCompanyStatistics1"
+                },
+                {
+                  "key": "HistoryTabs",
+                  "component": "HistoryTabsSection"
+                },
+                {
+                  "key": "TeamMembers",
+                  "component": "TeamGrid"
+                },
+                {
+                  "key": "WorkProcess",
+                  "component": "WorkProcessSection"
+                }
+              ]
+            },
+            "awards": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "RealEstateAwardsPageBanner1"
+                },
+                {
+                  "key": "AwardsListing",
+                  "component": "RealEstateAwardsListing1"
+                },
+                {
+                  "key": "Stats",
+                  "component": "Stats"
+                },
+                {
+                  "key": "RecognitionPartners",
+                  "component": "PartnersGridSection"
+                }
+              ]
+            },
+            "blog": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "RealEstateBlogPageBanner1"
+                },
+                {
+                  "key": "BlogListing",
+                  "component": "RealEstateBlogListing1"
+                },
+                {
+                  "key": "BlogCategories",
+                  "component": "BlogCategories"
+                }
+              ]
+            },
+            "blog-detail": {
+              "expand": "BlogListing.blogs",
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "RealEstateBlogDetailPageBanner1"
+                },
+                {
+                  "key": "BlogDetail",
+                  "component": "RealEstateBlogDetail1"
+                }
+              ]
+            },
+            "buy-a-property": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "RealEstateBuyPropertyPageBanner1"
+                },
+                {
+                  "key": "PropertyCatalog",
+                  "component": "RealEstatePropertyCatalog1"
+                }
+              ]
+            },
+            "careers": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "RealEstateCareersPageBanner1"
+                },
+                {
+                  "key": "EmployeeBenefits",
+                  "component": "RealEstateCareerBenefits1"
+                },
+                {
+                  "key": "OpenPositions",
+                  "component": "RealEstateCareerJobs1"
+                },
+                {
+                  "key": "CareerApplyFormSection",
+                  "component": "RealEstateCareerApplyForm1"
+                },
+                {
+                  "key": "CareerIntro",
+                  "component": "CareerIntroSection"
+                }
+              ]
+            },
+            "community": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "RealEstateCommunityPageBanner1"
+                },
+                {
+                  "key": "CommunityImpact",
+                  "component": "RealEstateCSRImpactSection1"
+                },
+                {
+                  "key": "CommunityPrograms",
+                  "component": "RealEstateCSRPrograms1"
+                },
+                {
+                  "key": "DonationCTA",
+                  "component": "RealEstateCSRCTA1"
+                }
+              ]
+            },
+            "contact": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "RealEstateContactPageBanner1"
+                },
+                {
+                  "key": "ContactDetails",
+                  "component": "RealEstateContactDetails1"
+                },
+                {
+                  "key": "ContactFormSection",
+                  "component": "RealEstateContactForm1"
+                }
+              ]
+            },
+            "cookie-policy": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "RealEstateCookiePolicyPageBanner1"
+                },
+                {
+                  "key": "LegalContent",
+                  "component": "RealEstateCookieContent1"
+                },
+                {
+                  "key": "CtaBanner",
+                  "component": "CtaBanner"
+                }
+              ]
+            },
+            "disclaimer": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "RealEstateDisclaimerPageBanner1"
+                },
+                {
+                  "key": "LegalContent",
+                  "component": "RealEstateDisclaimerContent1"
+                },
+                {
+                  "key": "CtaBanner",
+                  "component": "CtaBanner"
+                }
+              ]
+            },
+            "gallery": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "RealEstateGalleryPageBanner1"
+                },
+                {
+                  "key": "GalleryCollection",
+                  "component": "RealEstateGalleryCollection1"
+                },
+                {
+                  "key": "CtaBanner",
+                  "component": "CtaBanner"
+                }
+              ]
+            },
+            "mission": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "RealEstateMissionPageBanner1"
+                },
+                {
+                  "key": "MissionPillars",
+                  "component": "RealEstateMissionPillars1"
+                },
+                {
+                  "key": "CompanyValues",
+                  "component": "RealEstateCompanyValues1"
+                }
+              ]
+            },
+            "projects": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "RealEstateProjectsPageBanner1"
+                },
+                {
+                  "key": "ProjectCatalog",
+                  "component": "RealEstateProjectCatalog1"
+                }
+              ]
+            },
+            "property-detail": {
+              "expand": "PropertyCatalog.properties",
+              "components": [
+                {
+                  "key": "PropertyOverview",
+                  "component": "RealEstatePropertyOverview1"
+                },
+                {
+                  "key": "PropertyAmenities",
+                  "component": "RealEstatePropertyAmenities1"
+                }
+              ]
+            },
+            "properties": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "RealEstatePropertiesPageBanner1"
+                },
+                {
+                  "key": "PropertyCatalog",
+                  "component": "RealEstatePropertyCatalog1"
+                },
+                {
+                  "key": "PropertySearch",
+                  "component": "PropertySearchSidebarWidget"
+                }
+              ]
+            },
+            "privacy": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "RealEstatePrivacyPageBanner1"
+                },
+                {
+                  "key": "LegalContent",
+                  "component": "RealEstatePrivacyContent1"
+                },
+                {
+                  "key": "CtaBanner",
+                  "component": "CtaBanner"
+                }
+              ]
+            },
+            "refund-policy": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "RealEstateRefundPolicyPageBanner1"
+                },
+                {
+                  "key": "LegalContent",
+                  "component": "RealEstateRefundContent1"
+                },
+                {
+                  "key": "CtaBanner",
+                  "component": "CtaBanner"
+                }
+              ]
+            },
+            "rent": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "RealEstateRentPageBanner1"
+                },
+                {
+                  "key": "RentalListing",
+                  "component": "RealEstateRentalListing1"
+                }
+              ]
+            },
+            "services": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "RealEstateServicesPageBanner1"
+                },
+                {
+                  "key": "ServicesOverview",
+                  "component": "RealEstateServicesOverview1"
+                },
+                {
+                  "key": "ServiceListing",
+                  "component": "RealEstateServiceListing1"
+                },
+                {
+                  "key": "ServicesCTA",
+                  "component": "RealEstateServicesCTA1"
+                }
+              ]
+            },
+            "sitemap": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "RealEstateSitemapPageBanner1"
+                },
+                {
+                  "key": "SitemapLinks",
+                  "component": "RealEstateSitemapLinks1"
+                },
+                {
+                  "key": "SitemapHeader",
+                  "component": "SitemapHeaderSection"
+                },
+                {
+                  "key": "CtaBanner",
+                  "component": "CtaBanner"
+                }
+              ]
+            },
+            "terms": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "RealEstateTermsPageBanner1"
+                },
+                {
+                  "key": "LegalContent",
+                  "component": "RealEstateTermsContent1"
+                },
+                {
+                  "key": "CtaBanner",
+                  "component": "CtaBanner"
+                }
+              ]
+            },
+            "teams": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "RealEstateTeamsPageBanner1"
+                },
+                {
+                  "key": "TeamMembers",
+                  "component": "TeamGrid"
+                }
+              ]
+            },
+            "team-detail": {
+              "expand": "TeamMembers.teams",
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "RealEstateTeamDetailPageBanner1"
+                },
+                {
+                  "key": "MemberProfile",
+                  "component": "TeamDetail"
+                }
+              ]
+            },
+            "package": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "RealEstatePackagePageBanner1"
+                },
+                {
+                  "key": "PricingPackages",
+                  "component": "PricingPackages"
+                }
+              ]
+            },
+            "partners": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "RealEstatePartnersPageBanner1"
+                },
+                {
+                  "key": "PartnerGrid",
+                  "component": "PartnerGrid"
+                },
+                {
+                  "key": "CtaBanner",
+                  "component": "CtaBanner"
+                }
+              ]
+            },
+            "faq": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "RealEstateFaqPageBanner1"
+                },
+                {
+                  "key": "FAQ",
+                  "component": "FAQ"
+                },
+                {
+                  "key": "FaqFormSection",
+                  "component": "RealEstateFaqForm1"
+                },
+                {
+                  "key": "SidebarSettings",
+                  "component": "BlogSidebarSettings"
+                }
+              ]
+            },
+            "brochure": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "RealEstateBrochurePageBanner1"
+                },
+                {
+                  "key": "BrochureDownload",
+                  "component": "RealEstateBrochure1"
+                },
+                {
+                  "key": "BrochureIntro",
+                  "component": "BrochureIntroSection"
+                },
+                {
+                  "key": "CtaBanner",
+                  "component": "CtaBanner"
+                }
+              ]
+            },
+            "quote": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "RealEstateQuotePageBanner1"
+                },
+                {
+                  "key": "QuoteHeader",
+                  "component": "QuoteHeaderSection"
+                },
+                {
+                  "key": "QuoteFormSection",
+                  "component": "RealEstateQuoteForm1"
+                },
+                {
+                  "key": "QuoteSidebar",
+                  "component": "QuoteSidebarWidget"
+                },
+                {
+                  "key": "QuoteFeatures",
+                  "component": "QuoteFeaturesSection"
+                }
+              ]
+            },
+            "enquiry": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "RealEstateEnquiryPageBanner1"
+                },
+                {
+                  "key": "EnquiryIntro",
+                  "component": "EnquiryContentSection"
+                },
+                {
+                  "key": "EnquiryFormSection",
+                  "component": "RealEstateEnquiryForm1"
+                },
+                {
+                  "key": "EnquiryFeatures",
+                  "component": "EnquiryFeaturesSection"
+                }
+              ]
+            },
+            "testimonial": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "RealEstateTestimonialPageBanner1"
+                },
+                {
+                  "key": "Testimonial",
+                  "component": "RealEstateTestimonial1"
+                },
+                {
+                  "key": "Stats",
+                  "component": "Stats"
+                },
+                {
+                  "key": "CtaBanner",
+                  "component": "CtaBanner"
+                }
+              ]
+            },
+            "career-detail": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "RealEstateCareerDetailPageBanner1"
+                },
+                {
+                  "key": "OpenPositions",
+                  "component": "RealEstateCareerJobs1"
+                },
+                {
+                  "key": "CareerApplySidebar",
+                  "component": "CareerApplySidebarWidget"
+                },
+                {
+                  "key": "CareerApplyFormSection",
+                  "component": "RealEstateCareerApplyForm1"
+                }
+              ],
+              "expand": "OpenPositions.careers"
+            },
+            "service-detail": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "RealEstateServiceDetailPageBanner1"
+                },
+                {
+                  "key": "ServiceListing",
+                  "component": "RealEstateServiceListing1"
+                },
+                {
+                  "key": "ServiceDetailSettings",
+                  "component": "ServiceDetailContentSection"
+                },
+                {
+                  "key": "SidebarSettings",
+                  "component": "ServiceSidebarSettings"
+                }
+              ],
+              "expand": "ServiceListing.services"
+            }
+          }
+        }
+      },
+      "sections": {
+        "CtaBanner": {
+          "variants": {
+            "CtaBanner": {
+              "titleStart": "Need Immediate ",
+              "titleHighlight": "Assistance?",
+              "description": "Our team is available to help you. Call us now for quick support and details.",
+              "phone": "+91 123 456 7890",
+              "phoneLink": "tel:+911234567890"
+            }
+          }
+        },
+        "Stats": {
+          "variants": {
+            "Stats": {
+              "stats": [
+                {
+                  "value": "25+",
+                  "label": "Awards Won"
+                },
+                {
+                  "value": "15+",
+                  "label": "Years of Excellence"
+                },
+                {
+                  "value": "500+",
+                  "label": "Happy Clients"
+                },
+                {
+                  "value": "200+",
+                  "label": "Projects Completed"
+                }
+              ],
+              "backgroundImage": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1600&q=80"
+            }
+          }
+        },
+        "Banner": {
+          "variants": {
+            "RealEstateBanner1": {
+              "slides": [
+                {
+                  "title": [
+                    "Homes",
+                    "shaped",
+                    "by light."
+                  ],
+                  "description": "Thoughtfully designed spaces for everyday living.",
+                  "image": "/images/hero-coastal-villa.jpg",
+                  "imageAlt": "Contemporary coastal villa with a shaded terrace and infinity pool",
+                  "primaryBtnText": "Book a viewing",
+                  "primaryBtnLink": "/book"
+                },
+                {
+                  "title": [
+                    "Room to",
+                    "gather."
+                  ],
+                  "description": "Kitchen renovations designed around the way you live.",
+                  "image": "/kitchen_reno.png",
+                  "imageAlt": "A renovated kitchen",
+                  "primaryBtnText": "Explore kitchens",
+                  "primaryBtnLink": "/services/kitchen"
+                },
+                {
+                  "title": [
+                    "Life",
+                    "outside."
+                  ],
+                  "description": "Bring everyday living outdoors with a space of your own.",
+                  "image": "/outdoors_reno.png",
+                  "imageAlt": "A renovated outdoor living space",
+                  "primaryBtnText": "Explore outdoor spaces",
+                  "primaryBtnLink": "/services/outdoors"
+                }
+              ]
+            }
+          }
+        },
+        "Features": {
+          "variants": {
+            "RealEstateFeatures1": {
+              "tagline": "ABOUT US",
+              "title": "We Are",
+              "description": "We are a full-service general contractor specializing in residential and commercial remodeling, renovations, and new construction. We have over 15 years of experience delivering top-notch projects for our clients.",
+              "learnMoreText": "LEARN MORE",
+              "image": "/bathroom_reno.png",
+              "imageAlt": "Interior",
+              "learnMoreUrl": "/about"
+            }
+          }
+        },
+        "Highlight": {
+          "variants": {
+            "RealEstateHighlight1": {
+              "title": "How it works",
+              "tagline": "From first conversation to final walkthrough",
+              "image": "/hero_worker.png",
+              "imageAlt": "Worker",
+              "steps": [
+                {
+                  "title": "Send a request",
+                  "desc": "Contact us with your project details and requirements."
+                },
+                {
+                  "title": "Take measurements",
+                  "desc": "Our experts will visit your site for precise measurements and planning."
+                },
+                {
+                  "title": "Approve budget",
+                  "desc": "We provide a detailed estimate for your approval."
+                },
+                {
+                  "title": "Confirm the plan",
+                  "desc": "Review the scope, finishes, and schedule with our team before work begins."
+                },
+                {
+                  "title": "Start construction",
+                  "desc": "Our team carries out the work and keeps you updated as the project progresses."
+                },
+                {
+                  "title": "Walk through the finished space",
+                  "desc": "Review the finished work with our team and go over any final details."
+                }
+              ]
+            }
+          }
+        },
+        "Featured": {
+          "variants": {
+            "RealEstateFeatured1": {}
+          }
+        },
+        "LatestProjects": {
+          "variants": {
+            "RealEstateLatestProject1": {
+              "properties": [
+                {
+                  "id": "modern-villa",
+                  "title": "Modern Villa",
+                  "price": "$1,200,000",
+                  "location": "New York",
+                  "image": "/kitchen_reno.png",
+                  "beds": 4,
+                  "baths": 3,
+                  "sqft": 3500,
+                  "address": "10765 Hillshire Ave, Baton Rouge, LA 70810, USA",
+                  "gallery": [
+                    "/office_reno.png",
+                    "/kitchen_reno.png",
+                    "/bathroom_reno.png",
+                    "/outdoors_reno.png"
+                  ],
+                  "description": "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.\n\nBut I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and I will give you a complete account of the system, and expound the actual teachings of the great explorer of the truth, the master-builder of human happiness.\n\nNor again is there anyone who loves or pursues or desires to obtain pain of itself, because it is pain, but because occasionally circumstances occur in which toil and pain can procure him some great pleasure.",
+                  "daysOnMarket": "124 Days",
+                  "pricePerSqft": "$ 186",
+                  "monthlyPayment": "$ 1497/Monthly",
+                  "mapImage": "/bathroom_reno.png",
+                  "tab": "KITCHEN"
+                },
+                {
+                  "id": "luxury-apartment",
+                  "title": "Luxury Apartment",
+                  "price": "$850,000",
+                  "location": "Los Angeles",
+                  "image": "/bathroom_reno.png",
+                  "beds": 3,
+                  "baths": 2,
+                  "sqft": 2100,
+                  "address": "10765 Hillshire Ave, Baton Rouge, LA 70810, USA",
+                  "gallery": [
+                    "/office_reno.png",
+                    "/kitchen_reno.png",
+                    "/bathroom_reno.png",
+                    "/outdoors_reno.png"
+                  ],
+                  "description": "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.\n\nBut I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and I will give you a complete account of the system, and expound the actual teachings of the great explorer of the truth, the master-builder of human happiness.\n\nNor again is there anyone who loves or pursues or desires to obtain pain of itself, because it is pain, but because occasionally circumstances occur in which toil and pain can procure him some great pleasure.",
+                  "daysOnMarket": "124 Days",
+                  "pricePerSqft": "$ 186",
+                  "monthlyPayment": "$ 1497/Monthly",
+                  "mapImage": "/bathroom_reno.png",
+                  "tab": "BATHROOM"
+                },
+                {
+                  "id": "cozy-cottage",
+                  "title": "Cozy Cottage",
+                  "price": "$450,000",
+                  "location": "Austin",
+                  "image": "/office_reno.png",
+                  "beds": 2,
+                  "baths": 1,
+                  "sqft": 1200,
+                  "address": "10765 Hillshire Ave, Baton Rouge, LA 70810, USA",
+                  "gallery": [
+                    "/office_reno.png",
+                    "/kitchen_reno.png",
+                    "/bathroom_reno.png",
+                    "/outdoors_reno.png"
+                  ],
+                  "description": "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.\n\nBut I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and I will give you a complete account of the system, and expound the actual teachings of the great explorer of the truth, the master-builder of human happiness.\n\nNor again is there anyone who loves or pursues or desires to obtain pain of itself, because it is pain, but because occasionally circumstances occur in which toil and pain can procure him some great pleasure.",
+                  "daysOnMarket": "124 Days",
+                  "pricePerSqft": "$ 186",
+                  "monthlyPayment": "$ 1497/Monthly",
+                  "mapImage": "/bathroom_reno.png",
+                  "tab": "HOME OFFICE"
+                },
+                {
+                  "id": "penthouse-suite",
+                  "title": "Penthouse Suite",
+                  "price": "$2,500,000",
+                  "location": "Miami",
+                  "image": "/outdoors_reno.png",
+                  "beds": 5,
+                  "baths": 4,
+                  "sqft": 5000,
+                  "address": "10765 Hillshire Ave, Baton Rouge, LA 70810, USA",
+                  "gallery": [
+                    "/office_reno.png",
+                    "/kitchen_reno.png",
+                    "/bathroom_reno.png",
+                    "/outdoors_reno.png"
+                  ],
+                  "description": "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.\n\nBut I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and I will give you a complete account of the system, and expound the actual teachings of the great explorer of the truth, the master-builder of human happiness.\n\nNor again is there anyone who loves or pursues or desires to obtain pain of itself, because it is pain, but because occasionally circumstances occur in which toil and pain can procure him some great pleasure.",
+                  "daysOnMarket": "124 Days",
+                  "pricePerSqft": "$ 186",
+                  "monthlyPayment": "$ 1497/Monthly",
+                  "mapImage": "/bathroom_reno.png",
+                  "tab": "OUTDOORS"
+                },
+                {
+                  "id": "suburban-home",
+                  "title": "Suburban Home",
+                  "price": "$600,000",
+                  "location": "Chicago",
+                  "image": "/hero_worker.png",
+                  "beds": 4,
+                  "baths": 2.5,
+                  "sqft": 2800,
+                  "address": "10765 Hillshire Ave, Baton Rouge, LA 70810, USA",
+                  "gallery": [
+                    "/office_reno.png",
+                    "/kitchen_reno.png",
+                    "/bathroom_reno.png",
+                    "/outdoors_reno.png"
+                  ],
+                  "description": "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.\n\nBut I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and I will give you a complete account of the system, and expound the actual teachings of the great explorer of the truth, the master-builder of human happiness.\n\nNor again is there anyone who loves or pursues or desires to obtain pain of itself, because it is pain, but because occasionally circumstances occur in which toil and pain can procure him some great pleasure.",
+                  "daysOnMarket": "124 Days",
+                  "pricePerSqft": "$ 186",
+                  "monthlyPayment": "$ 1497/Monthly",
+                  "mapImage": "/bathroom_reno.png",
+                  "tab": "ALL"
+                },
+                {
+                  "id": "lakeside-residence",
+                  "title": "Lakeside Residence",
+                  "image": "/images/lakeside-residence.webp",
+                  "tab": "OUTDOORS"
+                },
+                {
+                  "id": "greenfield-residence",
+                  "title": "Greenfield Residence",
+                  "image": "/images/greenfield-residence.webp",
+                  "tab": "OUTDOORS"
+                },
+                {
+                  "id": "terrace-retreat",
+                  "title": "Terrace Retreat",
+                  "image": "/images/terrace-retreat.webp",
+                  "tab": "OUTDOORS"
+                }
+              ],
+              "title": "Our latest projects",
+              "tabs": [
+                "ALL",
+                "KITCHEN",
+                "BATHROOM",
+                "OUTDOORS",
+                "HOME OFFICE"
+              ],
+              "viewAllText": "View all projects",
+              "viewAllUrl": "/properties",
+              "imageAlt": "Project",
+              "lightboxImageAlt": "Fullscreen Project",
+              "ui": {
+                "allTabLabel": "ALL",
+                "itemsPerSlide": 6
+              }
+            }
+          }
+        },
+        "CitiesWeServe": {
+          "variants": {
+            "RealEstateCities1": {}
+          }
+        },
+        "WhyChooseUs": {
+          "variants": {
+            "RealEstateWhyChooseUs1": {}
+          }
+        },
+        "FeaturedDevelopers": {
+          "variants": {
+            "RealEstateFeaturedDevelopers1": {}
+          }
+        },
+        "PropertyProcess": {
+          "variants": {
+            "RealEstatePropertyProcess1": {}
+          }
+        },
+        "Testimonial": {
+          "variants": {
+            "RealEstateTestimonial1": {
+              "testimonials": [
+                {
+                  "id": "1",
+                  "name": "Sarah Jenkins",
+                  "role": "Homeowner",
+                  "content": "The team transformed our outdated kitchen into a modern masterpiece. Their attention to detail and professionalism was outstanding from start to finish.",
+                  "image": "/hero_worker.png",
+                  "rating": 5
+                },
+                {
+                  "id": "2",
+                  "name": "David Chen",
+                  "role": "Property Investor",
+                  "content": "I've worked with many contractors, but this company is by far the most reliable. They finished the commercial renovation two weeks ahead of schedule.",
+                  "image": "/kitchen_reno.png",
+                  "rating": 5
+                },
+                {
+                  "id": "3",
+                  "name": "Emily Rodriguez",
+                  "role": "Restaurant Owner",
+                  "content": "Our restaurant needed a complete overhaul, and they delivered beyond our expectations. The new design is stunning and perfectly captures our brand.",
+                  "image": "/bathroom_reno.png",
+                  "rating": 4
+                },
+                {
+                  "id": "4",
+                  "name": "Michael Harrison",
+                  "role": "Homeowner",
+                  "content": "They built our dream home from the ground up. The craftsmanship is impeccable, and they were incredibly transparent about costs throughout.",
+                  "image": "/office_reno.png",
+                  "rating": 5
+                },
+                {
+                  "id": "5",
+                  "name": "Jessica Albright",
+                  "role": "Office Manager",
+                  "content": "The office renovation was seamless. They worked around our schedule to minimize disruption, and the result is a beautiful, productive workspace.",
+                  "image": "/outdoors_reno.png",
+                  "rating": 5
+                },
+                {
+                  "id": "6",
+                  "name": "Robert Barnes",
+                  "role": "Real Estate Agent",
+                  "content": "I always recommend them to my clients for pre-sale renovations. They know exactly how to maximize property value with strategic upgrades.",
+                  "image": "/hero_worker.png",
+                  "rating": 5
+                },
+                {
+                  "id": "7",
+                  "name": "Amanda Croft",
+                  "role": "Homeowner",
+                  "content": "Our bathroom remodel was completed beautifully. The crew was respectful, clean, and highly skilled. I couldn't be happier with the results.",
+                  "image": "/kitchen_reno.png",
+                  "rating": 4
+                },
+                {
+                  "id": "8",
+                  "name": "Thomas Wright",
+                  "role": "Business Owner",
+                  "content": "The warehouse expansion project was handled with true professionalism. Safety was a top priority, and the structural integrity is top-notch.",
+                  "image": "/bathroom_reno.png",
+                  "rating": 5
+                },
+                {
+                  "id": "9",
+                  "name": "Linda Martinez",
+                  "role": "Homeowner",
+                  "content": "From the initial design consultation to the final walkthrough, the experience was fantastic. They truly listened to our needs and delivered.",
+                  "image": "/office_reno.png",
+                  "rating": 5
+                }
+              ],
+              "gridSubtitle": "Clients Love Our Work",
+              "gridTitle": "What Our Clients Say",
+              "gridDescription": "We take pride in delivering exceptional results. Here’s what our clients have to say about their experience working with us.",
+              "ui": {
+                "sectionTitle": "What our clients say"
+              }
+            }
+          }
+        },
+        "Awards": {
+          "variants": {
+            "RealEstateAwards1": {
+              "awards": [
+                {
+                  "year": "2024",
+                  "title": "Excellence in Architecture Design Award",
+                  "desc": "Honored for outstanding architectural design and innovative solutions.",
+                  "image": "/hero_worker.png"
+                },
+                {
+                  "year": "2023",
+                  "title": "Best Residential Project of the Year",
+                  "desc": "Recognized for delivering the best residential project with quality and creativity.",
+                  "image": "/kitchen_reno.png"
+                },
+                {
+                  "year": "2022",
+                  "title": "Customer Satisfaction Excellence Award",
+                  "desc": "Awarded for achieving the highest standards in client satisfaction.",
+                  "image": "/bathroom_reno.png"
+                },
+                {
+                  "year": "2021",
+                  "title": "Innovation in Construction Award",
+                  "desc": "Recognized for using innovative techniques and modern construction practices.",
+                  "image": "/office_reno.png"
+                },
+                {
+                  "year": "2020",
+                  "title": "Top Builder Recognition",
+                  "desc": "Awarded to the top builder for excellence in quality and timely delivery.",
+                  "image": "/outdoors_reno.png"
+                },
+                {
+                  "year": "2019",
+                  "title": "Sustainable Design Award",
+                  "desc": "Honored for promoting sustainability and eco-friendly building practices.",
+                  "image": "/hero_worker.png"
+                },
+                {
+                  "year": "2018",
+                  "title": "Excellence in Project Management",
+                  "desc": "Recognized for outstanding project management and execution.",
+                  "image": "/kitchen_reno.png"
+                },
+                {
+                  "year": "2017",
+                  "title": "Emerging Developer of the Year",
+                  "desc": "Awarded for exceptional growth and impact in the real estate industry.",
+                  "image": "/bathroom_reno.png"
+                }
+              ]
+            }
+          }
+        },
+        "CompanyStatistics": {
+          "variants": {
+            "RealEstateStats1": {
+              "experience": "15+",
+              "satisfaction": "95%",
+              "projects": "520+",
+              "members": "35",
+              "experienceLabel": "Years Experience",
+              "satisfactionLabel": "Client Satisfaction",
+              "projectsLabel": "Projects Completed",
+              "membersLabel": "Expert Team Members"
+            },
+            "RealEstateCompanyStatistics1": {
+              "tagline": "Our Company Achievements",
+              "title": "Industrial Strength,<br />Global Impact",
+              "ctaText": "MAKE AN APPOINTMENT",
+              "ctaUrl": "/contact",
+              "stats": [
+                {
+                  "value": "4",
+                  "suffix": "k",
+                  "symbol": "+",
+                  "label": "Projects Complete"
+                },
+                {
+                  "value": "3.5",
+                  "suffix": "k",
+                  "symbol": "+",
+                  "label": "Our Team Members"
+                },
+                {
+                  "value": "2.5",
+                  "suffix": "k",
+                  "symbol": "+",
+                  "label": "Clients Are Happy"
+                },
+                {
+                  "value": "1",
+                  "suffix": "k",
+                  "symbol": "+",
+                  "label": "Winning Awards"
+                }
+              ]
+            }
+          }
+        },
+        "Blog": {
+          "variants": {
+            "RealEstateBlog1": {
+              "blogs": [
+                {
+                  "id": "top-10-interior-design-trends-for-2026",
+                  "title": "Top 10 Interior Design Trends for 2026",
+                  "image": "/kitchen_reno.png",
+                  "date": "Aug 10, 2026",
+                  "excerpt": "Discover the latest trends in interior design.",
+                  "author": "Admin"
+                },
+                {
+                  "id": "how-to-increase-your-property-value",
+                  "title": "How to Increase Your Property Value",
+                  "image": "/bathroom_reno.png",
+                  "date": "Aug 12, 2026",
+                  "excerpt": "Simple renovations that add massive value.",
+                  "author": "Admin"
+                },
+                {
+                  "id": "sustainable-architecture-innovations",
+                  "title": "Sustainable Architecture Innovations",
+                  "image": "/office_reno.png",
+                  "date": "Aug 15, 2026",
+                  "excerpt": "Building for the future with green tech.",
+                  "author": "Admin"
+                }
+              ],
+              "subtitle": "Latest News",
+              "title": "Our Latest Blogs",
+              "readMoreText": "Read More",
+              "detailBasePath": "/blogs"
+            }
+          }
+        },
+        "FAQ": {
+          "variants": {
+            "RealEstateFAQ1": {
+              "faqs": [
+                {
+                  "question": "How do we manage quality assurance?",
+                  "answer": "We have a dedicated QA team that performs rigorous checks at every stage of the construction process. From material selection to final finishing, everything is monitored."
+                },
+                {
+                  "question": "Where should I incorporate my business?",
+                  "answer": "Globally administrate bleeding-edge content via viral solution. Phosfluo rescently grow progressive schemas and front-end portal. Conveniently. Authoritatively visioneer strategic technology with optimal synergy. Professionally productize magnetic metrics."
+                },
+                {
+                  "question": "How to process the funtion for construction?",
+                  "answer": "Detailed processing guidelines and protocols are followed by our project managers to ensure smooth execution."
+                },
+                {
+                  "question": "Kitchen Cabinets Remodeling & Renovation?",
+                  "answer": "We offer custom solutions for kitchen cabinets, using high-quality materials and modern designs tailored to your space."
+                },
+                {
+                  "question": "Where should I incorporate my business?",
+                  "answer": "Globally administrate bleeding-edge content via viral solution."
+                },
+                {
+                  "question": "How many types of parapets are there?",
+                  "answer": "There are several types including plain, perforated, paneled, and embattled parapets, each serving different architectural purposes."
+                },
+                {
+                  "question": "How many types of engineer are there?",
+                  "answer": "In construction, we primarily work with civil, structural, mechanical, electrical, and geotechnical engineers."
+                },
+                {
+                  "question": "What will happen when I have sent my application?",
+                  "answer": "Our team will review your inquiry within 24 hours and get back to you to schedule an initial consultation."
+                },
+                {
+                  "question": "What should I include in my personal statement?",
+                  "answer": "Please include your project goals, preferred timeline, budget constraints, and any specific design inspirations you have."
+                },
+                {
+                  "question": "How can I pay for my purchases?",
+                  "answer": "We accept wire transfers, major credit cards, and offer flexible financing plans through our partners."
+                },
+                {
+                  "question": "How many Themes are there?",
+                  "answer": "We provide a variety of architectural themes ranging from modern minimalist to classic colonial and industrial."
+                }
+              ]
+            },
+            "FAQ": {
+              "faqs": [
+                {
+                  "question": "How do we manage quality assurance?",
+                  "answer": "We have a dedicated QA team that performs rigorous checks at every stage of the construction process. From material selection to final finishing, everything is monitored."
+                },
+                {
+                  "question": "Where should I incorporate my business?",
+                  "answer": "Globally administrate bleeding-edge content via viral solution. Phosfluo rescently grow progressive schemas and front-end portal. Conveniently. Authoritatively visioneer strategic technology with optimal synergy. Professionally productize magnetic metrics."
+                },
+                {
+                  "question": "How to process the funtion for construction?",
+                  "answer": "Detailed processing guidelines and protocols are followed by our project managers to ensure smooth execution."
+                },
+                {
+                  "question": "Kitchen Cabinets Remodeling & Renovation?",
+                  "answer": "We offer custom solutions for kitchen cabinets, using high-quality materials and modern designs tailored to your space."
+                },
+                {
+                  "question": "Where should I incorporate my business?",
+                  "answer": "Globally administrate bleeding-edge content via viral solution."
+                },
+                {
+                  "question": "How many types of parapets are there?",
+                  "answer": "There are several types including plain, perforated, paneled, and embattled parapets, each serving different architectural purposes."
+                },
+                {
+                  "question": "How many types of engineer are there?",
+                  "answer": "In construction, we primarily work with civil, structural, mechanical, electrical, and geotechnical engineers."
+                },
+                {
+                  "question": "What will happen when I have sent my application?",
+                  "answer": "Our team will review your inquiry within 24 hours and get back to you to schedule an initial consultation."
+                },
+                {
+                  "question": "What should I include in my personal statement?",
+                  "answer": "Please include your project goals, preferred timeline, budget constraints, and any specific design inspirations you have."
+                },
+                {
+                  "question": "How can I pay for my purchases?",
+                  "answer": "We accept wire transfers, major credit cards, and offer flexible financing plans through our partners."
+                },
+                {
+                  "question": "How many Themes are there?",
+                  "answer": "We provide a variety of architectural themes ranging from modern minimalist to classic colonial and industrial."
+                }
+              ]
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "RealEstateContact1": {
+              "address": "123, Business Park, Sector 62, Noida, Uttar Pradesh - 201301, India",
+              "phone1": "+91 123 456 7890",
+              "phone2": "+91 987 654 3210",
+              "email1": "info@associatesproperty.com",
+              "email2": "support@associatesproperty.com",
+              "hours": "Monday - Saturday\n10:00 AM - 07:00 PM",
+              "mapSrc": "/kitchen_reno.png",
+              "introText": "We're here to help! Whether you have a question, need support, or want to discuss your next property investment, feel free to reach out to us.",
+              "mapLocationName": "Associates Property",
+              "mapLocationAddress": "123, Business Park, Sector 62"
+            }
+          }
+        },
+        "InvestmentOpportunities": {
+          "variants": {
+            "RealEstateInvestmentOpportunities1": {}
+          }
+        },
+        "AboutStory": {
+          "variants": {
+            "RealEstateAboutStory1": {
+              "tagline": "About Us Company",
+              "title": "We Are Always Think",
+              "subtitle": "Provide Best Services",
+              "description": "Completely orchestrate scalable processes without extensible channels. Credibly administrate reliable web services and progressive catalysts for change.",
+              "experienceYears": "25+",
+              "experienceText": "Years Experiences<br />Of Construction<br />Company",
+              "shapeImage": "/about_1_shape1.png",
+              "image1": "/about_1_1.png",
+              "image2": "/about_1_2.png",
+              "worldwideServicesLabel": "WORLDWIDE SERVICES",
+              "worldwideServicesDescription": "They provide clients with transparent cost estimates and adhere to the agreed-upon budgets and timelines effectively.",
+              "ui": {
+                "shapeAlt": "Decorative shape",
+                "image1Alt": "About",
+                "image2Alt": "About"
+              }
+            }
+          }
+        },
+        "ExperienceStats": {
+          "variants": {
+            "RealEstateAboutStats1": {
+              "experience": "15+",
+              "satisfaction": "95%",
+              "projects": "520+",
+              "members": "35"
+            }
+          }
+        },
+        "PropertySearchCTA": {
+          "variants": {
+            "RealEstateAboutCTA1": {}
+          }
+        },
+        "AwardsListing": {
+          "variants": {
+            "RealEstateAwardsListing1": {
+              "awards": [
+                {
+                  "year": "2024",
+                  "title": "Excellence in Architecture Design Award",
+                  "desc": "Honored for outstanding architectural design and innovative solutions.",
+                  "image": "/hero_worker.png"
+                },
+                {
+                  "year": "2023",
+                  "title": "Best Residential Project of the Year",
+                  "desc": "Recognized for delivering the best residential project with quality and creativity.",
+                  "image": "/kitchen_reno.png"
+                },
+                {
+                  "year": "2022",
+                  "title": "Customer Satisfaction Excellence Award",
+                  "desc": "Awarded for achieving the highest standards in client satisfaction.",
+                  "image": "/bathroom_reno.png"
+                },
+                {
+                  "year": "2021",
+                  "title": "Innovation in Construction Award",
+                  "desc": "Recognized for using innovative techniques and modern construction practices.",
+                  "image": "/office_reno.png"
+                },
+                {
+                  "year": "2020",
+                  "title": "Top Builder Recognition",
+                  "desc": "Awarded to the top builder for excellence in quality and timely delivery.",
+                  "image": "/outdoors_reno.png"
+                },
+                {
+                  "year": "2019",
+                  "title": "Sustainable Design Award",
+                  "desc": "Honored for promoting sustainability and eco-friendly building practices.",
+                  "image": "/hero_worker.png"
+                },
+                {
+                  "year": "2018",
+                  "title": "Excellence in Project Management",
+                  "desc": "Recognized for outstanding project management and execution.",
+                  "image": "/kitchen_reno.png"
+                },
+                {
+                  "year": "2017",
+                  "title": "Emerging Developer of the Year",
+                  "desc": "Awarded for exceptional growth and impact in the real estate industry.",
+                  "image": "/bathroom_reno.png"
+                }
+              ],
+              "ui": {
+                "subtitle": "RECOGNITION OF EXCELLENCE",
+                "title": "Honoring Our Commitment to Quality & Innovation",
+                "description": "Our awards reflect our dedication to superior craftsmanship, innovative design, and exceptional service in every project we deliver."
+              }
+            }
+          }
+        },
+        "BlogListing": {
+          "variants": {
+            "RealEstateBlogListing1": {
+              "blogs": [
+                {
+                  "id": "top-10-interior-design-trends-for-2026",
+                  "title": "Top 10 Interior Design Trends for 2026",
+                  "image": "/team1.jpg",
+                  "date": "Aug 10, 2026",
+                  "excerpt": "Discover the latest trends in interior design.",
+                  "author": "Admin",
+                  "comments": 3,
+                  "blockquote": {
+                    "text": "When a builder builds a house, he is building his life. The heart of a home is a space of love, comfort, and shared moments.",
+                    "author": "JOHN DOE"
+                  },
+                  "extraImage1": "/office_reno.png",
+                  "extraImage1Alt": "Construction 1",
+                  "extraImage2": "/outdoors_reno.png",
+                  "extraImage2Alt": "Construction 2"
+                },
+                {
+                  "id": "how-to-increase-your-property-value",
+                  "title": "How to Increase Your Property Value",
+                  "image": "/team3.jpg",
+                  "date": "Aug 12, 2026",
+                  "excerpt": "Simple renovations that add massive value.",
+                  "author": "Admin",
+                  "comments": 3,
+                  "blockquote": {
+                    "text": "When a builder builds a house, he is building his life. The heart of a home is a space of love, comfort, and shared moments.",
+                    "author": "JOHN DOE"
+                  },
+                  "extraImage1": "/office_reno.png",
+                  "extraImage1Alt": "Construction 1",
+                  "extraImage2": "/outdoors_reno.png",
+                  "extraImage2Alt": "Construction 2"
+                },
+                {
+                  "id": "sustainable-architecture-innovations",
+                  "title": "Sustainable Architecture Innovations",
+                  "image": "/team4.jpg",
+                  "date": "Aug 15, 2026",
+                  "excerpt": "Building for the future with green tech.",
+                  "author": "Admin",
+                  "comments": 3,
+                  "blockquote": {
+                    "text": "When a builder builds a house, he is building his life. The heart of a home is a space of love, comfort, and shared moments.",
+                    "author": "JOHN DOE"
+                  },
+                  "extraImage1": "/office_reno.png",
+                  "extraImage1Alt": "Construction 1",
+                  "extraImage2": "/outdoors_reno.png",
+                  "extraImage2Alt": "Construction 2"
+                }
+              ],
+              "ui": {
+                "itemsPerPage": 6,
+                "detailBasePath": "/blogs",
+                "byLabel": "By",
+                "readMoreText": "READ MORE +",
+                "commentsLabel": "Comments",
+                "nextPageLabel": "»"
+              }
+            }
+          }
+        },
+        "BlogCategories": {
+          "variants": {
+            "BlogCategories": {
+              "categories": [
+                {
+                  "id": "interior-design",
+                  "title": "Interior Design",
+                  "count": "12"
+                },
+                {
+                  "id": "architecture",
+                  "title": "Architecture",
+                  "count": "08"
+                },
+                {
+                  "id": "construction-tips",
+                  "title": "Construction Tips",
+                  "count": "15"
+                },
+                {
+                  "id": "real-estate",
+                  "title": "Real Estate",
+                  "count": "05"
+                },
+                {
+                  "id": "market-trends",
+                  "title": "Market Trends",
+                  "count": "09"
+                }
+              ],
+              "ui": {
+                "allLabel": "All",
+                "queryKey": "category",
+                "listingUrl": "/blogs"
+              }
+            }
+          }
+        },
+        "BlogDetail": {
+          "variants": {
+            "RealEstateBlogDetail1": {
+              "paragraph1": "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit.",
+              "paragraph2": "There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text.",
+              "paragraph3": "All the Lorem Ipsum generators on the Internet tend to repeat predefined chunks as necessary, making this the first true generator on the Internet. It uses a dictionary of over 200 Latin words, combined with a handful of model sentence structures.",
+              "defaultBlockquote": {
+                "text": "When a builder builds a house, he is building his life. The heart of a home is a space of love, comfort, and shared moments.",
+                "author": "JOHN DOE"
+              },
+              "defaultExtraImages": [
+                {
+                  "image": "/office_reno.png",
+                  "alt": "Construction 1"
+                },
+                {
+                  "image": "/outdoors_reno.png",
+                  "alt": "Construction 2"
+                }
+              ],
+              "commentsLabel": "Comments",
+              "authorPrefix": "By",
+              "ui": {
+                "byLabel": "By",
+                "commentsLabel": "Comments",
+                "shareLabel": "Share",
+                "readMoreText": "READ MORE"
+              }
+            }
+          }
+        },
+        "PropertyCatalog": {
+          "variants": {
+            "RealEstatePropertyCatalog1": {
+              "properties": [
+                {
+                  "id": "modern-villa",
+                  "title": "Modern Villa",
+                  "price": "$1,200,000",
+                  "location": "New York",
+                  "image": "/kitchen_reno.png",
+                  "beds": 4,
+                  "baths": 3,
+                  "sqft": 3500,
+                  "address": "10765 Hillshire Ave, Baton Rouge, LA 70810, USA",
+                  "gallery": [
+                    "/office_reno.png",
+                    "/kitchen_reno.png",
+                    "/bathroom_reno.png",
+                    "/outdoors_reno.png"
+                  ],
+                  "description": "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.\n\nBut I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and I will give you a complete account of the system, and expound the actual teachings of the great explorer of the truth, the master-builder of human happiness.\n\nNor again is there anyone who loves or pursues or desires to obtain pain of itself, because it is pain, but because occasionally circumstances occur in which toil and pain can procure him some great pleasure.",
+                  "daysOnMarket": "124 Days",
+                  "pricePerSqft": "$ 186",
+                  "monthlyPayment": "$ 1497/Monthly",
+                  "mapImage": "/bathroom_reno.png"
+                },
+                {
+                  "id": "luxury-apartment",
+                  "title": "Luxury Apartment",
+                  "price": "$850,000",
+                  "location": "Los Angeles",
+                  "image": "/bathroom_reno.png",
+                  "beds": 3,
+                  "baths": 2,
+                  "sqft": 2100,
+                  "address": "10765 Hillshire Ave, Baton Rouge, LA 70810, USA",
+                  "gallery": [
+                    "/office_reno.png",
+                    "/kitchen_reno.png",
+                    "/bathroom_reno.png",
+                    "/outdoors_reno.png"
+                  ],
+                  "description": "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.\n\nBut I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and I will give you a complete account of the system, and expound the actual teachings of the great explorer of the truth, the master-builder of human happiness.\n\nNor again is there anyone who loves or pursues or desires to obtain pain of itself, because it is pain, but because occasionally circumstances occur in which toil and pain can procure him some great pleasure.",
+                  "daysOnMarket": "124 Days",
+                  "pricePerSqft": "$ 186",
+                  "monthlyPayment": "$ 1497/Monthly",
+                  "mapImage": "/bathroom_reno.png"
+                },
+                {
+                  "id": "cozy-cottage",
+                  "title": "Cozy Cottage",
+                  "price": "$450,000",
+                  "location": "Austin",
+                  "image": "/office_reno.png",
+                  "beds": 2,
+                  "baths": 1,
+                  "sqft": 1200,
+                  "address": "10765 Hillshire Ave, Baton Rouge, LA 70810, USA",
+                  "gallery": [
+                    "/office_reno.png",
+                    "/kitchen_reno.png",
+                    "/bathroom_reno.png",
+                    "/outdoors_reno.png"
+                  ],
+                  "description": "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.\n\nBut I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and I will give you a complete account of the system, and expound the actual teachings of the great explorer of the truth, the master-builder of human happiness.\n\nNor again is there anyone who loves or pursues or desires to obtain pain of itself, because it is pain, but because occasionally circumstances occur in which toil and pain can procure him some great pleasure.",
+                  "daysOnMarket": "124 Days",
+                  "pricePerSqft": "$ 186",
+                  "monthlyPayment": "$ 1497/Monthly",
+                  "mapImage": "/bathroom_reno.png"
+                },
+                {
+                  "id": "penthouse-suite",
+                  "title": "Penthouse Suite",
+                  "price": "$2,500,000",
+                  "location": "Miami",
+                  "image": "/outdoors_reno.png",
+                  "beds": 5,
+                  "baths": 4,
+                  "sqft": 5000,
+                  "address": "10765 Hillshire Ave, Baton Rouge, LA 70810, USA",
+                  "gallery": [
+                    "/office_reno.png",
+                    "/kitchen_reno.png",
+                    "/bathroom_reno.png",
+                    "/outdoors_reno.png"
+                  ],
+                  "description": "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.\n\nBut I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and I will give you a complete account of the system, and expound the actual teachings of the great explorer of the truth, the master-builder of human happiness.\n\nNor again is there anyone who loves or pursues or desires to obtain pain of itself, because it is pain, but because occasionally circumstances occur in which toil and pain can procure him some great pleasure.",
+                  "daysOnMarket": "124 Days",
+                  "pricePerSqft": "$ 186",
+                  "monthlyPayment": "$ 1497/Monthly",
+                  "mapImage": "/bathroom_reno.png"
+                },
+                {
+                  "id": "suburban-home",
+                  "title": "Suburban Home",
+                  "price": "$600,000",
+                  "location": "Chicago",
+                  "image": "/hero_worker.png",
+                  "beds": 4,
+                  "baths": 2.5,
+                  "sqft": 2800,
+                  "address": "10765 Hillshire Ave, Baton Rouge, LA 70810, USA",
+                  "gallery": [
+                    "/office_reno.png",
+                    "/kitchen_reno.png",
+                    "/bathroom_reno.png",
+                    "/outdoors_reno.png"
+                  ],
+                  "description": "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.\n\nBut I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and I will give you a complete account of the system, and expound the actual teachings of the great explorer of the truth, the master-builder of human happiness.\n\nNor again is there anyone who loves or pursues or desires to obtain pain of itself, because it is pain, but because occasionally circumstances occur in which toil and pain can procure him some great pleasure.",
+                  "daysOnMarket": "124 Days",
+                  "pricePerSqft": "$ 186",
+                  "monthlyPayment": "$ 1497/Monthly",
+                  "mapImage": "/bathroom_reno.png"
+                }
+              ],
+              "ui": {
+                "priceLabel": "Price",
+                "ratingLabel": "Rating",
+                "itemsPerPage": 6,
+                "detailBasePath": "/properties",
+                "sqftSuffix": "sqf",
+                "bedsSuffix": "Beds",
+                "bathsSuffix": "Baths",
+                "ratingStars": "★★★★★",
+                "ratingText": "5.0(30)",
+                "nextPageLabel": "»"
+              }
+            }
+          }
+        },
+        "EmployeeBenefits": {
+          "variants": {
+            "RealEstateCareerBenefits1": {
+              "perks": []
+            }
+          }
+        },
+        "OpenPositions": {
+          "variants": {
+            "RealEstateCareerJobs1": {
+              "careers": [
+                {
+                  "id": "job1",
+                  "title": "Senior Architect",
+                  "desc": "Lead our design team on major projects.",
+                  "location": "New York",
+                  "jobType": "Full Time",
+                  "department": "Design",
+                  "experience": "5+ Years",
+                  "education": "Master in Architecture",
+                  "postedOn": "Aug 01, 2026",
+                  "deadline": "Sep 01, 2026"
+                },
+                {
+                  "id": "job2",
+                  "title": "Interior Designer",
+                  "desc": "Create stunning interior spaces for our clients.",
+                  "location": "Los Angeles",
+                  "jobType": "Full Time",
+                  "department": "Design",
+                  "experience": "3+ Years",
+                  "education": "Bachelor in Design",
+                  "postedOn": "Aug 03, 2026",
+                  "deadline": "Sep 03, 2026"
+                }
+              ],
+              "ui": {
+                "tagline": "OPEN POSITIONS",
+                "title": "Join Our Growing Team",
+                "applyText": "Apply Now",
+                "detailBasePath": "/career"
+              }
+            }
+          }
+        },
+        "CareerApplyFormSection": {
+          "variants": {
+            "RealEstateCareerApplyForm1": {
+              "personalInfoLabel": "Personal Information",
+              "fullNameLabel": "Full Name",
+              "fullNamePlaceholder": "Enter your full name",
+              "emailLabel": "Email Address",
+              "emailPlaceholder": "Enter your email address",
+              "phoneLabel": "Phone Number",
+              "phonePlaceholder": "Enter your phone number",
+              "locationLabel": "Location",
+              "locationPlaceholder": "Enter your current location",
+              "professionalInfoLabel": "Professional Information",
+              "currentPositionLabel": "Current Position",
+              "currentPositionPlaceholder": "Enter your current position",
+              "totalExperienceLabel": "Total Experience",
+              "experiencePlaceholder": "Select experience",
+              "experienceOptions": [
+                {
+                  "value": "0-2",
+                  "label": "0-2 Years"
+                },
+                {
+                  "value": "3-5",
+                  "label": "3-5 Years"
+                },
+                {
+                  "value": "5+",
+                  "label": "5+ Years"
+                }
+              ],
+              "noticePeriodLabel": "Notice Period",
+              "noticePeriodPlaceholder": "Select notice period",
+              "noticePeriodOptions": [
+                {
+                  "value": "immediate",
+                  "label": "Immediate"
+                },
+                {
+                  "value": "15days",
+                  "label": "15 Days"
+                },
+                {
+                  "value": "1month",
+                  "label": "1 Month"
+                }
+              ],
+              "uploadResumeLabel": "Upload Resume",
+              "uploadInstruction": "Click to upload your resume",
+              "uploadFormats": "PDF, DOC, DOCX (Max. 5MB)",
+              "coverLetterLabel": "Cover Letter",
+              "coverLetterPlaceholder": "Write a few lines about yourself and why you are a good fit for this role...",
+              "submitButtonText": "Submit Application",
+              "submittingText": "Submitting...",
+              "successMessage": "Application submitted successfully!"
+            }
+          }
+        },
+        "CommunityImpact": {
+          "variants": {
+            "RealEstateCSRImpactSection1": {}
+          }
+        },
+        "CommunityPrograms": {
+          "variants": {
+            "RealEstateCSRPrograms1": {}
+          }
+        },
+        "DonationCTA": {
+          "variants": {
+            "RealEstateCSRCTA1": {}
+          }
+        },
+        "ContactDetails": {
+          "variants": {
+            "RealEstateContactDetails1": {
+              "address": "123, Business Park, Sector 62, Noida, Uttar Pradesh - 201301, India",
+              "phone1": "+91 123 456 7890",
+              "phone2": "+91 987 654 3210",
+              "email1": "info@associatesproperty.com",
+              "email2": "support@associatesproperty.com",
+              "hours": "Monday - Saturday\n10:00 AM - 07:00 PM",
+              "mapSrc": "/kitchen_reno.png",
+              "introText": "We're here to help! Whether you have a question, need support, or want to discuss your next property investment, feel free to reach out to us.",
+              "mapLocationName": "Associates Property",
+              "mapLocationAddress": "123, Business Park, Sector 62",
+              "ui": {
+                "headingStart": "Get In",
+                "headingHighlight": "Touch",
+                "callLabel": "Call Us",
+                "emailLabel": "Email Us",
+                "visitLabel": "Visit Us",
+                "hoursLabel": "Working Hours"
+              }
+            }
+          }
+        },
+        "ContactFormSection": {
+          "variants": {
+            "RealEstateContactForm1": {
+              "successMessage": "Message sent successfully! We will get back to you soon.",
+              "titleNormal": "Send Us",
+              "titleHighlight": "A Message",
+              "namePlaceholder": "Your Name*",
+              "emailPlaceholder": "Your Email*",
+              "phonePlaceholder": "Your Phone*",
+              "subjectPlaceholder": "Select Subject*",
+              "subjectOptions": [
+                {
+                  "value": "general",
+                  "label": "General Enquiry"
+                },
+                {
+                  "value": "support",
+                  "label": "Support"
+                }
+              ],
+              "messagePlaceholder": "Your Message*",
+              "submitButtonText": "Send Message",
+              "submittingText": "Sending..."
+            }
+          }
+        },
+        "LegalContent": {
+          "variants": {
+            "RealEstateCookieContent1": {
+              "content": "",
+              "terms": [
+                {
+                  "title": "1. What are Cookies?",
+                  "desc": "Cookies are small text files that are placed on your computer by websites that you visit. They are widely used in order to make websites work, or work more efficiently, as well as to provide information to the owners of the site."
+                },
+                {
+                  "title": "2. How We Use Cookies",
+                  "desc": "We use cookies to enhance your browsing experience, serve personalized ads or content, and analyze our traffic. By clicking \"Accept\", you consent to our use of cookies."
+                },
+                {
+                  "title": "3. Managing Cookies",
+                  "desc": "You can set your browser to refuse all or some browser cookies, or to alert you when websites set or access cookies. If you disable or refuse cookies, please note that some parts of this website may become inaccessible or not function properly."
+                }
+              ],
+              "introText": "This Cookie Policy explains how we use cookies and similar technologies to improve your browsing experience and understand how our website is used."
+            },
+            "RealEstateDisclaimerContent1": {
+              "content": "",
+              "terms": [
+                {
+                  "title": "1. General Information",
+                  "desc": "All the information on this website is published in good faith and for general information purpose only. We do not make any warranties about the completeness, reliability and accuracy of this information."
+                },
+                {
+                  "title": "2. External Links",
+                  "desc": "From our website, you can visit other websites by following hyperlinks to such external sites. While we strive to provide only quality links to useful and ethical websites, we have no control over the content and nature of these sites."
+                }
+              ],
+              "introText": "The information provided on this website is for general informational purposes only. Please review this disclaimer to understand the limitations of our responsibility and liability."
+            },
+            "RealEstatePrivacyContent1": {
+              "content": "",
+              "terms": [
+                {
+                  "title": "1. Information We Collect",
+                  "desc": "We may collect personal identification information from Users in a variety of ways, including, but not limited to, when Users visit our site, register on the site, place an order, and in connection with other activities, services, features or resources we make available on our Site."
+                },
+                {
+                  "title": "2. How We Use Collected Information",
+                  "desc": "We may collect and use Users personal information for the following purposes: to improve customer service, to personalize user experience, and to send periodic emails."
+                },
+                {
+                  "title": "3. How We Protect Your Information",
+                  "desc": "We adopt appropriate data collection, storage and processing practices and security measures to protect against unauthorized access, alteration, disclosure or destruction of your personal information, username, password, transaction information and data stored on our Site."
+                }
+              ],
+              "introText": "Your privacy is important to us. This Privacy Policy explains how we collect, use, protect, and handle your personal information when you use our website and services."
+            },
+            "RealEstateRefundContent1": {
+              "content": "",
+              "terms": [
+                {
+                  "title": "1. Eligibility for Refunds",
+                  "desc": "Our policy lasts 30 days. If 30 days have gone by since your purchase, unfortunately, we can’t offer you a refund or exchange."
+                },
+                {
+                  "title": "2. Non-Refundable Items",
+                  "desc": "Certain types of services or products are exempt from being returned or refunded. Please check the specific terms of your service agreement."
+                },
+                {
+                  "title": "3. Processing Time",
+                  "desc": "If you are approved, then your refund will be processed, and a credit will automatically be applied to your credit card or original method of payment, within a certain amount of days."
+                }
+              ],
+              "introText": "We want you to be completely satisfied with our services. This Refund Policy outlines the terms under which refunds are provided and the process for requesting one."
+            },
+            "RealEstateTermsContent1": {
+              "content": "",
+              "terms": [
+                {
+                  "title": "1. Acceptance of Terms",
+                  "desc": "By accessing this website and/or using our services, you agree to comply with and be bound by these Terms & Conditions, our Privacy Policy, and all applicable laws and regulations."
+                },
+                {
+                  "title": "2. Use of Services",
+                  "desc": "You agree to use our services only for lawful purposes and in accordance with these terms. You are responsible for maintaining the confidentiality of your account information."
+                },
+                {
+                  "title": "3. Property Information",
+                  "desc": "We strive to provide accurate property information; however, we do not guarantee the completeness, accuracy, or reliability of any information on our website."
+                },
+                {
+                  "title": "4. Payments & Pricing",
+                  "desc": "All payments must be made in full as per the agreed terms. Prices are subject to change without prior notice. We reserve the right to modify or discontinue any service at any time."
+                },
+                {
+                  "title": "5. Limitation of Liability",
+                  "desc": "We are not liable for any indirect, incidental, or consequential damages arising from the use or inability to use our services or website."
+                },
+                {
+                  "title": "6. Third-Party Links",
+                  "desc": "Our website may contain links to third-party websites. We are not responsible for the content or practices of any third-party sites."
+                },
+                {
+                  "title": "7. Changes to Terms",
+                  "desc": "We reserve the right to update or change these Terms & Conditions at any time. Changes will be effective immediately upon posting on this page."
+                },
+                {
+                  "title": "8. Governing Law",
+                  "desc": "These Terms & Conditions shall be governed by and construed in accordance with the laws of the United States, without regard to its conflict of law provisions."
+                }
+              ],
+              "introText": "Please read these terms and conditions carefully before using our website and services."
+            }
+          }
+        },
+        "GalleryCollection": {
+          "variants": {
+            "RealEstateGalleryCollection1": {
+              "portfolio": [
+                {
+                  "id": "p1",
+                  "title": "Luxury Skyline Apartment",
+                  "category": "Residential",
+                  "desc": "A modern 4-bedroom apartment featuring panoramic city views and premium finishes.",
+                  "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80"
+                },
+                {
+                  "id": "p2",
+                  "title": "Corporate HQ Renovation",
+                  "category": "Commercial",
+                  "desc": "Complete interior fit-out for a multi-level corporate headquarters.",
+                  "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80"
+                },
+                {
+                  "id": "p3",
+                  "title": "Green Valley Villa",
+                  "category": "Residential",
+                  "desc": "An eco-friendly, sustainable villa with solar integration and smart home features.",
+                  "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80"
+                },
+                {
+                  "id": "p4",
+                  "title": "Downtown Retail Center",
+                  "category": "Commercial",
+                  "desc": "A vibrant 50,000 sq ft retail space designed for maximum foot traffic and visibility.",
+                  "image": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=800&q=80"
+                },
+                {
+                  "id": "p5",
+                  "title": "Sunset Beach Resort",
+                  "category": "Hospitality",
+                  "desc": "Luxury beachfront resort with 120 rooms, infinity pools, and a private dock.",
+                  "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&q=80"
+                },
+                {
+                  "id": "p6",
+                  "title": "Modern Loft Renovation",
+                  "category": "Residential",
+                  "desc": "Conversion of an industrial warehouse into high-end residential lofts.",
+                  "image": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=800&q=80"
+                }
+              ],
+              "ui": {
+                "fullscreenAlt": "Fullscreen Gallery",
+                "previousLabel": "Previous",
+                "nextLabel": "Next",
+                "closeLabel": "Close",
+                "subtitle": "OUR WORK",
+                "title": "Explore Our Recent Projects",
+                "description": "Discover how we bring bold ideas to life with precision, creativity, and uncompromising quality."
+              }
+            }
+          }
+        },
+        "MissionPillars": {
+          "variants": {
+            "RealEstateMissionPillars1": {
+              "title": "Company Mission",
+              "description": "We believe that we can create a better world by building better spaces. This is the vision that guides everything we do."
+            }
+          }
+        },
+        "CompanyValues": {
+          "variants": {
+            "RealEstateCompanyValues1": {}
+          }
+        },
+        "ProjectCatalog": {
+          "variants": {
+            "RealEstateProjectCatalog1": {
+              "portfolio": [
+                {
+                  "id": "p1",
+                  "title": "Luxury Skyline Apartment",
+                  "category": "Residential",
+                  "desc": "A modern 4-bedroom apartment featuring panoramic city views and premium finishes.",
+                  "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80"
+                },
+                {
+                  "id": "p2",
+                  "title": "Corporate HQ Renovation",
+                  "category": "Commercial",
+                  "desc": "Complete interior fit-out for a multi-level corporate headquarters.",
+                  "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80"
+                },
+                {
+                  "id": "p3",
+                  "title": "Green Valley Villa",
+                  "category": "Residential",
+                  "desc": "An eco-friendly, sustainable villa with solar integration and smart home features.",
+                  "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80"
+                },
+                {
+                  "id": "p4",
+                  "title": "Downtown Retail Center",
+                  "category": "Commercial",
+                  "desc": "A vibrant 50,000 sq ft retail space designed for maximum foot traffic and visibility.",
+                  "image": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=800&q=80"
+                },
+                {
+                  "id": "p5",
+                  "title": "Sunset Beach Resort",
+                  "category": "Hospitality",
+                  "desc": "Luxury beachfront resort with 120 rooms, infinity pools, and a private dock.",
+                  "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&q=80"
+                },
+                {
+                  "id": "p6",
+                  "title": "Modern Loft Renovation",
+                  "category": "Residential",
+                  "desc": "Conversion of an industrial warehouse into high-end residential lofts.",
+                  "image": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=800&q=80"
+                }
+              ]
+            }
+          }
+        },
+        "PropertyOverview": {
+          "variants": {
+            "RealEstatePropertyOverview1": {}
+          }
+        },
+        "PropertyAmenities": {
+          "variants": {
+            "RealEstatePropertyAmenities1": {}
+          }
+        },
+        "RentalListing": {
+          "variants": {
+            "RealEstateRentalListing1": {}
+          }
+        },
+        "ServicesOverview": {
+          "variants": {
+            "RealEstateServicesOverview1": {
+              "tagline": "Our Services",
+              "title": "The Best Service For You",
+              "description": "We provide high-quality services tailored to your needs with expertise, reliability, and excellence.",
+              "readMoreText": "READ MORE",
+              "detailBasePath": "/services"
+            }
+          }
+        },
+        "ServiceListing": {
+          "variants": {
+            "RealEstateServiceListing1": {
+              "services": [
+                {
+                  "id": "kitchen",
+                  "title": "Kitchen",
+                  "desc": "Modern and functional kitchen designs tailored to your lifestyle.",
+                  "image": "/kitchen_reno.png",
+                  "detailImage": "/kitchen_reno.png",
+                  "description1": "Professional and comprehensive kitchen services tailored to your specific needs. Our expert team ensures that every aspect is handled with precision and care, delivering exceptional results that exceed expectations.",
+                  "description2": "We leverage the latest technologies and industry best practices to bring your vision to life. From initial consultation to final delivery, our process is designed to be seamless, transparent, and highly efficient.",
+                  "benefitsImage": "/bathroom_reno.png",
+                  "benefits": [
+                    "Expert consultation for your kitchen project",
+                    "High-quality materials and craftsmanship",
+                    "Timely execution and transparent communication"
+                  ],
+                  "processDesc": "Our streamlined approach ensures that your kitchen project is completed smoothly without unnecessary delays. Follow our simple steps to get started.",
+                  "processSteps": [
+                    {
+                      "title": "Planning",
+                      "desc": "We start by understanding your goals and creating a detailed roadmap.",
+                      "iconPath": "M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                    },
+                    {
+                      "title": "Execution",
+                      "desc": "Our team implements the plan with utmost precision and quality.",
+                      "iconPath": "M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"
+                    },
+                    {
+                      "title": "Delivery",
+                      "desc": "Final inspection and handover of your successfully completed project.",
+                      "iconPath": "M5 12l5 5L20 7"
+                    }
+                  ]
+                },
+                {
+                  "id": "bathroom",
+                  "title": "Bathroom",
+                  "desc": "Stylish and elegant bathroom solutions for your comfort.",
+                  "image": "/bathroom_reno.png",
+                  "detailImage": "/bathroom_reno.png",
+                  "description1": "Professional and comprehensive bathroom services tailored to your specific needs. Our expert team ensures that every aspect is handled with precision and care, delivering exceptional results that exceed expectations.",
+                  "description2": "We leverage the latest technologies and industry best practices to bring your vision to life. From initial consultation to final delivery, our process is designed to be seamless, transparent, and highly efficient.",
+                  "benefitsImage": "/outdoors_reno.png",
+                  "benefits": [
+                    "Expert consultation for your bathroom project",
+                    "High-quality materials and craftsmanship",
+                    "Timely execution and transparent communication"
+                  ],
+                  "processDesc": "Our streamlined approach ensures that your bathroom project is completed smoothly without unnecessary delays. Follow our simple steps to get started.",
+                  "processSteps": [
+                    {
+                      "title": "Planning",
+                      "desc": "We start by understanding your goals and creating a detailed roadmap.",
+                      "iconPath": "M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                    },
+                    {
+                      "title": "Execution",
+                      "desc": "Our team implements the plan with utmost precision and quality.",
+                      "iconPath": "M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"
+                    },
+                    {
+                      "title": "Delivery",
+                      "desc": "Final inspection and handover of your successfully completed project.",
+                      "iconPath": "M5 12l5 5L20 7"
+                    }
+                  ]
+                },
+                {
+                  "id": "outdoors",
+                  "title": "Outdoors",
+                  "desc": "Beautiful outdoor spaces designed for relaxation.",
+                  "image": "/outdoors_reno.png",
+                  "detailImage": "/outdoors_reno.png",
+                  "description1": "Professional and comprehensive outdoors services tailored to your specific needs. Our expert team ensures that every aspect is handled with precision and care, delivering exceptional results that exceed expectations.",
+                  "description2": "We leverage the latest technologies and industry best practices to bring your vision to life. From initial consultation to final delivery, our process is designed to be seamless, transparent, and highly efficient.",
+                  "benefitsImage": "/office_reno.png",
+                  "benefits": [
+                    "Expert consultation for your outdoors project",
+                    "High-quality materials and craftsmanship",
+                    "Timely execution and transparent communication"
+                  ],
+                  "processDesc": "Our streamlined approach ensures that your outdoors project is completed smoothly without unnecessary delays. Follow our simple steps to get started.",
+                  "processSteps": [
+                    {
+                      "title": "Planning",
+                      "desc": "We start by understanding your goals and creating a detailed roadmap.",
+                      "iconPath": "M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                    },
+                    {
+                      "title": "Execution",
+                      "desc": "Our team implements the plan with utmost precision and quality.",
+                      "iconPath": "M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"
+                    },
+                    {
+                      "title": "Delivery",
+                      "desc": "Final inspection and handover of your successfully completed project.",
+                      "iconPath": "M5 12l5 5L20 7"
+                    }
+                  ]
+                },
+                {
+                  "id": "balcony",
+                  "title": "Balcony",
+                  "desc": "Creative balcony designs to enhance your outdoor living.",
+                  "image": "/outdoors_reno.png",
+                  "detailImage": "/office_reno.png",
+                  "description1": "Professional and comprehensive balcony services tailored to your specific needs. Our expert team ensures that every aspect is handled with precision and care, delivering exceptional results that exceed expectations.",
+                  "description2": "We leverage the latest technologies and industry best practices to bring your vision to life. From initial consultation to final delivery, our process is designed to be seamless, transparent, and highly efficient.",
+                  "benefitsImage": "/hero_worker.png",
+                  "benefits": [
+                    "Expert consultation for your balcony project",
+                    "High-quality materials and craftsmanship",
+                    "Timely execution and transparent communication"
+                  ],
+                  "processDesc": "Our streamlined approach ensures that your balcony project is completed smoothly without unnecessary delays. Follow our simple steps to get started.",
+                  "processSteps": [
+                    {
+                      "title": "Planning",
+                      "desc": "We start by understanding your goals and creating a detailed roadmap.",
+                      "iconPath": "M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                    },
+                    {
+                      "title": "Execution",
+                      "desc": "Our team implements the plan with utmost precision and quality.",
+                      "iconPath": "M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"
+                    },
+                    {
+                      "title": "Delivery",
+                      "desc": "Final inspection and handover of your successfully completed project.",
+                      "iconPath": "M5 12l5 5L20 7"
+                    }
+                  ]
+                },
+                {
+                  "id": "home-office",
+                  "title": "Home Office",
+                  "desc": "Productive and comfortable home office space solutions.",
+                  "image": "/office_reno.png",
+                  "detailImage": "/hero_worker.png",
+                  "description1": "Professional and comprehensive home office services tailored to your specific needs. Our expert team ensures that every aspect is handled with precision and care, delivering exceptional results that exceed expectations.",
+                  "description2": "We leverage the latest technologies and industry best practices to bring your vision to life. From initial consultation to final delivery, our process is designed to be seamless, transparent, and highly efficient.",
+                  "benefitsImage": "/kitchen_reno.png",
+                  "benefits": [
+                    "Expert consultation for your home office project",
+                    "High-quality materials and craftsmanship",
+                    "Timely execution and transparent communication"
+                  ],
+                  "processDesc": "Our streamlined approach ensures that your home office project is completed smoothly without unnecessary delays. Follow our simple steps to get started.",
+                  "processSteps": [
+                    {
+                      "title": "Planning",
+                      "desc": "We start by understanding your goals and creating a detailed roadmap.",
+                      "iconPath": "M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                    },
+                    {
+                      "title": "Execution",
+                      "desc": "Our team implements the plan with utmost precision and quality.",
+                      "iconPath": "M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"
+                    },
+                    {
+                      "title": "Delivery",
+                      "desc": "Final inspection and handover of your successfully completed project.",
+                      "iconPath": "M5 12l5 5L20 7"
+                    }
+                  ]
+                },
+                {
+                  "id": "building-construction",
+                  "title": "Building Construction",
+                  "desc": "Quality construction with safety compliance & durability.",
+                  "image": "/kitchen_reno.png",
+                  "detailImage": "/kitchen_reno.png",
+                  "description1": "Professional and comprehensive building construction services tailored to your specific needs. Our expert team ensures that every aspect is handled with precision and care, delivering exceptional results that exceed expectations.",
+                  "description2": "We leverage the latest technologies and industry best practices to bring your vision to life. From initial consultation to final delivery, our process is designed to be seamless, transparent, and highly efficient.",
+                  "benefitsImage": "/bathroom_reno.png",
+                  "benefits": [
+                    "Expert consultation for your building construction project",
+                    "High-quality materials and craftsmanship",
+                    "Timely execution and transparent communication"
+                  ],
+                  "processDesc": "Our streamlined approach ensures that your building construction project is completed smoothly without unnecessary delays. Follow our simple steps to get started.",
+                  "processSteps": [
+                    {
+                      "title": "Planning",
+                      "desc": "We start by understanding your goals and creating a detailed roadmap.",
+                      "iconPath": "M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                    },
+                    {
+                      "title": "Execution",
+                      "desc": "Our team implements the plan with utmost precision and quality.",
+                      "iconPath": "M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"
+                    },
+                    {
+                      "title": "Delivery",
+                      "desc": "Final inspection and handover of your successfully completed project.",
+                      "iconPath": "M5 12l5 5L20 7"
+                    }
+                  ]
+                },
+                {
+                  "id": "interior-designing",
+                  "title": "Interior Designing",
+                  "desc": "Innovative interior designs that bring your space to life.",
+                  "image": "/bathroom_reno.png",
+                  "detailImage": "/bathroom_reno.png",
+                  "description1": "Professional and comprehensive interior designing services tailored to your specific needs. Our expert team ensures that every aspect is handled with precision and care, delivering exceptional results that exceed expectations.",
+                  "description2": "We leverage the latest technologies and industry best practices to bring your vision to life. From initial consultation to final delivery, our process is designed to be seamless, transparent, and highly efficient.",
+                  "benefitsImage": "/outdoors_reno.png",
+                  "benefits": [
+                    "Expert consultation for your interior designing project",
+                    "High-quality materials and craftsmanship",
+                    "Timely execution and transparent communication"
+                  ],
+                  "processDesc": "Our streamlined approach ensures that your interior designing project is completed smoothly without unnecessary delays. Follow our simple steps to get started.",
+                  "processSteps": [
+                    {
+                      "title": "Planning",
+                      "desc": "We start by understanding your goals and creating a detailed roadmap.",
+                      "iconPath": "M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                    },
+                    {
+                      "title": "Execution",
+                      "desc": "Our team implements the plan with utmost precision and quality.",
+                      "iconPath": "M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"
+                    },
+                    {
+                      "title": "Delivery",
+                      "desc": "Final inspection and handover of your successfully completed project.",
+                      "iconPath": "M5 12l5 5L20 7"
+                    }
+                  ]
+                },
+                {
+                  "id": "general-contracting",
+                  "title": "General Contracting",
+                  "desc": "End-to-end contracting services delivered with excellence.",
+                  "image": "/office_reno.png",
+                  "detailImage": "/outdoors_reno.png",
+                  "description1": "Professional and comprehensive general contracting services tailored to your specific needs. Our expert team ensures that every aspect is handled with precision and care, delivering exceptional results that exceed expectations.",
+                  "description2": "We leverage the latest technologies and industry best practices to bring your vision to life. From initial consultation to final delivery, our process is designed to be seamless, transparent, and highly efficient.",
+                  "benefitsImage": "/office_reno.png",
+                  "benefits": [
+                    "Expert consultation for your general contracting project",
+                    "High-quality materials and craftsmanship",
+                    "Timely execution and transparent communication"
+                  ],
+                  "processDesc": "Our streamlined approach ensures that your general contracting project is completed smoothly without unnecessary delays. Follow our simple steps to get started.",
+                  "processSteps": [
+                    {
+                      "title": "Planning",
+                      "desc": "We start by understanding your goals and creating a detailed roadmap.",
+                      "iconPath": "M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                    },
+                    {
+                      "title": "Execution",
+                      "desc": "Our team implements the plan with utmost precision and quality.",
+                      "iconPath": "M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"
+                    },
+                    {
+                      "title": "Delivery",
+                      "desc": "Final inspection and handover of your successfully completed project.",
+                      "iconPath": "M5 12l5 5L20 7"
+                    }
+                  ]
+                },
+                {
+                  "id": "architecture-design",
+                  "title": "Architecture Design",
+                  "desc": "Smart and sustainable architecture for the future.",
+                  "image": "/outdoors_reno.png",
+                  "detailImage": "/office_reno.png",
+                  "description1": "Professional and comprehensive architecture design services tailored to your specific needs. Our expert team ensures that every aspect is handled with precision and care, delivering exceptional results that exceed expectations.",
+                  "description2": "We leverage the latest technologies and industry best practices to bring your vision to life. From initial consultation to final delivery, our process is designed to be seamless, transparent, and highly efficient.",
+                  "benefitsImage": "/hero_worker.png",
+                  "benefits": [
+                    "Expert consultation for your architecture design project",
+                    "High-quality materials and craftsmanship",
+                    "Timely execution and transparent communication"
+                  ],
+                  "processDesc": "Our streamlined approach ensures that your architecture design project is completed smoothly without unnecessary delays. Follow our simple steps to get started.",
+                  "processSteps": [
+                    {
+                      "title": "Planning",
+                      "desc": "We start by understanding your goals and creating a detailed roadmap.",
+                      "iconPath": "M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                    },
+                    {
+                      "title": "Execution",
+                      "desc": "Our team implements the plan with utmost precision and quality.",
+                      "iconPath": "M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"
+                    },
+                    {
+                      "title": "Delivery",
+                      "desc": "Final inspection and handover of your successfully completed project.",
+                      "iconPath": "M5 12l5 5L20 7"
+                    }
+                  ]
+                },
+                {
+                  "id": "solar-power-energy",
+                  "title": "Solar Power Energy",
+                  "desc": "Efficient solar energy solutions for a greener tomorrow.",
+                  "image": "/hero_worker.png",
+                  "detailImage": "/hero_worker.png",
+                  "description1": "Professional and comprehensive solar power energy services tailored to your specific needs. Our expert team ensures that every aspect is handled with precision and care, delivering exceptional results that exceed expectations.",
+                  "description2": "We leverage the latest technologies and industry best practices to bring your vision to life. From initial consultation to final delivery, our process is designed to be seamless, transparent, and highly efficient.",
+                  "benefitsImage": "/kitchen_reno.png",
+                  "benefits": [
+                    "Expert consultation for your solar power energy project",
+                    "High-quality materials and craftsmanship",
+                    "Timely execution and transparent communication"
+                  ],
+                  "processDesc": "Our streamlined approach ensures that your solar power energy project is completed smoothly without unnecessary delays. Follow our simple steps to get started.",
+                  "processSteps": [
+                    {
+                      "title": "Planning",
+                      "desc": "We start by understanding your goals and creating a detailed roadmap.",
+                      "iconPath": "M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                    },
+                    {
+                      "title": "Execution",
+                      "desc": "Our team implements the plan with utmost precision and quality.",
+                      "iconPath": "M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"
+                    },
+                    {
+                      "title": "Delivery",
+                      "desc": "Final inspection and handover of your successfully completed project.",
+                      "iconPath": "M5 12l5 5L20 7"
+                    }
+                  ]
+                }
+              ],
+              "title": "Our Services",
+              "ui": {
+                "detailBasePath": "/services"
+              }
+            }
+          }
+        },
+        "ServicesCTA": {
+          "variants": {
+            "RealEstateServicesCTA1": {}
+          }
+        },
+        "SitemapLinks": {
+          "variants": {
+            "RealEstateSitemapLinks1": {
+              "sitemapGroups": [
+                {
+                  "title": "Main Pages",
+                  "links": [
+                    {
+                      "label": "Home",
+                      "url": "/"
+                    },
+                    {
+                      "label": "About Us",
+                      "url": "/about"
+                    },
+                    {
+                      "label": "Services",
+                      "url": "/services"
+                    },
+                    {
+                      "label": "Properties",
+                      "url": "/properties"
+                    },
+                    {
+                      "label": "Gallery",
+                      "url": "/gallery"
+                    },
+                    {
+                      "label": "Contact Us",
+                      "url": "/contact"
+                    }
+                  ]
+                },
+                {
+                  "title": "Services",
+                  "links": [
+                    {
+                      "label": "Building Construction",
+                      "url": "/services/building-construction"
+                    },
+                    {
+                      "label": "House Renovation",
+                      "url": "/services/house-renovation"
+                    },
+                    {
+                      "label": "Architecture Design",
+                      "url": "/services/architecture-design"
+                    },
+                    {
+                      "label": "Interior Design",
+                      "url": "/services/interior-design"
+                    },
+                    {
+                      "label": "Fixing & Support",
+                      "url": "/services/fixing-support"
+                    }
+                  ]
+                },
+                {
+                  "title": "Company",
+                  "links": [
+                    {
+                      "label": "Our Team",
+                      "url": "/teams"
+                    },
+                    {
+                      "label": "Careers",
+                      "url": "/career"
+                    },
+                    {
+                      "label": "Testimonials",
+                      "url": "/testimonial"
+                    },
+                    {
+                      "label": "Awards",
+                      "url": "/awards"
+                    },
+                    {
+                      "label": "Partners",
+                      "url": "/partners"
+                    }
+                  ]
+                },
+                {
+                  "title": "Resources",
+                  "links": [
+                    {
+                      "label": "Blogs",
+                      "url": "/blogs"
+                    },
+                    {
+                      "label": "Brochure",
+                      "url": "/brochure"
+                    },
+                    {
+                      "label": "Pricing Packages",
+                      "url": "/package"
+                    },
+                    {
+                      "label": "FAQs",
+                      "url": "/faq"
+                    },
+                    {
+                      "label": "Get a Quote",
+                      "url": "/quote"
+                    }
+                  ]
+                },
+                {
+                  "title": "Legal",
+                  "links": [
+                    {
+                      "label": "Terms & Conditions",
+                      "url": "/terms"
+                    },
+                    {
+                      "label": "Privacy Policy",
+                      "url": "/privacy-policy"
+                    },
+                    {
+                      "label": "Refund Policy",
+                      "url": "/refund-policy"
+                    },
+                    {
+                      "label": "Cookies Policy",
+                      "url": "/cookies-policy"
+                    },
+                    {
+                      "label": "Disclaimer",
+                      "url": "/disclaimer"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "TeamMembers": {
+          "variants": {
+            "TeamGrid": {
+              "teams": [
+                {
+                  "id": "john-doe",
+                  "name": "John Doe",
+                  "role": "Lead Architect",
+                  "image": "/team1.jpg",
+                  "bio": "A construction engineer is a professional responsible for planning, designing, managing, and overseeing construction projects. They play a crucial role in ensuring that projects are executed efficiently, safely, and in compliance with engineering standards and regulations.",
+                  "phone": "+901 2564 3654",
+                  "email": "example@gmail.com",
+                  "website": "http://example.com",
+                  "experience": "10 Years",
+                  "availability": "Full Time Employee",
+                  "gallery": [
+                    "/office_reno.png",
+                    "/kitchen_reno.png",
+                    "/bathroom_reno.png"
+                  ],
+                  "skills": {
+                    "construction": 95,
+                    "architecture": 80,
+                    "interiorDesign": 85
+                  },
+                  "socials": {
+                    "facebook": "#",
+                    "twitter": "#",
+                    "whatsapp": "#",
+                    "instagram": "#",
+                    "linkedin": "#"
+                  }
+                },
+                {
+                  "id": "jane-smith",
+                  "name": "Jane Smith",
+                  "role": "Interior Designer",
+                  "image": "/team3.jpg",
+                  "bio": "A construction engineer is a professional responsible for planning, designing, managing, and overseeing construction projects. They play a crucial role in ensuring that projects are executed efficiently, safely, and in compliance with engineering standards and regulations.",
+                  "phone": "+901 2564 3654",
+                  "email": "example@gmail.com",
+                  "website": "http://example.com",
+                  "experience": "10 Years",
+                  "availability": "Full Time Employee",
+                  "gallery": [
+                    "/office_reno.png",
+                    "/kitchen_reno.png",
+                    "/bathroom_reno.png"
+                  ],
+                  "skills": {
+                    "construction": 95,
+                    "architecture": 80,
+                    "interiorDesign": 85
+                  },
+                  "socials": {
+                    "facebook": "#",
+                    "twitter": "#",
+                    "whatsapp": "#",
+                    "instagram": "#",
+                    "linkedin": "#"
+                  }
+                },
+                {
+                  "id": "mike-johnson",
+                  "name": "Mike Johnson",
+                  "role": "Project Manager",
+                  "image": "/team4.jpg",
+                  "bio": "A construction engineer is a professional responsible for planning, designing, managing, and overseeing construction projects. They play a crucial role in ensuring that projects are executed efficiently, safely, and in compliance with engineering standards and regulations.",
+                  "phone": "+901 2564 3654",
+                  "email": "example@gmail.com",
+                  "website": "http://example.com",
+                  "experience": "10 Years",
+                  "availability": "Full Time Employee",
+                  "gallery": [
+                    "/office_reno.png",
+                    "/kitchen_reno.png",
+                    "/bathroom_reno.png"
+                  ],
+                  "skills": {
+                    "construction": 95,
+                    "architecture": 80,
+                    "interiorDesign": 85
+                  },
+                  "socials": {
+                    "facebook": "#",
+                    "twitter": "#",
+                    "whatsapp": "#",
+                    "instagram": "#",
+                    "linkedin": "#"
+                  }
+                },
+                {
+                  "id": "emily-davis",
+                  "name": "Emily Davis",
+                  "role": "Consultant",
+                  "image": "/team6.jpg",
+                  "bio": "A construction engineer is a professional responsible for planning, designing, managing, and overseeing construction projects. They play a crucial role in ensuring that projects are executed efficiently, safely, and in compliance with engineering standards and regulations.",
+                  "phone": "+901 2564 3654",
+                  "email": "example@gmail.com",
+                  "website": "http://example.com",
+                  "experience": "10 Years",
+                  "availability": "Full Time Employee",
+                  "gallery": [
+                    "/office_reno.png",
+                    "/kitchen_reno.png",
+                    "/bathroom_reno.png"
+                  ],
+                  "skills": {
+                    "construction": 95,
+                    "architecture": 80,
+                    "interiorDesign": 85
+                  },
+                  "socials": {
+                    "facebook": "#",
+                    "twitter": "#",
+                    "whatsapp": "#",
+                    "instagram": "#",
+                    "linkedin": "#"
+                  }
+                }
+              ],
+              "subtitle": "Team Members",
+              "title": "Our Professional Team",
+              "ui": {
+                "title": "Our Professional Team",
+                "detailBasePath": "/teams",
+                "subtitle": "Team Members"
+              }
+            }
+          }
+        },
+        "MemberProfile": {
+          "variants": {
+            "TeamDetail": {}
+          }
+        },
+        "PricingPackages": {
+          "variants": {
+            "PricingPackages": {
+              "packages": [
+                {
+                  "name": "Basic Package",
+                  "price": 99,
+                  "recommended": false,
+                  "features": [
+                    "Basic property listing",
+                    "Standard support",
+                    "Up to 5 images",
+                    "1 Month duration"
+                  ]
+                },
+                {
+                  "name": "Premium Package",
+                  "price": 199,
+                  "recommended": true,
+                  "features": [
+                    "Featured property listing",
+                    "Priority 24/7 support",
+                    "Unlimited images",
+                    "Virtual tours included",
+                    "6 Months duration"
+                  ]
+                },
+                {
+                  "name": "Enterprise Package",
+                  "price": 399,
+                  "recommended": false,
+                  "features": [
+                    "Top tier search placement",
+                    "Dedicated account manager",
+                    "Custom branding",
+                    "API access",
+                    "1 Year duration"
+                  ]
+                }
+              ],
+              "ui": {
+                "periodSuffix": "/Per Month",
+                "subtitle": "Pricing Package",
+                "title": "Our Wonderful Industrial Pricing Package",
+                "chooseText": "CHOOSE PACKAGE",
+                "chooseUrl": "/contact"
+              }
+            }
+          }
+        },
+        "PartnerGrid": {
+          "variants": {
+            "PartnerGrid": {
+              "partners": [
+                {
+                  "id": "p1",
+                  "name": "Prestige",
+                  "filename": "prestige.png"
+                },
+                {
+                  "id": "p2",
+                  "name": "Mahindra",
+                  "filename": "mahindra.png"
+                },
+                {
+                  "id": "p3",
+                  "name": "Godrej",
+                  "filename": "godrej.png"
+                },
+                {
+                  "id": "p4",
+                  "name": "DLF",
+                  "filename": "dlf.png"
+                },
+                {
+                  "id": "p5",
+                  "name": "Prestige",
+                  "filename": "prestige.png"
+                },
+                {
+                  "id": "p6",
+                  "name": "Mahindra",
+                  "filename": "mahindra.png"
+                },
+                {
+                  "id": "p7",
+                  "name": "Godrej",
+                  "filename": "godrej.png"
+                },
+                {
+                  "id": "p8",
+                  "name": "DLF",
+                  "filename": "dlf.png"
+                },
+                {
+                  "id": "p9",
+                  "name": "Prestige",
+                  "filename": "prestige.png"
+                },
+                {
+                  "id": "p10",
+                  "name": "Mahindra",
+                  "filename": "mahindra.png"
+                },
+                {
+                  "id": "p11",
+                  "name": "Godrej",
+                  "filename": "godrej.png"
+                },
+                {
+                  "id": "p12",
+                  "name": "DLF",
+                  "filename": "dlf.png"
+                },
+                {
+                  "id": "p13",
+                  "name": "Prestige",
+                  "filename": "prestige.png"
+                },
+                {
+                  "id": "p14",
+                  "name": "Mahindra",
+                  "filename": "mahindra.png"
+                },
+                {
+                  "id": "p15",
+                  "name": "Godrej",
+                  "filename": "godrej.png"
+                },
+                {
+                  "id": "p16",
+                  "name": "DLF",
+                  "filename": "dlf.png"
+                },
+                {
+                  "id": "p17",
+                  "name": "Prestige",
+                  "filename": "prestige.png"
+                },
+                {
+                  "id": "p18",
+                  "name": "Mahindra",
+                  "filename": "mahindra.png"
+                },
+                {
+                  "id": "p19",
+                  "name": "Godrej",
+                  "filename": "godrej.png"
+                },
+                {
+                  "id": "p20",
+                  "name": "DLF",
+                  "filename": "dlf.png"
+                },
+                {
+                  "id": "p21",
+                  "name": "Prestige",
+                  "filename": "prestige.png"
+                },
+                {
+                  "id": "p22",
+                  "name": "Mahindra",
+                  "filename": "mahindra.png"
+                },
+                {
+                  "id": "p23",
+                  "name": "Godrej",
+                  "filename": "godrej.png"
+                },
+                {
+                  "id": "p24",
+                  "name": "DLF",
+                  "filename": "dlf.png"
+                }
+              ],
+              "logoBasePath": "/images/partners",
+              "ui": {
+                "subtitle": "OUR PARTNERS",
+                "title": "Building Strong Partnerships for Better Living",
+                "description": "We collaborate with industry-leading organizations and trusted brands to deliver excellence in real estate."
+              }
+            }
+          }
+        },
+        "FaqFormSection": {
+          "variants": {
+            "RealEstateFaqForm1": {
+              "successMessage": "Message sent successfully!",
+              "subtitle": "Frequently Asked Any Question",
+              "title": "Talk To About Your Next Dream Projects",
+              "description": "Construction engineers ensure that projects are completed on time, within budget, and meet quality standard. Their expertise ensures that construction sites are safe, secure.",
+              "formSubtitle": "Contact Us",
+              "formTitle": "Need to Make An Enquiry",
+              "namePlaceholder": "Your Name*",
+              "emailPlaceholder": "Email Address*",
+              "subjectPlaceholder": "Select Subject*",
+              "subjectOptions": [
+                {
+                  "value": "1",
+                  "label": "General Enquiry"
+                },
+                {
+                  "value": "2",
+                  "label": "Project Estimate"
+                }
+              ],
+              "phonePlaceholder": "Phone Number*",
+              "messagePlaceholder": "Write Your Message*",
+              "submitButtonText": "SEND MESSAGE",
+              "submittingText": "SENDING..."
+            }
+          }
+        },
+        "BrochureDownload": {
+          "variants": {
+            "RealEstateBrochure1": {
+              "brochures": [
+                {
+                  "title": "Luxury Villas Brochure",
+                  "desc": "Explore our exquisite collection of modern luxury villas.",
+                  "image": "/kitchen_reno.png",
+                  "fileUrl": "/dummy-brochure.pdf"
+                },
+                {
+                  "title": "Commercial Spaces Guide",
+                  "desc": "Detailed floor plans and amenities for our commercial projects.",
+                  "image": "/office_reno.png",
+                  "fileUrl": "/dummy-brochure.pdf"
+                },
+                {
+                  "title": "Residential Apartments",
+                  "desc": "A complete overview of our ongoing residential apartment projects.",
+                  "image": "/bathroom_reno.png",
+                  "fileUrl": "/dummy-brochure.pdf"
+                },
+                {
+                  "title": "Eco-Friendly Homes",
+                  "desc": "Discover sustainable and green housing solutions for the future.",
+                  "image": "/outdoors_reno.png",
+                  "fileUrl": "/dummy-brochure.pdf"
+                }
+              ],
+              "sectionTitle": "Our Brochure Collection",
+              "downloadLabel": "Download PDF"
+            }
+          }
+        },
+        "QuoteFormSection": {
+          "variants": {
+            "RealEstateQuoteForm1": {
+              "successMessage": "Quote request submitted successfully! Our team will contact you shortly.",
+              "projectInformationLabel": "Project Information",
+              "projectTypeLabel": "Project Type",
+              "projectTypePlaceholder": "Select project type",
+              "projectTypeOptions": [
+                {
+                  "value": "new",
+                  "label": "New Construction"
+                },
+                {
+                  "value": "renovation",
+                  "label": "Renovation"
+                }
+              ],
+              "propertyTypeLabel": "Property Type",
+              "propertyTypePlaceholder": "Select property type",
+              "propertyTypeOptions": [
+                {
+                  "value": "residential",
+                  "label": "Residential"
+                },
+                {
+                  "value": "commercial",
+                  "label": "Commercial"
+                }
+              ],
+              "projectLocationLabel": "Project Location",
+              "projectLocationPlaceholder": "Enter project location",
+              "estimatedAreaLabel": "Estimated Area (sq ft)",
+              "estimatedAreaPlaceholder": "Enter area in sq ft",
+              "yourDetailsLabel": "Your Details",
+              "fullNameLabel": "Full Name",
+              "fullNamePlaceholder": "Enter your full name",
+              "emailAddressLabel": "Email Address",
+              "emailAddressPlaceholder": "Enter your email",
+              "phoneNumberLabel": "Phone Number",
+              "phoneNumberPlaceholder": "Enter your phone number",
+              "preferredContactLabel": "Preferred Contact",
+              "preferredContactPlaceholder": "Select preferred contact",
+              "preferredContactOptions": [
+                {
+                  "value": "phone",
+                  "label": "Phone"
+                },
+                {
+                  "value": "email",
+                  "label": "Email"
+                }
+              ],
+              "projectRequirementsLabel": "Project Requirements",
+              "preferredBudgetLabel": "Preferred Budget Range",
+              "preferredBudgetPlaceholder": "Select budget range",
+              "budgetOptions": [
+                {
+                  "value": "low",
+                  "label": "Under $50,000"
+                },
+                {
+                  "value": "mid",
+                  "label": "$50,000 - $150,000"
+                },
+                {
+                  "value": "high",
+                  "label": "Over $150,000"
+                }
+              ],
+              "expectedStartDateLabel": "Expected Start Date",
+              "expectedStartDatePlaceholder": "mm/dd/yyyy",
+              "projectDescriptionLabel": "Tell us about your project",
+              "projectDescriptionPlaceholder": "Describe your project, requirements, and any specific needs...",
+              "submitButtonText": "SUBMIT REQUEST",
+              "submittingText": "SUBMITTING...",
+              "securityDisclaimer": "Your information is 100% secure and will not be shared."
+            }
+          }
+        },
+        "EnquiryFormSection": {
+          "variants": {
+            "RealEstateEnquiryForm1": {
+              "successMessage": "Thank you! Your enquiry has been submitted successfully.",
+              "title": "Quick Enquiry",
+              "subtitle": "We will contact you within 24 hours",
+              "nameLabel": "Your Name",
+              "namePlaceholder": "Enter your full name",
+              "emailLabel": "Email Address",
+              "emailPlaceholder": "Enter your email address",
+              "phoneLabel": "Phone Number",
+              "phonePlaceholder": "Enter your phone number",
+              "projectTypeLabel": "Project Type",
+              "projectTypePlaceholder": "Select project type",
+              "projectTypeOptions": [
+                {
+                  "value": "residential",
+                  "label": "Residential"
+                },
+                {
+                  "value": "commercial",
+                  "label": "Commercial"
+                }
+              ],
+              "subjectLabel": "Subject",
+              "subjectPlaceholder": "Enter subject",
+              "messageLabel": "Write Your Message",
+              "messagePlaceholder": "Write your message here...",
+              "submitButtonText": "SEND ENQUIRY",
+              "submittingText": "SENDING...",
+              "messageMaxLength": 500
+            }
+          }
+        },
+        "PageBanner": {
+          "variants": {
+            "RealEstateAboutPageBanner1": {
+              "title": "About Us",
+              "backgroundImage": "/office_reno.png",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "About Us"
+                }
+              ]
+            },
+            "RealEstateAwardsPageBanner1": {
+              "title": "Our Awards",
+              "backgroundImage": "/office_reno.png",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Our Awards"
+                }
+              ]
+            },
+            "RealEstateBlogPageBanner1": {
+              "title": "Our Blogs",
+              "backgroundImage": "/office_reno.png",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Our Blogs"
+                }
+              ]
+            },
+            "RealEstateBuyPropertyPageBanner1": {
+              "title": "Properties",
+              "backgroundImage": "/office_reno.png",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Properties"
+                }
+              ]
+            },
+            "RealEstateCareersPageBanner1": {
+              "title": "Careers",
+              "backgroundImage": "/office_reno.png",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Careers"
+                }
+              ]
+            },
+            "RealEstateCommunityPageBanner1": {
+              "title": "Community",
+              "backgroundImage": "/office_reno.png",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Community"
+                }
+              ]
+            },
+            "RealEstateContactPageBanner1": {
+              "title": "Contact Us",
+              "backgroundImage": "/office_reno.png",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Contact Us"
+                }
+              ]
+            },
+            "RealEstateCookiePolicyPageBanner1": {
+              "title": "Cookie Policy",
+              "backgroundImage": "/office_reno.png",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Cookie Policy"
+                }
+              ]
+            },
+            "RealEstateDisclaimerPageBanner1": {
+              "title": "Disclaimer",
+              "backgroundImage": "/office_reno.png",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Disclaimer"
+                }
+              ]
+            },
+            "RealEstateGalleryPageBanner1": {
+              "title": "Our Gallery",
+              "backgroundImage": "/office_reno.png",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Our Gallery"
+                }
+              ]
+            },
+            "RealEstateMissionPageBanner1": {
+              "title": "About Us",
+              "backgroundImage": "/office_reno.png",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "About Us"
+                }
+              ]
+            },
+            "RealEstateProjectsPageBanner1": {
+              "title": "Our Gallery",
+              "backgroundImage": "/office_reno.png",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Our Gallery"
+                }
+              ]
+            },
+            "RealEstatePropertiesPageBanner1": {
+              "title": "Properties",
+              "backgroundImage": "/office_reno.png",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Properties"
+                }
+              ]
+            },
+            "RealEstatePrivacyPageBanner1": {
+              "title": "Privacy Policy",
+              "backgroundImage": "/office_reno.png",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Privacy Policy"
+                }
+              ]
+            },
+            "RealEstateRefundPolicyPageBanner1": {
+              "title": "Refund Policy",
+              "backgroundImage": "/office_reno.png",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Refund Policy"
+                }
+              ]
+            },
+            "RealEstateRentPageBanner1": {
+              "title": "Rent",
+              "backgroundImage": "/office_reno.png",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Rent"
+                }
+              ]
+            },
+            "RealEstateServicesPageBanner1": {
+              "title": "Our Services",
+              "backgroundImage": "/office_reno.png",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Our Services"
+                }
+              ]
+            },
+            "RealEstateSitemapPageBanner1": {
+              "title": "Sitemap",
+              "backgroundImage": "/office_reno.png",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Sitemap"
+                }
+              ]
+            },
+            "RealEstateTermsPageBanner1": {
+              "title": "Terms & Conditions",
+              "backgroundImage": "/office_reno.png",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Terms & Conditions"
+                }
+              ]
+            },
+            "RealEstateTeamsPageBanner1": {
+              "title": "Our Team",
+              "backgroundImage": "/office_reno.png",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Our Team"
+                }
+              ]
+            },
+            "RealEstateTeamDetailPageBanner1": {
+              "title": "Team Member",
+              "backgroundImage": "/office_reno.png",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Team Member",
+                  "url": "/teams"
+                }
+              ]
+            },
+            "RealEstatePackagePageBanner1": {
+              "title": "Our Package",
+              "backgroundImage": "/office_reno.png",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Our Package"
+                }
+              ]
+            },
+            "RealEstatePartnersPageBanner1": {
+              "title": "Our Partners",
+              "backgroundImage": "/office_reno.png",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Our Partners"
+                }
+              ]
+            },
+            "RealEstateFaqPageBanner1": {
+              "title": "Frequently Asked Question",
+              "backgroundImage": "/office_reno.png",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Frequently Asked Question"
+                }
+              ]
+            },
+            "RealEstateBrochurePageBanner1": {
+              "title": "Our Brochures",
+              "backgroundImage": "/office_reno.png",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Our Brochures"
+                }
+              ]
+            },
+            "RealEstateQuotePageBanner1": {
+              "title": "Get A Quotes",
+              "backgroundImage": "/office_reno.png",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Get A Quotes"
+                }
+              ]
+            },
+            "RealEstateEnquiryPageBanner1": {
+              "title": "Enquiry Now",
+              "backgroundImage": "/office_reno.png",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Enquiry Now"
+                }
+              ]
+            },
+            "RealEstateTestimonialPageBanner1": {
+              "title": "Testimonial",
+              "backgroundImage": "/office_reno.png",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Testimonial"
+                }
+              ]
+            },
+            "RealEstateBlogDetailPageBanner1": {
+              "title": "Blog Details",
+              "backgroundImage": "/office_reno.png",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Our Blogs",
+                  "url": "/blogs"
+                },
+                {
+                  "label": "Blog Details"
+                }
+              ]
+            },
+            "RealEstateCareerDetailPageBanner1": {
+              "title": "Apply Now",
+              "backgroundImage": "/office_reno.png",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Careers",
+                  "url": "/career"
+                },
+                {
+                  "label": "Apply Now"
+                }
+              ]
+            },
+            "RealEstateServiceDetailPageBanner1": {
+              "title": "Service Details",
+              "backgroundImage": "/office_reno.png",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Services",
+                  "url": "/services"
+                }
+              ]
+            },
+            "RealEstateBlogCategoryPageBanner1": {
+              "title": "Blogs",
+              "backgroundImage": "/office_reno.png",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Blogs",
+                  "url": "/blogs"
+                }
+              ]
+            }
+          }
+        },
+        "HistoryTabs": {
+          "variants": {
+            "HistoryTabsSection": {
+              "subtitle": "Why Choose Our Company",
+              "title": "We Help You Build On Your Past And Prepare For The Feature",
+              "defaultTab": "history",
+              "tabs": [
+                {
+                  "id": "history",
+                  "label": "Company History",
+                  "image": "/bathroom_reno.png"
+                },
+                {
+                  "id": "mission",
+                  "label": "Our Mission",
+                  "image": "/kitchen_reno.png"
+                },
+                {
+                  "id": "goal",
+                  "label": "Company Goal",
+                  "image": "/bathroom_reno.png"
+                },
+                {
+                  "id": "awards",
+                  "label": "Awards Winnings",
+                  "image": "/office_reno.png"
+                }
+              ],
+              "timeline": [
+                {
+                  "date": "22th JULY, 2023",
+                  "title": "First 10 Year Anniversary",
+                  "desc": "Their designs focus not only on aesthetics, but also on functionality of place.",
+                  "image": "/hero_worker.png"
+                },
+                {
+                  "date": "22th JULY, 2022",
+                  "title": "Founded In 2022",
+                  "desc": "Their designs focus not only on aesthetics, but also on functionality of place.",
+                  "image": "/office_reno.png"
+                },
+                {
+                  "date": "22th JULY, 2021",
+                  "title": "Construction In 2022",
+                  "desc": "Their designs focus not only on aesthetics, but also on functionality of place.",
+                  "image": "/kitchen_reno.png"
+                }
+              ],
+              "ui": {
+                "initialTabId": "history"
+              }
+            }
+          }
+        },
+        "WorkProcess": {
+          "variants": {
+            "WorkProcessSection": {
+              "subtitle": "How It Works",
+              "title": "Our Work Process",
+              "steps": [
+                {
+                  "title": "Project Research",
+                  "desc": "Industrial manufacturing products have a global impact, supporting various sectors and markets worldwide.",
+                  "icon": "document"
+                },
+                {
+                  "title": "Quality Products",
+                  "desc": "Industrial manufacturing products have a global impact, supporting various sectors and markets worldwide.",
+                  "icon": "star"
+                },
+                {
+                  "title": "Start Working",
+                  "desc": "Industrial manufacturing products have a global impact, supporting various sectors and markets worldwide.",
+                  "icon": "square"
+                },
+                {
+                  "title": "Finished Work",
+                  "desc": "Industrial manufacturing products have a global impact, supporting various sectors and markets worldwide.",
+                  "icon": "check"
+                }
+              ],
+              "ui": {
+                "stepPrefix": "STEP-0"
+              }
+            }
+          }
+        },
+        "RecognitionPartners": {
+          "variants": {
+            "PartnersGridSection": {
+              "subtitle": "RECOGNIZED BY",
+              "title": "Trusted by Leading Organizations",
+              "organizations": [
+                {
+                  "name": "ARCHITECTURE EXCELLENCE",
+                  "icon": "building"
+                },
+                {
+                  "name": "BUILDERS ASSOCIATION",
+                  "icon": "layers"
+                },
+                {
+                  "name": "GREEN BUILDING COUNCIL",
+                  "icon": "council"
+                },
+                {
+                  "name": "REAL ESTATE COUNCIL",
+                  "icon": "home"
+                },
+                {
+                  "name": "DESIGN INSTITUTE",
+                  "icon": "design"
+                }
+              ]
+            }
+          }
+        },
+        "SitemapHeader": {
+          "variants": {
+            "SitemapHeaderSection": {
+              "tagline": "EXPLORE OUR WEBSITE",
+              "title": "Complete Guide to Our Pages",
+              "description": "Easily find what you're looking for. Navigate through all the important pages of our website."
+            }
+          }
+        },
+        "PropertySearch": {
+          "variants": {
+            "PropertySearchSidebarWidget": {
+              "searchLabel": "Search Properties",
+              "searchPlaceholder": "Search...",
+              "categoryLabel": "Categories",
+              "categoryOptions": [
+                "Residential",
+                "Commercial"
+              ],
+              "locationLabel": "Location",
+              "locationOptions": [
+                "New York",
+                "Los Angeles"
+              ],
+              "buttonText": "Apply Now"
+            }
+          }
+        },
+        "BrochureIntro": {
+          "variants": {
+            "BrochureIntroSection": {
+              "tagline": "EXPLORE OUR BROCHURES",
+              "titleStart": "Download Our",
+              "titleEnd": "Latest Brochures",
+              "description": "Get detailed information about our services, projects, design solutions, and more. Download our brochures in PDF format to learn how we can bring your vision to life.",
+              "image": "/office_reno.png",
+              "imageAlt": "Brochures Stack",
+              "collectionTitle": "Our Brochure Collection"
+            }
+          }
+        },
+        "EnquiryIntro": {
+          "variants": {
+            "EnquiryContentSection": {
+              "tagline": "ENQUIRY NOW",
+              "titleStart": "Let's Build Something",
+              "titleMiddle": "Extraordinary",
+              "titleHighlight": "Together",
+              "description1": "We provide expert real estate solutions tailored to your needs.",
+              "description2": "Fill out the form and our team will get back to you shortly.",
+              "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80",
+              "imageAlt": "Building"
+            }
+          }
+        },
+        "EnquiryFeatures": {
+          "variants": {
+            "EnquiryFeaturesSection": {
+              "features": [
+                {
+                  "icon": "secure",
+                  "title": "100% Secure",
+                  "desc": "We protect your data and ensure full privacy."
+                },
+                {
+                  "icon": "clock",
+                  "title": "Quick Response",
+                  "desc": "Our team responds to all enquiries within 24 hours."
+                },
+                {
+                  "icon": "building",
+                  "title": "Expert Advice",
+                  "desc": "Get professional advice for your real estate needs."
+                },
+                {
+                  "icon": "heart",
+                  "title": "Trusted by Clients",
+                  "desc": "Thousands of happy clients trust our services."
+                }
+              ]
+            }
+          }
+        },
+        "QuoteHeader": {
+          "variants": {
+            "QuoteHeaderSection": {
+              "tagline": "GET STARTED",
+              "title": "Share Your Requirements",
+              "description": "Fill out the form below and we'll get back to you with the best solution and estimate."
+            }
+          }
+        },
+        "QuoteFeatures": {
+          "variants": {
+            "QuoteFeaturesSection": {
+              "features": [
+                {
+                  "icon": "secure",
+                  "title": "100% Secure",
+                  "desc": "Your data is protected with the highest security."
+                },
+                {
+                  "icon": "clock",
+                  "title": "Quick Response",
+                  "desc": "We respond to all quote requests within 24 hours."
+                },
+                {
+                  "icon": "building",
+                  "title": "No Obligation",
+                  "desc": "Request a quote with no commitment."
+                },
+                {
+                  "icon": "handshake",
+                  "title": "Trusted Experts",
+                  "desc": "12+ years of experience in real estate & construction."
+                }
+              ]
+            }
+          }
+        },
+        "CareerIntro": {
+          "variants": {
+            "CareerIntroSection": {
+              "tagline": "CAREERS AT PROPERTY",
+              "title": "Build Your Future With Us",
+              "description": "At Property, we believe our people are our greatest asset. We offer a collaborative environment, growth opportunities, and the chance to work on inspiring projects that make a real impact.",
+              "image": "https://images.unsplash.com/photo-1497215728101-856f4ea42174?w=800&q=80",
+              "imageAlt": "Office Culture",
+              "perks": [
+                {
+                  "icon": "users",
+                  "title": "Great Culture",
+                  "desc": "Work in a supportive and inclusive team."
+                },
+                {
+                  "icon": "growth",
+                  "title": "Growth Opportunities",
+                  "desc": "Learn, grow, and build your future with us."
+                },
+                {
+                  "icon": "star",
+                  "title": "Rewarding Work",
+                  "desc": "Be part of projects that create lasting value."
+                },
+                {
+                  "icon": "heart",
+                  "title": "Work-Life Balance",
+                  "desc": "We value your time inside and outside work."
+                }
+              ]
+            }
+          }
+        },
+        "SidebarSettings": {
+          "variants": {
+            "BlogSidebarSettings": {
+              "title": "Categories",
+              "recentPostsTitle": "Recent Posts",
+              "listingUrl": "/blogs",
+              "queryKey": "category"
+            },
+            "ServiceSidebarSettings": {
+              "title": "Categories",
+              "detailBasePath": "/services"
+            }
+          }
+        },
+        "QuoteSidebar": {
+          "variants": {
+            "QuoteSidebarWidget": {
+              "title": "Why Get a Quote From Us?",
+              "features": [
+                {
+                  "title": "Accurate Estimation",
+                  "desc": "Get precise and transparent pricing for your project."
+                },
+                {
+                  "title": "Expert Consultation",
+                  "desc": "Our experts will understand your needs and guide you better."
+                },
+                {
+                  "title": "Customized Solutions",
+                  "desc": "We provide tailored solutions that fit your budget and style."
+                },
+                {
+                  "title": "On-Time Delivery",
+                  "desc": "We value your time and ensure timely project completion."
+                },
+                {
+                  "title": "Quality Assurance",
+                  "desc": "We never compromise on quality and workmanship."
+                }
+              ],
+              "helpTitle": "Need Immediate Help?",
+              "helpDescription": "We are available 24/7 to answer your queries."
+            }
+          }
+        },
+        "CareerApplySidebar": {
+          "variants": {
+            "CareerApplySidebarWidget": {
+              "labels": {
+                "department": "Department",
+                "jobType": "Job Type",
+                "experience": "Experience",
+                "education": "Education",
+                "postedOn": "Posted On",
+                "deadline": "Application Deadline"
+              },
+              "pageTitle": "Apply for Position",
+              "pageDescription": "Fill out the form below to apply for the position."
+            }
+          }
+        },
+        "PropertyDetailSidebar": {
+          "variants": {
+            "PropertyDetailSidebarWidget": {
+              "priceLabel": "Price:",
+              "saleBadge": "For Sale",
+              "daysLabel": "Days on Housely",
+              "pricePerSqftLabel": "Price per sq ft",
+              "monthlyPaymentLabel": "Monthly Payment (estimate)",
+              "bookText": "BOOK NOW",
+              "offerText": "OFFER NOW",
+              "questionText": "Have Question ? Get in touch!",
+              "contactText": "CONTACT US",
+              "contactUrl": "/contact"
+            }
+          }
+        },
+        "PropertyDetailContent": {
+          "variants": {
+            "PropertyDetailContentSection": {
+              "sqftSuffix": "sqf",
+              "bedsLabel": "Beds",
+              "bathsLabel": "Baths",
+              "mapFallbackLabel": "Property location"
+            }
+          }
+        },
+        "ServiceDetailSettings": {
+          "variants": {
+            "ServiceDetailContentSection": {
+              "benefitsTitle": "Services Benefits:",
+              "benefitsDescription": "An architecture company thrives on innovation and creativity. Designers explore new materials, technologies, and design trends to deliver fresh and unique solutions.",
+              "processTitle": "3 Simple Steps to Process",
+              "closingText": "Industrial manufacturing companies often produce a diverse range of products, from small components to large machinery. These products serve various industries and sectors, contributing to economic growth and development and performance standards."
+            }
+          }
+        },
+        "TeamDetailSettings": {
+          "variants": {
+            "TeamDetailSection": {
+              "rolePrefix": "Expert",
+              "aboutTitle": "About Me",
+              "labels": {
+                "phone": "Phone Number",
+                "email": "Email",
+                "website": "Website",
+                "experience": "Experience",
+                "availability": "Availability"
+              },
+              "socials": [
+                "facebook",
+                "twitter",
+                "whatsapp",
+                "instagram",
+                "linkedin"
+              ],
+              "galleryTitle": "My Work Gallery",
+              "skillsTitle": "My Experience & Skill",
+              "aboutParagraph1": "A construction engineer is a professional responsible for planning, designing, managing, and overseeing construction projects. They play a crucial role in ensuring that projects are executed efficiently, safely, and in compliance with engineering standards and regulations, and other technological tools to streamline project workflows.",
+              "aboutParagraph2": "Many construction projects have environmental implications. Construction engineers incorporate sustainability practices and minimize environmental impact where possible.",
+              "skillsDescription": "Effective communication skill is to collaborate with multidisciplinary teams and communicate complex technical information to non-technical stakeholders.",
+              "galleryAlt": "Gallery",
+              "skillLabels": {
+                "construction": "Construction",
+                "architecture": "Architecture",
+                "interiorDesign": "Interior Design"
+              }
+            }
+          }
+        },
+        "RecentPostsSettings": {
+          "variants": {
+            "RecentPostsSidebarWidget": {
+              "title": "Recent Posts",
+              "detailBasePath": "/blogs"
+            }
+          }
+        },
+        "MapSettings": {
+          "variants": {
+            "MapSection": {
+              "title": "Location",
+              "prefix": "Our"
+            }
+          }
+        },
+        "PropertyDetailHero": {
+          "variants": {
+            "PropertyDetailHeroSection": {
+              "detailLabel": "Detail",
+              "homeLabel": "Home",
+              "homeUrl": "/",
+              "propertyDetailLabel": "Property Detail",
+              "titlePrefix": "Property"
+            }
+          }
+        }
+      }
+    }
+  }
+}
