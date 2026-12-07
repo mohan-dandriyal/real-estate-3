@@ -16,7 +16,7 @@ export default function EnquiryFeaturesSection({ data }: { data: EnquiryFeatures
           {data.features.map((feature, i: number) => (
             <div key={feature.title} className={`enquiry-features-item [display:flex] [align-items:center] [gap:16px] max-[992px]:[border-right:none] max-[992px]:[padding-right:0] max-[992px]:[padding-left:0] ${i !== data.features.length - 1 ? '[border-right:1px_solid_rgba(0,0,0,0.06)] [padding-right:24px]' : ''} ${i !== 0 ? '[padding-left:24px]' : ''}`}>
               <div className="enquiry-features-icon-wrap [width:48px] [height:48px] [border-radius:50%] [background-color:rgba(var(--accent-rgb),0.08)] [color:var(--color-accent)] [display:flex] [align-items:center] [justify-content:center] [flex-shrink:0]"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><FeatureIcon type={feature.icon}/></svg></div>
-              <div><div className="enquiry-features-title [font-weight:700] [margin-bottom:4px] [font-size:0.95rem] [color:#111]">{feature.title}</div><div className="enquiry-features-desc [font-size:0.85rem] [color:var(--color-text-light)] [line-height:1.4]">{feature.desc}</div></div>
+              <div><div className="enquiry-features-title [font-weight:700] [margin-bottom:4px] [font-size:0.95rem] [color:var(--color-text)]">{feature.title}</div><div className="enquiry-features-desc [font-size:0.85rem] [color:var(--color-text-light)] [line-height:1.4]">{feature.desc}</div></div>
             </div>
           ))}
         </div>

@@ -1,111 +1,55 @@
-import type { FooterData } from '@/type/section';
-import React from 'react';
-import Link from 'next/link';
+import type { FooterData } from "@/type/section";
+import { ArrowUpRight } from "lucide-react";
+import Link from "next/link";
+import { shell } from "@/components/sections/Home/HomeStyles";
 
 export default function Footer({ data }: { data: FooterData }) {
+  const groups = [
+    { title: data.columnTitles.company, links: data.company },
+    { title: data.columnTitles.services, links: data.services },
+    { title: data.columnTitles.explore, links: data.explore },
+  ];
+  const link = "w-fit text-sm leading-snug text-text-light underline-offset-4 hover:text-accent hover:underline";
+
   return (
-    <footer className="footer-container bg-primary pt-12 pb-6 text-bg-light">
-      
-      <div className="section-container footer-grid w-full max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 overflow-x-hidden md:overflow-x-visible grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8 lg:gap-6">
-        {/* Column 1: Logo & Description */}
-        <div className="footer-logo-col lg:pr-5 sm:col-span-2 lg:col-span-1">
-          <Link href={data.logoUrl} className="footer-logo-link flex items-center mb-6 transition-opacity hover:opacity-80">
-            <img
-              src={data.logo}
-              alt="Footer Logo"
-              className="max-h-[60px] w-auto object-contain brightness-0 invert" 
-            />
+    <footer className="border-t border-border bg-bg-alt">
+      <div className={shell}>
+        <div className="grid gap-5 border-b border-border py-7 md:grid-cols-[1fr_auto] md:items-end lg:py-10">
+          <div>
+            <Link href={data.logoUrl} className="inline-block max-w-full font-heading text-[clamp(2.35rem,7.3vw,7rem)] font-bold leading-[.86] tracking-[-.09em] text-accent">Associates<span className="text-text">.</span></Link>
+            <p className="mt-3 max-w-[47ch] text-sm text-text-light">{data.description}</p>
+          </div>
+          <Link href="/contact" className="group inline-flex w-fit items-center gap-4 border border-accent px-4 py-2 text-sm font-bold text-accent hover:bg-accent hover:text-on-accent">
+            {data.columnTitles.contact}<ArrowUpRight size={17} aria-hidden="true" />
           </Link>
-          <p className="footer-description text-white/70 text-sm leading-relaxed">
-            {data.description}
-          </p>
         </div>
 
-        {/* Column 2: Company */}
-        <div>
-          <h3 className="footer-heading mb-4 font-heading text-2xl font-medium text-[#efbd8c]">{data.columnTitles.company}</h3>
-          <ul className="footer-list flex flex-col gap-2.5">
-            {data.company.map((link, i: number) => (
-              <li key={i}>
-                <Link href={link.url} className="footer-link text-white/70 text-[0.95rem] transition-colors duration-200 hover:text-[#efbd8c]">
-                  {link.label}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </div>
-
-        {/* Column 3: Services */}
-        <div>
-          <h3 className="footer-heading mb-4 font-heading text-2xl font-medium text-[#efbd8c]">{data.columnTitles.services}</h3>
-          <ul className="footer-list flex flex-col gap-2.5">
-            {data.services.map((link, i: number) => (
-              <li key={i}>
-                <Link href={link.url} className="footer-link text-white/70 text-[0.95rem] transition-colors duration-200 hover:text-[#efbd8c]">
-                  {link.label}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </div>
-
-        {/* Column 4: Explore */}
-        <div>
-          <h3 className="footer-heading mb-4 font-heading text-2xl font-medium text-[#efbd8c]">{data.columnTitles.explore}</h3>
-          <ul className="footer-list flex flex-col gap-2.5">
-            {data.explore.map((link, i: number) => (
-              <li key={i}>
-                <Link href={link.url} className="footer-link text-white/70 text-[0.95rem] transition-colors duration-200 hover:text-[#efbd8c]">
-                  {link.label}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </div>
-
-        {/* Column 5: Contact */}
-        <div>
-          <h3 className="footer-heading mb-4 font-heading text-2xl font-medium text-[#efbd8c]">{data.columnTitles.contact}</h3>
-          <div className="footer-contact-wrapper text-white/70 text-[0.95rem] flex flex-col gap-3">
-            <div className="footer-address whitespace-pre-line leading-relaxed">
-              {data.contact.address}
+        <div className="grid grid-cols-2 gap-5 py-8 md:grid-cols-4 lg:gap-8">
+          {groups.map((group) => (
+            <div key={group.title}>
+              <h2 className="mb-3 text-xs font-bold uppercase tracking-[.16em] text-text">{group.title}</h2>
+              <ul className="grid gap-2">{group.links.map((item) => <li key={item.url}><Link href={item.url} className={link}>{item.label}</Link></li>)}</ul>
             </div>
-            {data.contact.phone && (
-              <a href={`tel:${data.contact.phone}`} className="footer-phone text-white/70 transition-colors duration-200 hover:text-[#efbd8c]">
-                {data.contact.phone}
-              </a>
-            )}
-            {data.contact.email && (
-              <a href={`mailto:${data.contact.email}`} className="footer-phone text-white/70 transition-colors duration-200 hover:text-[#efbd8c]">
-                {data.contact.email}
-              </a>
-            )}
-            <div className="footer-social-wrapper flex gap-3 mt-2">
-              {data.contact.social.map((social, i: number) => (
-                <a key={i} href={social.url} className="footer-social-link inline-flex items-center justify-center w-8 h-8 bg-white/10 rounded-full text-white font-semibold text-sm transition-colors duration-200 hover:bg-accent" title={social.label}>
-                  {social.label}
-                </a>
-              ))}
+          ))}
+          <div className="min-w-0">
+            <h2 className="mb-3 text-xs font-bold uppercase tracking-[.16em] text-text">{data.columnTitles.contact}</h2>
+            <div className="grid gap-2 break-words text-sm text-text-light">
+              <p className="whitespace-pre-line">{data.contact.address}</p>
+              {data.contact.phone && <a href={`tel:${data.contact.phone}`} className={link}>{data.contact.phone}</a>}
+              {data.contact.email && <a href={`mailto:${data.contact.email}`} className={link}>{data.contact.email}</a>}
+              <div className="mt-1 flex flex-wrap gap-1.5">
+                {data.contact.social.map((social) => <a key={social.label} href={social.url} title={social.label} className="grid size-8 place-items-center border border-border text-xs font-bold hover:bg-accent hover:text-on-accent">{social.label}</a>)}
+              </div>
             </div>
           </div>
         </div>
-      </div>
 
-      {/* Copyright Bar */}
-      <div className="footer-copyright-wrap border-t border-white/10 mt-8 pt-6 lg:mt-12 lg:pt-6">
-        <div className="section-container footer-copyright-inner w-full max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 overflow-x-hidden md:overflow-x-visible flex flex-col md:flex-row justify-center md:justify-between items-center text-center md:text-left gap-4 md:gap-6 flex-wrap">
-          <div className="footer-copyright-text text-white/60 text-sm">
-            {data.copyright}
-          </div>
-          <div className="footer-copyright-links flex flex-wrap justify-center gap-4 md:gap-6">
-            {data.legalLinks.map((link) => (
-              <Link key={link.url} href={link.url} className="footer-copyright-link text-white/60 text-sm transition-colors duration-200 hover:text-[#efbd8c]">
-                {link.label}
-              </Link>
-            ))}
-          </div>
+        <div className="flex flex-wrap justify-between gap-4 border-t border-border py-5 text-xs text-text-light">
+          <p>{data.copyright}</p>
+          <div className="flex flex-wrap gap-x-4 gap-y-2">{data.legalLinks.map((item) => <Link key={item.url} href={item.url} className="hover:text-accent hover:underline">{item.label}</Link>)}</div>
         </div>
       </div>
     </footer>
   );
 }
+

@@ -7,7 +7,7 @@ export default function ServiceDetailContentSection({ service, data }: { service
   return (
     <>
       
-      <div className="service-detail-wrapper [flex:1]">
+      <div className="service-detail-wrapper min-w-0 rounded-lg border border-border bg-surface p-5 sm:p-7 lg:p-9">
         <div className="service-detail-hero [height:500px] [margin-bottom:24px] [overflow:hidden]">
           <img src={service.detailImage} alt={service.title} className="service-detail-hero-img [width:100%] [height:100%] [object-fit:cover]" />
         </div>
@@ -21,7 +21,7 @@ export default function ServiceDetailContentSection({ service, data }: { service
           </p>
         </div>
 
-        <div className="flex-responsive process-container service-detail-benefits [display:flex] max-[768px]:[flex-direction:column] max-[768px]:[align-items:stretch] max-[768px]:[gap:24px] max-[768px]:[gap:60px] [gap:40px] [margin-bottom:32px]">
+        <div className="service-detail-benefits my-7 grid items-center gap-5 rounded-lg bg-bg-alt p-5 lg:grid-cols-2 lg:p-7">
           <div className="service-detail-benefits-img-wrap [flex:1] [height:300px] [overflow:hidden]">
             <img src={service.benefitsImage} alt={service.title} className="service-detail-benefits-img [width:100%] [height:100%] [object-fit:cover]" />
           </div>
@@ -49,18 +49,18 @@ export default function ServiceDetailContentSection({ service, data }: { service
             {service.processDesc}
           </p>
 
-          <div className="grid-responsive-3 service-process-grid [display:grid] [grid-template-columns:repeat(3,_1fr)] max-[768px]:[grid-template-columns:1fr] [gap:24px] [text-align:center] [margin-bottom:40px]">
+          <div className="service-process-grid mb-6 grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
             {service.processSteps.map((step, i: number) => (
               <div key={i} className="service-process-step [display:flex] [flex-direction:column] [align-items:center]">
                 <div className="service-process-circle [width:220px] [height:220px] [border-radius:50%] [border:2px_dotted_var(--color-accent)] [display:flex] [align-items:center] [justify-content:center] [position:relative] [padding:8px]">
                   {/* Inner solid border containing text */}
                   <div className="service-process-inner-circle [width:100%] [height:100%] [border-radius:50%] [border:1px_solid_var(--color-accent)] [display:flex] [flex-direction:column] [align-items:center] [justify-content:center] [padding:16px]">
-                    <h4 className="service-process-step-title [font-size:1.25rem] [margin-bottom:12px] [font-weight:700] [color:#111]">{step.title}</h4>
+                    <h4 className="service-process-step-title [font-size:1.25rem] [margin-bottom:12px] [font-weight:700] [color:var(--color-text)]">{step.title}</h4>
                     <p className="service-process-step-desc [font-size:0.85rem] [color:var(--color-text-light)] [line-height:1.6] [margin:0]">{step.desc}</p>
                   </div>
                   
                   {/* Overlapping icon circle at top-left */}
-                  <div className="service-process-icon-box [position:absolute] [top:-10px] [left:0px] [width:64px] [height:64px] [background-color:var(--color-accent)] [color:#fff] [border-radius:50%] [display:flex] [align-items:center] [justify-content:center] [box-shadow:0_4px_12px_rgba(255,_107,_0,_0.3)]">
+                  <div className="service-process-icon-box [position:absolute] [top:-10px] [left:0px] [width:64px] [height:64px] [background-color:var(--color-accent)] [color:#fff] [border-radius:50%] [display:flex] [align-items:center] [justify-content:center] [box-shadow:0_4px_12px_rgba(var(--accent-rgb),0.3)]">
                     <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d={step.iconPath} /></svg>
                   </div>
                 </div>

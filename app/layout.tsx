@@ -6,7 +6,7 @@ import Header from "@/components/common/Header/Header";
 import Footer from "@/components/common/Footer/Footer";
 import PageMotion from "@/components/common/PageMotion";
 
-const headingFont = localFont({ src: "../public/fonts/forma/cormorant-garamond.woff2", weight: "500", display: "swap", variable: "--site-heading" });
+const headingFont = localFont({ src: "../public/fonts/forma/space-grotesk.woff2", weight: "400 700", display: "swap", variable: "--site-heading" });
 const bodyFont = localFont({ src: "../public/fonts/forma/manrope.woff2", weight: "400 700", display: "swap", variable: "--site-body" });
 
 const metadataData = data.common.Metadata;

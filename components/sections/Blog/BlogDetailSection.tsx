@@ -5,7 +5,7 @@ export default function BlogDetailSection({ blog, data }: { blog: BlogItem; data
   return (
     <>
       
-      <div className="blog-detail-wrapper [flex:1]">
+      <div className="blog-detail-wrapper min-w-0 rounded-lg border border-border bg-surface p-5 sm:p-7 lg:p-9">
         <div className="blog-detail-hero [height:500px] [border-radius:8px] [overflow:hidden] [margin-bottom:32px]">
           <img src={blog.image} alt={blog.title} className="blog-detail-hero-img [width:100%] [height:100%] [object-fit:cover]" />
         </div>
@@ -29,7 +29,7 @@ export default function BlogDetailSection({ blog, data }: { blog: BlogItem; data
           {blog.title}
         </h1>
         
-        <div className="blog-detail-content [color:var(--color-text-light)] [line-height:1.8] [font-size:1.05rem] [margin-bottom:24px]">
+        <div className="blog-detail-content my-6 max-w-[70ch] text-base leading-relaxed text-text-light [&_p]:mb-4">
           <p className="blog-detail-paragraph [margin-bottom:24px]">
             {data.paragraph1}
           </p>

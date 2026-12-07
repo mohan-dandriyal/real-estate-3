@@ -12,7 +12,7 @@ export default function MapSection({ contact, settings, cta }: { contact: Contac
         </div>
         <div className="map-section-divider [width:40px] [height:2px] [background-color:var(--color-accent)] [margin-bottom:32px]"></div>
         
-        <div className="map-section-iframe-box [width:100%] [height:400px] [background-color:#e5e3df] [border-radius:8px] [overflow:hidden] [position:relative] [margin-bottom:24px]">
+        <div className="map-section-iframe-box [width:100%] [height:400px] [background-color:var(--color-bg-alt)] [border-radius:8px] [overflow:hidden] [position:relative] [margin-bottom:24px]">
           <iframe
             className="map-section-iframe [width:100%] [height:100%] [border:none]"
             scrolling="no"

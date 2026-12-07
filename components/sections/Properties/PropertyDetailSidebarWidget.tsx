@@ -14,7 +14,7 @@ export default function PropertyDetailSidebarWidget({ property, data }: { proper
             <div className="prop-sidebar-price [font-size:2rem] [font-weight:700] [color:var(--color-text)]">
               {property.price}
             </div>
-            <div className="prop-sidebar-badge [background-color:#e8f5e9] [color:#2e7d32] [padding:6px_12px] [border-radius:4px] [font-size:0.85rem] [font-weight:600]">
+            <div className="prop-sidebar-badge [background-color:var(--color-accent-soft)] text-accent [padding:6px_12px] [border-radius:4px] [font-size:0.85rem] [font-weight:600]">
               {data.saleBadge}
             </div>
           </div>

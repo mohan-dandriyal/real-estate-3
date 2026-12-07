@@ -1,6 +1,6 @@
 "use client";
 
-import { inView } from "motion/react";
+import { inView, motion, useScroll } from "motion/react";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, type ReactNode } from "react";
 
@@ -12,6 +12,7 @@ const revealTargets = [
 export default function PageMotion({ children }: { children: ReactNode }) {
   const pathname = usePathname();
   const content = useRef<HTMLDivElement>(null);
+  const { scrollYProgress } = useScroll();
 
   useEffect(() => {
     const root = content.current;
@@ -21,7 +22,7 @@ export default function PageMotion({ children }: { children: ReactNode }) {
     firstHeading?.setAttribute("data-page-enter", "");
 
     const targets = Array.from(root.querySelectorAll<HTMLElement>(revealTargets)).filter(
-      (element) => element !== firstHeading && !element.parentElement?.closest(revealTargets),
+      (element) => element !== firstHeading && !element.closest("[data-motion-reveal]") && !element.parentElement?.closest(revealTargets),
     );
     const stop = inView(targets, (element) => {
       element.setAttribute("data-scroll-enter", "");
@@ -34,6 +35,11 @@ export default function PageMotion({ children }: { children: ReactNode }) {
     };
   }, [pathname]);
 
-  return <div ref={content} className={pathname === "/" ? "flex-1" : "site-interior flex-1"}>{children}</div>;
+  return (
+    <>
+      <motion.div aria-hidden="true" className="pointer-events-none fixed inset-x-0 top-0 z-[110] h-[2px] origin-left bg-accent motion-reduce:hidden" style={{ scaleX: scrollYProgress }} />
+      <div ref={content} className={pathname === "/" ? "flex-1" : "site-interior flex-1"}>{children}</div>
+    </>
+  );
 }
 

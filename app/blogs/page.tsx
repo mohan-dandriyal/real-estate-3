@@ -1,3 +1,4 @@
+import PageBody from "@/components/common/PageBody";
 import data from "@/data/data.json";
 import BlogListSection from "@/components/sections/Blog/BlogListSection";
 import PageBanner from "@/components/sections/Breadcrumb/PageBanner";
@@ -16,14 +17,12 @@ export default async function Blogs({ searchParams }: { searchParams: Promise<{ 
   const recent = sections.RecentPostsSettings.variants.RecentPostsSidebarWidget;
   return <>
     <PageBanner data={sections.PageBanner.variants.RealEstateBlogPageBanner1} />
-    <section className="[padding:30px_0] [background-color:var(--color-surface)]">
-      <div className="section-container flex-responsive [width:100%] [max-width:1320px] [margin:0_auto] [padding:0_24px] max-[768px]:[padding:0_20px] [display:flex] max-[768px]:[flex-direction:column] max-[768px]:[align-items:stretch] max-[768px]:[gap:24px] [gap:40px] [align-items:flex-start]">
+    <PageBody className="grid gap-10">
         <BlogListSection data={{ ...blogData, blogs }} />
-        <div className="w-full-mobile max-[768px]:[width:100%] max-[768px]:[max-width:100%] max-[768px]:[flex:1_1_100%] [flex:0_0_350px] [position:sticky] [top:120px]">
+        <aside className="grid min-w-0 gap-3 border-t border-border pt-6 md:grid-cols-2">
           <Sidebar data={{ blogs, blogCategories }} settings={sidebar} />
           <RecentPostsSidebarWidget blogs={blogs} data={recent} />
-        </div>
-      </div>
-    </section>
+        </aside>
+    </PageBody>
   </>;
 }

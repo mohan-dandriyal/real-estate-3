@@ -1,41 +1,35 @@
-import type { ServicesOverviewData, ServiceItem } from '@/type/section';
-import React from 'react';
-import Link from 'next/link';
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
+import type { ServicesOverviewData, ServiceItem } from "@/type/section";
+import { Photo, Reveal } from "../Home/HomeMotion";
+import { heading, imageZoom, kicker, shell } from "../Home/HomeStyles";
 
 export default function ServicesGridSection({ data, services = [] }: { data: ServicesOverviewData; services?: ServiceItem[] }) {
   return (
-    <>
-      
-      <section className="services-grid-section [padding:30px_0] [background-color:var(--color-surface)]">
-        <div className="section-container [width:100%] [max-width:1320px] [margin:0_auto] [padding:0_24px] max-[768px]:[padding:0_16px] max-[768px]:[overflow-x:hidden] max-[768px]:[width:100%] max-[768px]:[padding:0_20px]">
-          <div className="services-grid-header [text-align:center] [margin-bottom:32px]">
-            <div className="services-grid-tagline [color:var(--color-accent)] [font-weight:600] [letter-spacing:0.1em] [margin-bottom:16px]">{data.tagline}</div>
-            <h2 className="services-grid-title [margin-bottom:16px]">{data.title}</h2>
-            <p className="services-grid-desc [color:var(--color-text-light)] [max-width:600px] [margin:0_auto]">
-              {data.description}
-            </p>
-          </div>
-
-          <div className="services-grid-container [display:grid] [grid-template-columns:repeat(auto-fill,_minmax(220px,_1fr))] [gap:24px]">
-            {services.map((srv, i: number) => (
-              <div key={i} className="services-grid-card [background-color:var(--color-surface)] [border:1px_solid_var(--color-border)] [border-radius:12px] [padding:16px] [display:flex] [flex-direction:column]">
-                <div className="services-grid-img-wrap [height:160px] [border-radius:8px] [overflow:hidden]">
-                  <img src={srv.image} alt={srv.title} className="services-grid-img [width:100%] [height:100%] [object-fit:cover]" />
+    <section className="bg-bg-light py-12 lg:py-20">
+      <div className={shell}>
+        <Reveal className="mb-8 grid gap-4 border-b border-border pb-7 lg:grid-cols-[1.25fr_.65fr] lg:items-end lg:gap-10">
+          <div><p className={kicker}>{data.tagline}</p><h2 className={`${heading} mt-2`}>{data.title}</h2></div>
+          <p className="max-w-prose text-sm leading-relaxed text-text-light">{data.description}</p>
+        </Reveal>
+        <div className="grid gap-8 lg:gap-14">
+          {services.map((service, index) => (
+            <Reveal key={service.id} image>
+              <Link href={`${data.detailBasePath}/${service.id}`} className="group grid overflow-hidden border border-border bg-surface transition-colors hover:border-accent md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+                <div className={`relative aspect-[1.8] min-h-44 overflow-hidden bg-bg-alt md:aspect-[1.75] ${index % 2 ? "md:order-2" : ""}`}>
+                  <Photo src={service.image} alt="" sizes="(max-width: 767px) 95vw, 50vw" className={imageZoom} />
                 </div>
-                <div className="services-grid-content [padding:24px_8px_8px_8px] [display:flex] [flex-direction:column] [flex:1]">
-                  <h3 className="services-grid-card-title [font-size:1.15rem] [font-weight:700] [margin-bottom:12px] [color:#111]">{srv.title}</h3>
-                  <p className="services-grid-card-desc [color:var(--color-text-light)] [font-size:0.9rem] [margin-bottom:24px] [flex:1] [line-height:1.6]">
-                    {srv.desc}
-                  </p>
-                  <Link href={`${data.detailBasePath}/${srv.id}`} className="services-grid-read-more [padding:10px_20px] [font-size:0.75rem] [font-weight:700] [letter-spacing:0.5px] [width:fit-content] [border:1px_solid_var(--color-border)] [border-radius:4px] [color:var(--color-text)] [text-decoration:none] [display:flex] [align-items:center] [gap:8px]">
-                    {data.readMoreText} <span className="services-grid-read-more-icon [font-size:1.2em]">→</span>
-                  </Link>
+                <div className="interior-rule flex flex-col justify-center gap-3 p-6 md:p-8 lg:p-12">
+                  <h3 className="font-heading text-[clamp(1.75rem,4vw,4.1rem)] font-bold leading-none tracking-[-.075em]">{service.title}</h3>
+                  <p className="max-w-[42ch] text-sm leading-relaxed text-text-light">{service.desc}</p>
+                  <span className="mt-3 flex w-fit items-center gap-4 border-b border-accent pb-1 text-xs font-bold uppercase tracking-wide text-accent">{data.readMoreText} <ArrowUpRight size={17} aria-hidden="true" className="motion-safe:transition-transform motion-safe:group-hover:-translate-y-0.5 motion-safe:group-hover:translate-x-0.5" /></span>
                 </div>
-              </div>
-            ))}
-          </div>
+              </Link>
+            </Reveal>
+          ))}
         </div>
-      </section>
-    </>
+      </div>
+    </section>
   );
 }
+

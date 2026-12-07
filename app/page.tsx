@@ -23,9 +23,9 @@ export default function Home() {
     <main>
       <HomeHero data={hero} />
       <WeAreSection data={{ weAre, stats }} />
+      <LatestProjectsSection data={projects} />
       <OurServicesSection data={services} />
       <HowItWorksSection data={howItWorks} />
-      <LatestProjectsSection data={projects} />
       <TestimonialsSection data={testimonials} />
       <LatestBlogsSection data={blogs} />
     </main>

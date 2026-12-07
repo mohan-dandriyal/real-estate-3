@@ -7,17 +7,17 @@ export default function CareerListSection({ data }: { data: CareerJobsData }) {
   return (
     <>
       
-      <section className="section-compact career-list-section [padding:30px_0] [background-color:var(--color-bg-alt)]">
+      <section className="career-list-section bg-bg-alt py-12 lg:py-20">
         <div className="section-container [width:100%] [max-width:1320px] [margin:0_auto] [padding:0_24px] max-[768px]:[padding:0_16px] max-[768px]:[overflow-x:hidden] max-[768px]:[width:100%] max-[768px]:[padding:0_20px]">
-          <div className="career-list-header [text-align:center] [margin-bottom:32px]">
+          <div className="career-list-header mb-7 border-b border-border pb-6 text-left">
             <div className="career-list-tagline [color:var(--color-accent)] [font-weight:600] [letter-spacing:0.1em] [margin-bottom:16px] [text-transform:uppercase]">
               {data.ui.tagline}
             </div>
             <h2>{data.ui.title}</h2>
-            <div className="heading-decorator center [display:flex] [align-items:center] [gap:6px] [margin-bottom:32px] [&.center]:[justify-content:center] [&.center]:[margin:0_auto_32px_auto]"><div className="decorator-line [width:45px] [height:5px] [background-color:var(--color-accent)] [border-radius:10px]"></div><div className="decorator-dot [width:8px] [height:8px] [background-color:var(--color-accent)] [border-radius:50%]"></div></div>
+            <div className="heading-decorator hidden"><div className="decorator-line [width:45px] [height:5px] [background-color:var(--color-accent)] [border-radius:10px]"></div><div className="decorator-dot [width:8px] [height:8px] [background-color:var(--color-accent)] [border-radius:50%]"></div></div>
           </div>
 
-          <div className="career-list-container [display:flex] [flex-direction:column] [gap:20px] [max-width:1000px] [margin:0_auto]">
+          <div className="career-list-container grid gap-4 lg:grid-cols-2">
             {careers.map((job, i: number) => (
               <div key={i} className="job-card career-list-job-card [background-color:var(--color-surface)] [border-radius:8px] [padding:32px] [display:flex] [align-items:center] [justify-content:space-between] [box-shadow:0_4px_20px_rgba(0,0,0,0.03)] [border:1px_solid_var(--color-border)] max-[768px]:[flex-direction:column] max-[768px]:[align-items:flex-start] max-[768px]:[gap:24px] max-[768px]:[padding:24px]">
                 <div className="header-part career-list-header-part [display:flex] [align-items:center] [gap:24px]">

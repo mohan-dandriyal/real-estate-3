@@ -7,14 +7,14 @@ export default function PropertyDetailContentSection({ property, data }: { prope
   return (
     <>
       
-      <div className="prop-detail-wrapper [flex:1_1_65%]">
+      <div className="prop-detail-wrapper min-w-0 rounded-lg border border-border bg-surface p-5 sm:p-7 lg:p-9">
         <h2 className="prop-detail-heading prop-heading [font-weight:700] [margin-bottom:24px] [color:var(--color-text)]">
           {property.address}
         </h2>
         <div className="heading-decorator [display:flex] [align-items:center] [gap:6px] [margin-bottom:32px] [&.center]:[justify-content:center] [&.center]:[margin:0_auto_32px_auto]"><div className="decorator-line [width:45px] [height:5px] [background-color:var(--color-accent)] [border-radius:10px]"></div><div className="decorator-dot [width:8px] [height:8px] [background-color:var(--color-accent)] [border-radius:50%]"></div></div>
         
         {/* Metrics Row */}
-        <div className="prop-detail-stats prop-stats-container [display:flex] [gap:24px] [align-items:center] [margin-bottom:32px] [border-bottom:1px_solid_var(--color-border)] [padding-bottom:24px]">
+        <div className="prop-detail-stats mb-7 flex flex-wrap items-center gap-2 border-y border-border py-4 sm:gap-5">
           <div className="prop-detail-stat-item prop-stat-item [display:flex] [align-items:center] [gap:8px] [font-weight:600] [color:var(--color-text)]">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" strokeWidth="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
             {property.sqft}{data.sqftSuffix}
@@ -39,7 +39,7 @@ export default function PropertyDetailContentSection({ property, data }: { prope
         </div>
 
         {/* Google Map */}
-        <div className="prop-detail-map-wrapper [width:100%] [height:400px] [background-color:#e5e3df] [border-radius:8px] [overflow:hidden] [border:1px_solid_var(--color-border)] [margin-top:40px]">
+        <div className="prop-detail-map-wrapper mt-7 aspect-[1.8] w-full overflow-hidden rounded-lg border border-border bg-bg-alt">
           <iframe 
             src={`https://maps.google.com/maps?q=${encodeURIComponent(property.address)}&t=&z=14&ie=UTF8&iwloc=&output=embed`}
             className="prop-detail-map-iframe [border:0] [width:100%] [height:100%]"

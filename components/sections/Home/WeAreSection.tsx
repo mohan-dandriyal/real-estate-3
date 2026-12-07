@@ -1,7 +1,8 @@
 import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
 import type { HomeWeAreData } from "@/type/section";
-import { imageZoom, heading, kicker, paper, shell } from "./HomeStyles";
-import { Photo, Reveal } from "./HomeMotion";
+import { heading, kicker, shell } from "./HomeStyles";
+import { Reveal } from "./HomeMotion";
 
 export default function WeAreSection({ data: { weAre, stats } }: { data: HomeWeAreData }) {
   const metrics = [
@@ -12,30 +13,24 @@ export default function WeAreSection({ data: { weAre, stats } }: { data: HomeWeA
   ];
 
   return (
-    <section className={`${paper} border-b border-stone-200 py-12 lg:py-16`}>
-      <div className={`${shell} grid items-center gap-7 lg:grid-cols-[1.24fr_1fr] lg:gap-12`}>
-        <Reveal image className="group relative aspect-[1.75] overflow-hidden rounded-md bg-stone-300">
-          <Photo src={weAre.image} alt={weAre.imageAlt} sizes="(max-width: 1023px) 95vw, 54vw" className={imageZoom} />
-        </Reveal>
-        <Reveal delay={0.08}>
+    <section className="border-b border-border bg-bg-alt">
+      <div className={`${shell} grid gap-6 py-10 lg:grid-cols-[1.15fr_1fr] lg:items-center lg:gap-12 lg:py-14`}>
+        <Reveal>
           <p className={kicker}>{weAre.tagline}</p>
-          <h2 className={`${heading} mt-2`}>{weAre.title}</h2>
-          <p className="mt-3 max-w-prose text-sm leading-relaxed text-stone-700">{weAre.description}</p>
-          <Link className="mt-4 inline-flex items-center gap-2 text-sm font-bold underline decoration-stone-400 underline-offset-4 hover:text-[#8b5032]" href={weAre.learnMoreUrl}>
-            {weAre.learnMoreText} <span aria-hidden="true">↗</span>
-          </Link>
-          <dl className="mt-6 grid grid-cols-2 gap-x-5 border-t border-stone-300 lg:grid-cols-4">
-            {metrics.map(([label, value]) => (
-              <div key={label} className="flex flex-col-reverse gap-1 border-b border-stone-300 py-3">
-                <dt className="text-xs font-semibold leading-snug text-stone-700">{label}</dt>
-                <dd className={`${heading} !text-4xl`}>{value}</dd>
-              </div>
-            ))}
-          </dl>
+          <h2 className={`${heading} mt-3 !text-[clamp(2.2rem,4vw,4.1rem)]`}>{weAre.title}</h2>
+          <p className="mt-3 max-w-[52ch] text-sm leading-relaxed text-text-light">{weAre.description}</p>
+          <Link href={weAre.learnMoreUrl} className="mt-4 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-accent hover:underline">{weAre.learnMoreText} <ArrowUpRight size={15} aria-hidden="true" /></Link>
         </Reveal>
+        <dl className="grid grid-cols-2 gap-px border border-border bg-border">
+          {metrics.map(([label, value], index) => (
+            <Reveal key={label} delay={index * .06} className="flex flex-col-reverse gap-1 bg-bg-alt p-4 sm:p-5">
+              <dt className="text-[.65rem] font-bold uppercase tracking-widest text-text-light sm:text-xs">{label}</dt>
+              <dd className="font-heading text-[clamp(2.1rem,4.4vw,4.4rem)] font-bold leading-none tracking-[-.08em] text-accent">{value}</dd>
+            </Reveal>
+          ))}
+        </dl>
       </div>
     </section>
   );
 }
-
 

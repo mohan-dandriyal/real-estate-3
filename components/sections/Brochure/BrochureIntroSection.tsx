@@ -1,8 +1,8 @@
 import type { BrochureIntroData } from '@/type/section';
 export default function BrochureIntroSection({ data }: { data: BrochureIntroData }) {
   return (
-    <section className="brochure-intro-section [padding:30px_0] [background-color:var(--color-surface)] [overflow:hidden]">
-      <div className="section-container flex-responsive brochure-intro-container [width:100%] [max-width:1320px] [margin:0_auto] [padding:0_24px] max-[768px]:[padding:0_20px] [display:flex] max-[768px]:[flex-direction:column] max-[768px]:[gap:24px] [align-items:center] [gap:32px]">
+    <section className="brochure-intro-section bg-bg-light py-10 lg:py-16">
+      <div className="brochure-intro-container mx-auto grid w-full max-w-[1440px] items-center gap-6 px-5 sm:px-8 lg:grid-cols-[.85fr_1fr] lg:gap-12 lg:px-12">
         <div className="brochure-intro-text [flex:1]">
           <div className="brochure-intro-tagline [color:var(--color-accent)] [font-weight:600] [letter-spacing:0.1em] [margin-bottom:16px] [text-transform:uppercase]">{data.tagline}</div>
           <h2 className="brochure-intro-title [margin-bottom:24px]">{data.titleStart}<br />{data.titleEnd}</h2>

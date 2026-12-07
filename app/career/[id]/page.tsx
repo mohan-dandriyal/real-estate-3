@@ -1,3 +1,4 @@
+import { splitGrid } from "@/components/common/PageBody";
 import { notFound } from "next/navigation";
 import data from "@/data/data.json";
 import CareerApplyFormSection from "@/components/sections/Career/CareerApplyFormSection";
@@ -14,7 +15,7 @@ export default async function CareerDetail({ params }: { params: Promise<{ id: s
     <PageBanner data={sections.PageBanner.variants.RealEstateCareerDetailPageBanner1} />
     <div className="mx-auto w-full max-w-[1320px] px-[24px] py-[40px] max-[768px]:overflow-x-hidden max-[768px]:px-[20px]">
       <div className="mb-[32px] text-center"><h2 className="mb-[16px]">{sidebar.pageTitle}</h2><div className="mx-auto mb-[32px] flex items-center justify-center gap-[6px]"><div className="h-[5px] w-[45px] rounded-[10px] bg-[var(--color-accent)]"/><div className="h-[8px] w-[8px] rounded-full bg-[var(--color-accent)]"/></div><p className="text-[var(--color-text-light)]">{sidebar.pageDescription}</p></div>
-      <div className="flex items-start gap-[40px] max-[768px]:flex-col max-[768px]:items-stretch max-[768px]:gap-[24px]"><CareerApplySidebarWidget career={career} data={sidebar} /><CareerApplyFormSection data={sections.CareerApplyFormSection.variants.RealEstateCareerApplyForm1} /></div>
+      <div className={splitGrid}><aside className="min-w-0 self-start rounded-lg border border-border bg-bg-light p-3"><CareerApplySidebarWidget career={career} data={sidebar} /></aside><CareerApplyFormSection data={sections.CareerApplyFormSection.variants.RealEstateCareerApplyForm1} /></div>
     </div>
   </div>;
 }

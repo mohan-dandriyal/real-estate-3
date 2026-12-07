@@ -6,33 +6,33 @@ export default function AwardsGridSection({ data }: { data: AwardsData }) {
   return (
     <>
       
-      <section className="section-compact awards-section [padding:30px_0] [background-color:var(--color-surface)] max-[768px]:[padding:20px_0]">
+      <section className="awards-section bg-bg-light py-12 lg:py-20">
         <div className="section-container [width:100%] [max-width:1320px] [margin:0_auto] [padding:0_24px] max-[768px]:[padding:0_16px] max-[768px]:[overflow-x:hidden] max-[768px]:[width:100%] max-[768px]:[padding:0_20px]">
-          <div className="awards-header [text-align:center] [margin-bottom:24px]">
+          <div className="awards-header mb-8 border-b border-border pb-7 text-left">
             <div className="awards-subtitle [color:var(--color-accent)] [font-weight:600] [letter-spacing:0.1em] [margin-bottom:16px] [text-transform:uppercase]">
               {data.ui.subtitle}
             </div>
-            <h2 className="awards-title [margin-bottom:24px] [max-width:800px] [margin-left:auto] [margin-right:auto]">
+            <h2 className="awards-title mb-2">
               {data.ui.title}
             </h2>
-            <div className="heading-decorator center [display:flex] [align-items:center] [gap:6px] [margin-bottom:32px] [&.center]:[justify-content:center] [&.center]:[margin:0_auto_32px_auto]"><div className="decorator-line [width:45px] [height:5px] [background-color:var(--color-accent)] [border-radius:10px]"></div><div className="decorator-dot [width:8px] [height:8px] [background-color:var(--color-accent)] [border-radius:50%]"></div></div>
-            <p className="awards-desc [color:var(--color-text-light)] [max-width:700px] [margin:0_auto] [font-size:1.05rem] [line-height:1.6]">
+            <div className="heading-decorator hidden"><div className="decorator-line [width:45px] [height:5px] [background-color:var(--color-accent)] [border-radius:10px]"></div><div className="decorator-dot [width:8px] [height:8px] [background-color:var(--color-accent)] [border-radius:50%]"></div></div>
+            <p className="awards-desc max-w-prose text-sm leading-relaxed text-text-light">
               {data.ui.description}
             </p>
           </div>
 
-          <div className="grid-responsive-4 mobile-grid-2 awards-grid [display:grid] [grid-template-columns:repeat(4,_1fr)] max-[992px]:[grid-template-columns:repeat(2,_1fr)] max-[768px]:[grid-template-columns:1fr] [gap:32px] max-[768px]:[grid-template-columns:repeat(2,_1fr)] max-[768px]:[gap:12px]">
+          <div className="awards-grid grid gap-3 md:grid-cols-2">
             {awards.map((award, i) => (
-              <div key={i} className="award-card [text-align:center] [display:flex] [flex-direction:column] [align-items:center]">
-                <div className="award-img-box [background-color:var(--color-bg-alt)] [width:100%] [height:280px] [display:flex] [align-items:center] [justify-content:center] [padding:24px] [margin-bottom:24px] [border-radius:4px] max-[768px]:[height:140px] max-[768px]:[padding:12px] max-[768px]:[margin-bottom:12px]">
+              <div key={i} className="award-card grid grid-cols-[64px_1fr] content-start items-center gap-x-4 rounded-lg border border-border bg-surface p-4 sm:grid-cols-[95px_1fr] sm:p-5">
+                <div className="award-img-box row-span-3 grid aspect-square place-items-center overflow-hidden rounded-md bg-bg-alt p-2">
                   <img src={award.image} alt={award.title} className="award-img [max-height:100%] [max-width:100%] [object-fit:contain]" />
                 </div>
-                <div className="award-year [color:var(--color-accent)] [font-weight:700] [font-size:1.2rem] [margin-bottom:8px]">
+                <div className="award-year text-xs font-bold tracking-widest text-bronze">
                   {award.year}
                 </div>
-                <div className="award-divider [width:32px] [height:2px] [background-color:var(--color-accent)] [margin-bottom:12px]"></div>
-                <h3 className="award-title [font-size:1.1rem] [font-weight:700] [margin-bottom:12px] [line-height:1.4] [color:#111] max-[768px]:[font-size:0.95rem] max-[768px]:[margin-bottom:6px]">{award.title}</h3>
-                <p className="award-desc [color:var(--color-text-light)] [font-size:0.9rem] [line-height:1.6] max-[768px]:[font-size:0.75rem] max-[768px]:[line-height:1.4]">{award.desc}</p>
+                <div className="award-divider hidden"></div>
+                <h3 className="award-title font-heading text-2xl font-medium leading-none">{award.title}</h3>
+                <p className="award-desc mt-2 text-xs leading-relaxed text-text-light">{award.desc}</p>
               </div>
             ))}
           </div>

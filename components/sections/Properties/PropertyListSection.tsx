@@ -1,88 +1,55 @@
 "use client";
-import type { PropertyCatalogData } from '@/type/section';
-import React, { useState } from 'react';
-import Link from 'next/link';
+
+import Link from "next/link";
+import { useState } from "react";
+import { ArrowUpRight } from "lucide-react";
+import type { PropertyCatalogData } from "@/type/section";
+import { Photo, Reveal } from "../Home/HomeMotion";
+import { imageZoom } from "../Home/HomeStyles";
 
 export default function PropertyListSection({ data }: { data: PropertyCatalogData }) {
-  const properties = data.properties;
-  const itemsPerPage = data.ui.itemsPerPage;
-  const [currentPage, setCurrentPage] = useState(1);
-  const totalPages = Math.ceil(properties.length / itemsPerPage) || 1;
-  const currentProperties = properties.slice((currentPage - 1) * itemsPerPage, currentPage * itemsPerPage);
+  const { properties, ui } = data;
+  const [page, setPage] = useState(1);
+  const pageCount = Math.max(1, Math.ceil(properties.length / ui.itemsPerPage));
+  const visible = properties.slice((page - 1) * ui.itemsPerPage, page * ui.itemsPerPage);
 
   return (
-    <>
-      
-      <div className="prop-list-wrapper [flex:1]">
-        <div className="prop-list-grid [display:grid] [grid-template-columns:repeat(auto-fill,_minmax(300px,_1fr))] [gap:24px] [margin-bottom:32px]">
-          {currentProperties.map((prop, i: number) => (
-            <Link href={`${data.ui.detailBasePath}/${prop.id}`} key={i} className="prop-list-card [border:1px_solid_var(--color-border)] [border-radius:8px] [overflow:hidden] [background-color:var(--color-surface)] [transition:transform_0.2s_ease] [box-shadow:0_4px_15px_rgba(0,0,0,0.03)] [text-decoration:none] [display:block] hover:[transform:translateY(-4px)]">
-              <div className="prop-list-img-wrap [position:relative] [height:220px]">
-                <img src={prop.image} alt={prop.title} className="prop-list-img [width:100%] [height:100%] [object-fit:cover]" />
-                <div className="prop-list-icon-badge [position:absolute] [top:16px] [right:16px] [width:36px] [height:36px] [background-color:var(--color-surface)] [border-radius:50%] [display:flex] [align-items:center] [justify-content:center] [color:var(--color-border)] [box-shadow:0_2px_8px_rgba(0,0,0,0.1)]">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="var(--color-bg-alt)" stroke="#ccc" strokeWidth="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+    <div className="min-w-0">
+      <div key={page} className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3 xl:gap-4">
+        {visible.map((property, index) => (
+          <Reveal key={property.id} image delay={Math.min(index * .065, .2)}>
+            <Link href={`${ui.detailBasePath}/${property.id}`} className="prop-list-card group flex h-full flex-col border border-border bg-surface">
+              <div className="relative isolate flex min-h-60 items-end overflow-hidden bg-primary p-4 text-white sm:min-h-64 lg:p-5">
+                <Photo src={property.image} alt="" sizes="(max-width: 639px) 95vw, (max-width: 1279px) 49vw, 32vw" className={`-z-20 ${imageZoom}`} />
+                <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/90 via-black/25 to-transparent" />
+                <div className="flex w-full items-end justify-between gap-3">
+                  <div><p className="mb-1 text-[.68rem] font-bold uppercase tracking-widest text-[#bbf4df]">{property.location}</p><h2 className="!text-[clamp(1.6rem,3vw,2.65rem)]">{property.title}</h2></div>
+                  <span className="grid size-9 shrink-0 place-items-center bg-accent text-on-accent group-hover:bg-accent-hover"><ArrowUpRight size={17} aria-hidden="true" /></span>
                 </div>
               </div>
-              
-              <div className="prop-list-card-content [padding:24px]">
-                <h3 className="prop-list-card-title [font-size:1.05rem] [margin-bottom:24px] [line-height:1.6] [font-weight:500] [color:var(--color-text)]">
-                  {prop.address}
-                </h3>
-                
-                <div className="prop-list-features [display:flex] [justify-content:space-between] [color:var(--color-text)] [font-size:0.85rem] [margin-bottom:24px] [padding-bottom:24px] [border-bottom:1px_solid_var(--color-border)]">
-                  <div className="prop-list-feature-item [display:flex] [align-items:center] [gap:6px]">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" strokeWidth="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
-                    {prop.sqft}{data.ui.sqftSuffix}
-                  </div>
-                  <div className="prop-list-feature-item [display:flex] [align-items:center] [gap:6px]">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" strokeWidth="2"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
-                    {prop.beds} {data.ui.bedsSuffix}
-                  </div>
-                  <div className="prop-list-feature-item [display:flex] [align-items:center] [gap:6px]">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" strokeWidth="2"><path d="M3 12h18M5 12v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6M10 6v6M14 6v6M10 6h4"/></svg>
-                    {prop.baths} {data.ui.bathsSuffix}
-                  </div>
-                </div>
-
-                <div className="prop-list-footer [display:flex] [justify-content:space-between] [align-items:center]">
-                  <div>
-                    <div className="prop-list-meta-label [font-size:0.85rem] [color:var(--color-text-light)] [margin-bottom:4px]">{data.ui.priceLabel}</div>
-                    <div className="prop-list-price [font-weight:700] [font-size:1.1rem] [color:#111]">{prop.price}</div>
-                  </div>
-                  <div>
-                    <div className="prop-list-meta-label [font-size:0.85rem] [color:var(--color-text-light)] [margin-bottom:4px]">{data.ui.ratingLabel}</div>
-                    <div className="prop-list-rating [color:#ffb300] [font-size:1rem] [display:flex] [align-items:center] [gap:4px]">
-                      {data.ui.ratingStars} <span className="prop-list-rating-text [color:#111] [font-size:0.85rem] [font-weight:500]">{data.ui.ratingText}</span>
-                    </div>
-                  </div>
+              <div className="flex flex-1 flex-col gap-3 p-4 lg:p-5">
+                <p className="text-sm text-text-light">{property.address}</p>
+                <ul className="flex flex-wrap gap-x-4 gap-y-1 text-xs font-semibold text-text">
+                  <li>{property.sqft}{ui.sqftSuffix}</li><li>{property.beds} {ui.bedsSuffix}</li><li>{property.baths} {ui.bathsSuffix}</li>
+                </ul>
+                <div className="mt-auto flex flex-wrap items-end justify-between gap-2 border-t border-border pt-3">
+                  <div><p className="text-xs text-text-light">{ui.priceLabel}</p><p className="font-heading text-xl font-bold text-accent">{property.price}</p></div>
+                  <div><p className="text-xs text-text-light">{ui.ratingLabel}</p><p className="text-xs font-semibold">{ui.ratingStars} {ui.ratingText}</p></div>
                 </div>
               </div>
             </Link>
-          ))}
-        </div>
-
-        {/* Pagination */}
-        {totalPages > 1 && (
-          <div className="prop-list-pagination [display:flex] [justify-content:center] [gap:8px]">
-            {Array.from({ length: totalPages }, (_, idx) => (
-              <button 
-                key={idx}
-                onClick={() => setCurrentPage(idx + 1)}
-                className={`prop-list-page-btn [width:40px] [height:40px] [border-radius:50%] [cursor:pointer] [display:flex] [align-items:center] [justify-content:center] ${currentPage === idx + 1 ? 'prop-list-page-btn-active [border:none] [background-color:var(--color-accent)] [color:#fff]' : 'prop-list-page-btn-inactive [border:1px_solid_var(--color-border)] [background-color:var(--color-surface)] [color:inherit]'}`}
-              >
-                {idx + 1}
-              </button>
-            ))}
-            <button 
-              onClick={() => setCurrentPage(prev => Math.min(totalPages, prev + 1))}
-              disabled={currentPage === totalPages}
-              className={`prop-list-page-btn [width:40px] [height:40px] [border-radius:50%] [cursor:pointer] [display:flex] [align-items:center] [justify-content:center] prop-list-page-btn-next [border:1px_solid_var(--color-border)] [background-color:var(--color-surface)] ${currentPage === totalPages ? 'prop-list-page-btn-disabled [cursor:not-allowed] [opacity:0.5]' : ''}`}
-            >
-              {data.ui.nextPageLabel}
-            </button>
-          </div>
-        )}
+          </Reveal>
+        ))}
       </div>
-    </>
+      {pageCount > 1 && (
+        <nav aria-label="Property pages" className="mt-6 flex justify-center gap-2">
+          {Array.from({ length: pageCount }, (_, index) => (
+            <button type="button" key={index} aria-current={page === index + 1 ? "page" : undefined} onClick={() => setPage(index + 1)} className="size-10 border border-border bg-surface text-sm font-bold aria-[current=page]:bg-accent aria-[current=page]:text-on-accent">{index + 1}</button>
+          ))}
+          <button type="button" disabled={page === pageCount} onClick={() => setPage(page + 1)} className="size-10 border border-border bg-surface disabled:opacity-40">{ui.nextPageLabel}</button>
+        </nav>
+      )}
+    </div>
   );
 }
+

@@ -7,7 +7,7 @@ export default function SitemapListSection({ sitemapGroups }: { sitemapGroups: S
   return (
     <>
       
-      <div className="sitemap-list-grid [display:grid] [grid-template-columns:repeat(auto-fit,_minmax(250px,_1fr))] [gap:24px] [max-width:1200px] [margin:0_auto]">
+      <div className="sitemap-list-grid mx-auto grid max-w-[1200px] gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {sitemapGroups.map((group, index: number) => (
           <div key={index} className="sitemap-group-card [background-color:var(--color-surface)] [border-radius:8px] [padding:32px] [box-shadow:0_4px_20px_rgba(0,0,0,0.03)] [border:1px_solid_var(--color-border)] [display:flex] [flex-direction:column]">
             <div className="sitemap-group-icon-wrap [width:48px] [height:48px] [border-radius:50%] [background-color:rgba(var(--accent-rgb),0.1)] [color:var(--color-accent)] [display:flex] [align-items:center] [justify-content:center] [margin-bottom:20px]">

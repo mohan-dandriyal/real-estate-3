@@ -1,7 +1,7 @@
 {
   "common": {
     "Metadata": {
-      "title": "re/room | Real Estate Themes",
+      "title": "Associates Property | Design & Renovation",
       "description": "Homes built for life and growth.",
       "language": "en"
     },
@@ -16,7 +16,7 @@
             },
             {
               "label": "Company",
-              "url": "#",
+              "url": "/about",
               "dropdown": true,
               "dropdownItems": [
                 {
@@ -47,7 +47,7 @@
             },
             {
               "label": "Services",
-              "url": "#",
+              "url": "/services",
               "dropdown": true,
               "dropdownItems": [
                 {
@@ -59,20 +59,20 @@
                   "url": "/services/building-construction"
                 },
                 {
-                  "label": "House Renovation",
-                  "url": "/services/house-renovation"
+                  "label": "General Contracting",
+                  "url": "/services/general-contracting"
                 },
                 {
                   "label": "Architecture Design",
                   "url": "/services/architecture-design"
                 },
                 {
-                  "label": "Interior Design",
-                  "url": "/services/interior-design"
+                  "label": "Interior Designing",
+                  "url": "/services/interior-designing"
                 },
                 {
-                  "label": "Fixing & Support",
-                  "url": "/services/fixing-support"
+                  "label": "Solar Power Energy",
+                  "url": "/services/solar-power-energy"
                 }
               ]
             },
@@ -86,7 +86,7 @@
             },
             {
               "label": "Resources",
-              "url": "#",
+              "url": "/blogs",
               "dropdown": true,
               "dropdownItems": [
                 {
@@ -979,13 +979,12 @@
               "slides": [
                 {
                   "title": [
-                    "Homes",
-                    "shaped",
-                    "by light."
+                    "Space to",
+                    "live better."
                   ],
                   "description": "Thoughtfully designed spaces for everyday living.",
-                  "image": "/images/hero-coastal-villa.jpg",
-                  "imageAlt": "Contemporary coastal villa with a shaded terrace and infinity pool",
+                  "image": "/images/lakeside-residence.webp",
+                  "imageAlt": "Timber and glass home set beside a lake and surrounded by trees",
                   "primaryBtnText": "Book a viewing",
                   "primaryBtnLink": "/book"
                 },
@@ -1011,7 +1010,9 @@
                   "primaryBtnText": "Explore outdoor spaces",
                   "primaryBtnLink": "/services/outdoors"
                 }
-              ]
+              ],
+              "secondaryBtnText": "Explore our work",
+              "secondaryBtnLink": "#latest-projects"
             }
           }
         },

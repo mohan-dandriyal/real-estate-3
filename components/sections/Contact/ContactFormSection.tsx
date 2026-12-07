@@ -17,14 +17,14 @@ export default function ContactFormSection({ data }: { data: ContactFormData }) 
 
   return (
     <>
-      <div className="contact-form-wrapper flex-1">
-        <div className="contact-form-card bg-surface rounded-lg p-6 md:p-10 shadow-[0_20px_40px_rgba(0,0,0,0.05)] border border-border">
-          <div className="contact-form-title text-accent font-semibold text-xl md:text-2xl mb-4">
+      <div className="contact-form-wrapper min-w-0">
+        <div className="contact-form-card h-full border border-border bg-surface p-5 sm:p-8 lg:p-10">
+          <div className="contact-form-title mb-4 text-text">
             {data.titleNormal} <span className="contact-form-highlight text-accent">{data.titleHighlight}</span>
           </div>
           <div className="contact-form-divider w-10 h-[2px] bg-accent mb-8"></div>
 
-          <form onSubmit={handleSubmit} className="contact-form flex flex-col gap-5">
+          <form onSubmit={handleSubmit} className="contact-form grid gap-4 sm:grid-cols-2 [&>div:has(textarea)]:col-span-full">
             <div className="contact-input-group relative">
               <input type="text" placeholder={data.namePlaceholder} className="contact-input w-full py-4 pr-4 pl-14 border border-border rounded focus:outline-none focus:border-accent transition-colors" />
               <svg className="contact-icon-left absolute left-5 top-1/2 -translate-y-1/2 text-text-light pointer-events-none" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
@@ -52,7 +52,7 @@ export default function ContactFormSection({ data }: { data: ContactFormData }) 
               <svg className="contact-icon-top absolute left-5 top-5 text-text-light pointer-events-none" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>
             </div>
             
-            <button type="submit" disabled={isSubmitting} className="btn-primary contact-submit-btn inline-flex items-center justify-center bg-accent text-white px-8 py-4 rounded font-medium text-[0.95rem] transition-all hover:bg-accent-light hover:-translate-y-0.5 w-fit gap-2 disabled:opacity-70">
+            <button type="submit" disabled={isSubmitting} className="btn-primary contact-submit-btn inline-flex items-center justify-center bg-accent text-white px-8 py-4 rounded font-medium text-[0.95rem] transition-all hover:bg-accent-hover hover:-translate-y-0.5 w-fit gap-2 disabled:opacity-70">
               {isSubmitting ? (data.submittingText) : (data.submitButtonText)}
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
             </button>

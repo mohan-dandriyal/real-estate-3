@@ -1,69 +1,79 @@
 "use client";
-import type { GalleryData } from '@/type/section';
-import React, { useState } from 'react';
+
+import { useRef, useState } from "react";
+import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { ArrowLeft, ArrowRight, Maximize2, X } from "lucide-react";
+import type { GalleryData } from "@/type/section";
+import { Photo, Reveal } from "../Home/HomeMotion";
+import { heading, imageZoom, kicker, shell } from "../Home/HomeStyles";
 
 export default function GalleryGridSection({ data }: { data: GalleryData }) {
-  const portfolio = data.portfolio;
-  const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
+  const { portfolio, ui } = data;
+  const [index, setIndex] = useState(0);
+  const dialog = useRef<HTMLDialogElement>(null);
+  const reduce = useReducedMotion();
+  const selected = portfolio[index];
+
+  function move(offset: number) {
+    setIndex((previous) => (previous + offset + portfolio.length) % portfolio.length);
+  }
 
   return (
-    <>
-      
-
-      <section className="gallery-grid-section [padding:60px_0] [background-color:var(--color-surface)] max-[768px]:[padding:20px_0]">
-        <div className="section-container [width:100%] [max-width:1320px] [margin:0_auto] [padding:0_24px] max-[768px]:[padding:0_16px] max-[768px]:[overflow-x:hidden] max-[768px]:[width:100%] max-[768px]:[padding:0_20px]">
-          <div className="gallery-grid-header [text-align:center] [margin-bottom:40px]">
-            <div className="gallery-grid-subtitle [color:var(--color-accent)] [font-weight:600] [letter-spacing:0.1em] [margin-bottom:16px] [text-transform:uppercase]">
-              {data.ui.subtitle}
-            </div>
-            <h2 className="gallery-grid-title [margin-bottom:24px]">
-              {data.ui.title}
-            </h2>
-            <div className="heading-decorator center [display:flex] [align-items:center] [gap:6px] [margin-bottom:32px] [&.center]:[justify-content:center] [&.center]:[margin:0_auto_32px_auto]"><div className="decorator-line [width:45px] [height:5px] [background-color:var(--color-accent)] [border-radius:10px]"></div><div className="decorator-dot [width:8px] [height:8px] [background-color:var(--color-accent)] [border-radius:50%]"></div></div>
-            <p className="gallery-grid-desc [color:var(--color-text-light)] [max-width:700px] [margin:0_auto] [font-size:1.05rem] [line-height:1.6]">
-              {data.ui.description}
-            </p>
-          </div>
-
-          <div className="grid-responsive-3 mobile-grid-2 gallery-grid-container [display:grid] [grid-template-columns:repeat(3,_1fr)] max-[768px]:[grid-template-columns:1fr] [gap:24px] max-[768px]:[grid-template-columns:repeat(2,_1fr)] max-[768px]:[gap:12px]">
-            {portfolio.map((item, i: number) => (
-              <div key={i} className="gallery-portfolio-card [position:relative] [border-radius:12px] [overflow:hidden] [height:350px] [box-shadow:0_4px_20px_rgba(0,0,0,0.06)] max-[768px]:[height:200px]">
-                <img 
-                  src={item.image} 
-                  alt={item.title} 
-                  className="gallery-portfolio-img [width:100%] [height:100%] [object-fit:cover] [cursor:pointer] [transition:transform_0.3s_ease] hover:[transform:scale(1.05)]" 
-                  onClick={() => setSelectedIndex(i)} 
-                />
+    <section className="bg-bg-light py-12 lg:py-20">
+      <div className={shell}>
+        <Reveal className="mb-7 flex flex-wrap items-end justify-between gap-5 border-b border-border pb-6">
+          <div><p className={kicker}>{ui.subtitle}</p><h2 className={`${heading} mt-3`}>{ui.title}</h2></div>
+          <p className="max-w-[42ch] text-sm leading-relaxed text-text-light">{ui.description}</p>
+        </Reveal>
+        {selected && (
+          <>
+            <div className="grid border border-border bg-surface lg:grid-cols-[1.65fr_.75fr]">
+              <button type="button" aria-label="Enlarge gallery photo" onClick={() => dialog.current?.showModal()} className="group relative aspect-[1.75] overflow-hidden bg-primary">
+                <AnimatePresence initial={false}>
+                  <motion.div key={index} className="absolute inset-0" initial={reduce ? false : { clipPath: "inset(0 0 100% 0)" }} animate={{ clipPath: "inset(0)" }} exit={{ opacity: 0 }} transition={{ duration: reduce ? 0 : .7, ease: [0.22, 1, 0.36, 1] }}>
+                    <Photo src={selected.image} alt={selected.title} sizes="(max-width: 1023px) 95vw, 65vw" className={imageZoom} />
+                  </motion.div>
+                </AnimatePresence>
+                <span className="absolute bottom-3 right-3 grid size-9 place-items-center bg-accent text-on-accent"><Maximize2 size={18} aria-hidden="true" /></span>
+              </button>
+              <div className="interior-rule flex min-w-0 flex-col justify-end p-5 lg:p-8">
+                <p className="mb-2 text-xs font-bold tabular-nums text-accent">{String(index + 1).padStart(2, "0")} / {String(portfolio.length).padStart(2, "0")}</p>
+                <h3 aria-live="polite" className="font-heading text-[clamp(1.8rem,4vw,4rem)] font-bold leading-none tracking-[-.06em]">{selected.title}</h3>
+                <div className="mt-4 flex gap-2 border-t border-border pt-4 [&_button]:grid [&_button]:size-10 [&_button]:place-items-center [&_button]:border [&_button]:border-border [&_button:hover]:bg-accent [&_button:hover]:text-on-accent">
+                  <button type="button" aria-label="Previous photo" onClick={() => move(-1)}><ArrowLeft size={16} /></button>
+                  <button type="button" aria-label="Next photo" onClick={() => move(1)}><ArrowRight size={16} /></button>
+                </div>
               </div>
-            ))}
-          </div>
-          
-          {/* Lightbox Modal */}
-          {selectedIndex !== null && portfolio[selectedIndex] && (
-            <div className="lightbox-overlay [position:fixed] [top:0] [left:0] [right:0] [bottom:0] [background-color:rgba(0,0,0,0.9)] [z-index:9999] [display:flex] [align-items:center] [justify-content:center] [padding:20px]" onClick={() => setSelectedIndex(null)}>
-              <div className="lightbox-close [position:absolute] [top:20px] [right:30px] [color:#fff] [font-size:2.5rem] [cursor:pointer] [font-weight:bold]" onClick={() => setSelectedIndex(null)}>×</div>
-              
-              {/* Previous Button */}
-              <button 
-                onClick={(e) => { e.stopPropagation(); setSelectedIndex(prev => prev! > 0 ? prev! - 1 : portfolio.length - 1); }}
-                className="lightbox-btn-prev [position:absolute] [left:20px] [top:50%] [transform:translateY(-50%)] [background:rgba(255,255,255,0.2)] [border:none] [color:#fff] [font-size:2rem] [width:50px] [height:50px] [border-radius:50%] [cursor:pointer] [display:flex] [align-items:center] [justify-content:center]"
-              >
-                ❮
-              </button>
-
-              <img src={portfolio[selectedIndex].image} alt={data.ui.fullscreenAlt} className="lightbox-img [max-width:90%] [max-height:90%] [object-fit:contain] [border-radius:4px]" onClick={(e) => e.stopPropagation()} />
-
-              {/* Next Button */}
-              <button 
-                onClick={(e) => { e.stopPropagation(); setSelectedIndex(prev => prev! < portfolio.length - 1 ? prev! + 1 : 0); }}
-                className="lightbox-btn-next [position:absolute] [right:20px] [top:50%] [transform:translateY(-50%)] [background:rgba(255,255,255,0.2)] [border:none] [color:#fff] [font-size:2rem] [width:50px] [height:50px] [border-radius:50%] [cursor:pointer] [display:flex] [align-items:center] [justify-content:center]"
-              >
-                ❯
-              </button>
             </div>
-          )}
-        </div>
-      </section>
-    </>
+            <div className="mt-3 flex gap-2 overflow-x-auto pb-2" role="group" aria-label="Choose a gallery photo">
+              {portfolio.map((item, position) => (
+                <button key={`${item.image}-${position}`} type="button" aria-label={item.title} aria-pressed={index === position} onClick={() => setIndex(position)} className="group relative aspect-[1.45] w-20 shrink-0 overflow-hidden border-2 border-transparent opacity-65 hover:opacity-100 aria-pressed:border-accent aria-pressed:opacity-100 sm:w-28">
+                  <Photo src={item.image} alt="" sizes="112px" className={imageZoom} />
+                </button>
+              ))}
+            </div>
+          </>
+        )}
+      </div>
+      <dialog ref={dialog} aria-label={ui.fullscreenAlt} className="m-auto w-[min(94vw,1000px)] border border-border bg-surface p-4 text-text backdrop:bg-black/85" onClick={(event) => { if (event.target === event.currentTarget) event.currentTarget.close(); }} onKeyDown={(event) => {
+        if (event.key === "ArrowLeft") move(-1);
+        if (event.key === "ArrowRight") move(1);
+      }}>
+        {selected && (
+          <>
+            <div className="relative aspect-[1.5] max-h-[65dvh]"><Photo src={selected.image} alt={selected.title} sizes="92vw" className="!object-contain" /></div>
+            <div className="mt-3 flex items-center justify-between gap-2">
+              <p aria-live="polite" className="font-bold">{selected.title}</p>
+              <div className="flex gap-1.5 [&_button]:grid [&_button]:size-9 [&_button]:place-items-center [&_button]:border [&_button]:border-border [&_button:hover]:bg-accent [&_button:hover]:text-on-accent">
+                <button type="button" aria-label="Previous fullscreen photo" onClick={() => move(-1)}><ArrowLeft size={16} /></button>
+                <button type="button" aria-label="Next fullscreen photo" onClick={() => move(1)}><ArrowRight size={16} /></button>
+                <form method="dialog"><button aria-label="Close gallery"><X size={16} /></button></form>
+              </div>
+            </div>
+          </>
+        )}
+      </dialog>
+    </section>
   );
 }
+

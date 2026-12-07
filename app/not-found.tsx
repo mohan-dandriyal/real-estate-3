@@ -1,20 +1,23 @@
 import Link from "next/link";
 import data from "@/data/data.json";
+import PageBody, { splitGrid } from "@/components/common/PageBody";
+import { pill } from "@/components/sections/Home/HomeStyles";
+import { Reveal } from "@/components/sections/Home/HomeMotion";
 
 const content = data.common.NotFound;
 
 export default function NotFound() {
   return (
-    <section className="flex min-h-[60vh] flex-col items-center justify-center px-[20px] py-[100px] text-center">
-      <h1 className="mb-[20px] text-[4rem] font-bold leading-[1.1]">{content.code}</h1>
-      <h2 className="mb-[20px] text-[2rem] font-bold">{content.title}</h2>
-      <p className="mb-[40px] text-[var(--color-text-light)]">{content.description}</p>
-      <Link
-        href={content.buttonUrl}
-        className="inline-flex items-center justify-center rounded-[4px] bg-[var(--color-accent)] px-[28px] py-[14px] text-[0.95rem] font-medium text-white transition-all duration-300 hover:-translate-y-[2px] hover:bg-[var(--color-accent-hover)]"
-      >
-        {content.buttonText}
-      </Link>
-    </section>
+    <PageBody className={`${splitGrid} items-center`}>
+      <div className="grid min-h-48 place-items-center rounded-lg bg-accent p-8 text-on-accent lg:min-h-72">
+        <h1 className="!text-8xl sm:!text-9xl">{content.code}</h1>
+      </div>
+      <Reveal className="flex min-h-full flex-col items-start justify-center rounded-lg border border-border bg-surface p-7 sm:p-10">
+        <h2>{content.title}</h2>
+        <p className="my-4 max-w-prose text-text-light">{content.description}</p>
+        <Link href={content.buttonUrl} className={pill}>{content.buttonText} <span aria-hidden="true">↗</span></Link>
+      </Reveal>
+    </PageBody>
   );
 }
+

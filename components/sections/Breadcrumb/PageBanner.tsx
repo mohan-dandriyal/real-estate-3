@@ -1,33 +1,26 @@
 import Image from "next/image";
 import Link from "next/link";
+import { ChevronRight } from "lucide-react";
 import type { PageBannerData } from "@/type/section";
-import { heading, shell } from "@/components/sections/Home/HomeStyles";
+import { shell } from "@/components/sections/Home/HomeStyles";
 
 export default function PageBanner({ data }: { data: PageBannerData }) {
-  const words = data.title.split(" ");
-  const lastWord = words.pop();
-
   return (
-    <section className="border-b border-border bg-bg-light py-7 sm:py-10">
-      <div className={`${shell} grid items-center gap-6 md:grid-cols-[1fr_1.22fr] lg:gap-12`}>
-        <div className="min-w-0 py-3">
-          <h1 className={`${heading} mb-4 break-words`}>{words.join(" ")}{words.length > 0 && " "}<span className="text-bronze">{lastWord}</span></h1>
-          <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 text-sm font-semibold text-text-light">
-            {data.breadcrumbs.map((crumb, index) => (
-              <span key={`${crumb.label}-${index}`} className="contents">
-                {index > 0 && <span aria-hidden="true">»</span>}
-                {crumb.url ? (
-                  <Link href={crumb.url} className="underline decoration-border underline-offset-4 transition-colors hover:text-bronze">{crumb.label}</Link>
-                ) : (
-                  <span aria-current="page" className="text-bronze">{crumb.label}</span>
-                )}
-              </span>
-            ))}
-          </nav>
-        </div>
-        <div data-page-enter-image className="relative aspect-[2.15] overflow-hidden rounded-md bg-bg-alt md:aspect-[2.35]">
-          <Image src={data.backgroundImage} alt={data.backgroundImageAlt ?? ""} fill sizes="(max-width: 767px) 95vw, 55vw" className="object-cover" unoptimized={/^https?:/.test(data.backgroundImage)} />
-        </div>
+    <section className="interior-rule relative isolate overflow-hidden border-b border-border bg-bg-light">
+      <div data-page-enter-image className="absolute inset-y-0 right-0 -z-20 w-full opacity-95 md:w-[63%] md:opacity-100">
+        <Image src={data.backgroundImage} alt={data.backgroundImageAlt ?? ""} fill sizes="(max-width: 767px) 100vw, 65vw" className="object-cover" loading="eager" unoptimized={/^https?:/.test(data.backgroundImage)} />
+      </div>
+      <div className="absolute inset-0 -z-10 bg-[linear-gradient(0deg,#f8f8f3_2%,rgba(248,248,243,.76)_47%,rgba(248,248,243,.12)_100%)] md:bg-[linear-gradient(90deg,#f8f8f3_2%,#f8f8f3_33%,rgba(248,248,243,.92)_50%,rgba(248,248,243,.14)_100%)]" aria-hidden="true" />
+      <div className={`${shell} flex min-h-60 flex-col justify-end pb-7 pt-14 text-text sm:min-h-[340px] sm:pb-10 lg:min-h-[390px] lg:pb-12`}>
+        <nav aria-label="Breadcrumb" className="mb-5 flex flex-wrap items-center gap-2 text-[.72rem] font-bold uppercase tracking-[.14em] sm:text-xs">
+          {data.breadcrumbs.map((crumb, index) => (
+            <span key={`${crumb.label}-${index}`} className="contents">
+              {index > 0 && <ChevronRight size={13} className="text-text-light" aria-hidden="true" />}
+              {crumb.url ? <Link href={crumb.url} className="text-text hover:text-accent hover:underline">{crumb.label}</Link> : <span aria-current="page" className="text-accent">{crumb.label}</span>}
+            </span>
+          ))}
+        </nav>
+        <h1 className="max-w-[15ch] break-words border-l-[3px] border-accent pl-3 font-heading font-bold sm:pl-5">{data.title}</h1>
       </div>
     </section>
   );

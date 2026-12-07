@@ -10,14 +10,14 @@ function PerkIcon({ type }: { type: string }) {
 
 export default function CareerIntroSection({ data }: { data: CareerIntroData }) {
   return (
-    <section className="section-compact career-intro-section [padding:30px_0] [background-color:var(--color-surface)]">
-      <div className="section-container flex-responsive career-intro-container [width:100%] [max-width:1320px] [margin:0_auto] [padding:0_24px] max-[768px]:[padding:0_20px] [display:flex] max-[768px]:[flex-direction:column] max-[768px]:[gap:24px] [gap:32px] [align-items:center]">
+    <section className="career-intro-section bg-bg-light py-12 lg:py-20">
+      <div className="career-intro-container mx-auto grid max-w-[1440px] items-center gap-7 px-5 sm:px-8 lg:grid-cols-[1.15fr_.85fr] lg:px-12">
         <div className="career-intro-content [flex:1]">
           <div className="career-intro-tagline [color:var(--color-accent)] [font-weight:600] [letter-spacing:0.1em] [margin-bottom:16px] [text-transform:uppercase]">{data.tagline}</div>
           <h2 className="career-intro-title [margin-bottom:24px]">{data.title}</h2>
           <div className="heading-decorator [display:flex] [align-items:center] [gap:6px] [margin-bottom:32px]"><div className="decorator-line [width:45px] [height:5px] [background-color:var(--color-accent)] [border-radius:10px]"/><div className="decorator-dot [width:8px] [height:8px] [background-color:var(--color-accent)] [border-radius:50%]"/></div>
           <p className="career-intro-desc [color:var(--color-text-light)] [font-size:1.05rem] [line-height:1.8] [margin-bottom:24px]">{data.description}</p>
-          <div className="grid-responsive-4 mobile-grid-2 career-intro-perks-grid [display:grid] [grid-template-columns:repeat(4,_1fr)] max-[992px]:[grid-template-columns:repeat(2,_1fr)] max-[768px]:[grid-template-columns:1fr] [gap:16px]">
+          <div className="career-intro-perks-grid mt-6 grid grid-cols-2 gap-3">
             {data.perks.map((perk) => <div key={perk.title} className="career-intro-perk-box [text-align:center]"><div className="career-intro-icon-wrap [display:inline-flex] [width:50px] [height:50px] [border-radius:50%] [background-color:rgba(var(--accent-rgb),0.1)] [color:var(--color-accent)] [align-items:center] [justify-content:center] [margin-bottom:16px]"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><PerkIcon type={perk.icon}/></svg></div><div className="career-intro-perk-title [font-weight:600] [font-size:0.9rem] [margin-bottom:8px]">{perk.title}</div><div className="career-intro-perk-desc [font-size:0.8rem] [color:var(--color-text-light)] [line-height:1.5]">{perk.desc}</div></div>)}
           </div>
         </div>

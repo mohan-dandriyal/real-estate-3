@@ -115,6 +115,8 @@ export interface HomeHeroData {
     primaryBtnText: string;
     primaryBtnLink: string;
   }[];
+  secondaryBtnText: string;
+  secondaryBtnLink: string;
 }
 
 export interface FeatureData {
@@ -155,6 +157,8 @@ export interface LatestProjectsData {
       title: string;
       image: string;
       tab: string;
+      location?: string;
+      price?: string;
     }>;
     title: string;
     tabs: string[];

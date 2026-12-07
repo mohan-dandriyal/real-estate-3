@@ -1,226 +1,94 @@
 "use client";
 
-import { motion, useReducedMotion } from "motion/react";
-import { ArrowLeft, ArrowRight } from "lucide-react";
+import { AnimatePresence, motion, useReducedMotion, useScroll, useTransform } from "motion/react";
+import { ArrowDown, ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { useRef, useState } from "react";
-
-import type { Swiper as SwiperInstance } from "swiper";
-import { EffectFade, A11y } from "swiper/modules";
-import { Swiper, SwiperSlide } from "swiper/react";
-
 import type { HomeHeroData } from "@/type/section";
 
-import "swiper/css";
-import "swiper/css/effect-fade";
-import { circle, heading, imageZoom, paper, pill, shell } from "./HomeStyles";
+const ease = [0.22, 1, 0.36, 1] as const;
 
-export default function HomeHero({
-  data,
-}: {
-  data: HomeHeroData;
-}) {
-  const { slides } = data;
+export default function HomeHero({ data }: { data: HomeHeroData }) {
+  const [index, setIndex] = useState(0);
+  const viewport = useRef<HTMLElement>(null);
+  const reduced = useReducedMotion();
+  const { scrollYProgress } = useScroll({ target: viewport, offset: ["start start", "end start"] });
+  const drift = useTransform(scrollYProgress, [0, 1], ["0%", "18%"]);
+  const scale = useTransform(scrollYProgress, [0, 1], [1, 1.12]);
+  const slide = data.slides[index];
 
-  const swiper = useRef<SwiperInstance | null>(null);
+  if (!slide) return null;
 
-  const [activeIndex, setActiveIndex] = useState(0);
-    const reduceMotion = useReducedMotion();
-
-  const ease = [0.22, 1, 0.36, 1] as const;
-
-  if (!slides.length) return null;
+  function advance(offset: number) {
+    setIndex((previous) => (previous + offset + data.slides.length) % data.slides.length);
+  }
 
   return (
-    <section
-      className={`${paper} py-5 sm:py-8 lg:py-10`}
-      aria-label={slides[0].title.join(" ")}
-      aria-roledescription="carousel"
-    >
-      <div className={shell}>
-        <Swiper
-          className="w-full"
-          modules={[EffectFade, A11y]}
-          effect="fade"
-          fadeEffect={{ crossFade: true }}
-          speed={reduceMotion ? 0 : 1100}
-          rewind
-          allowTouchMove
-          onSwiper={(instance) => {
-            swiper.current = instance;
-          }}
-          onSlideChange={(instance) => {
-            setActiveIndex(instance.activeIndex);
-          }}
-        >
-          {slides.map((slide, index) => {
-            const active = index === activeIndex;
-            const Heading = index === 0 ? "h1" : "h2";
-
-            return (
-              <SwiperSlide key={`${slide.image}-${index}`}>
-                <div
-                  className="grid items-center gap-5 md:grid-cols-[.84fr_2fr] md:gap-5"
-                  role="group"
-                  aria-roledescription="slide"
-                  aria-label={`${index + 1} of ${slides.length}`}
-                  inert={!active}
-                >
-                  {/* Left Content */}
-                  <div className="min-w-0 py-4 md:pr-2">
-
-                    <Heading className={`${heading} !text-[clamp(3.4rem,9vw,6rem)] uppercase !leading-[.88] md:!text-[clamp(2.65rem,6vw,6.75rem)]`}>
-                      {slide.title.map((line, lineIndex) => (
-                        <span
-                          className="block overflow-hidden pb-[.05em]"
-                          key={`${line}-${lineIndex}`}
-                        >
-                          <motion.span
-                            className="block"
-                            initial={reduceMotion ? false : { opacity: 0.45, y: 18 }}
-                            animate={{
-                              y: active || reduceMotion
-                                ? "0%"
-                                : "110%",
-                              opacity: active ? 1 : 0,
-                            }}
-                            transition={{
-                              duration: reduceMotion ? 0 : 0.95,
-                              delay:
-                                active && !reduceMotion
-                                  ? 0.1 + lineIndex * 0.12
-                                  : 0,
-                              ease,
-                            }}
-                          >
-                            {line}
-                          </motion.span>
-                        </span>
-                      ))}
-                    </Heading>
-
-                    <motion.p
-                      className="mt-4 max-w-[35ch] text-sm leading-relaxed text-stone-700"
-                      initial={reduceMotion ? false : { opacity: 0.45, y: 18 }}
-                      animate={{
-                        opacity: active ? 1 : 0,
-                        y: active || reduceMotion ? 0 : 25,
-                      }}
-                      transition={{
-                        duration: reduceMotion ? 0 : 0.8,
-                        delay: active && !reduceMotion ? 0.4 : 0,
-                        ease,
-                      }}
-                    >
-                      {slide.description}
-                    </motion.p>
-
-                    <motion.div
-                      className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3"
-                      initial={reduceMotion ? false : { opacity: 0.45, y: 18 }}
-                      animate={{
-                        opacity: active ? 1 : 0,
-                        y: active || reduceMotion ? 0 : 20,
-                      }}
-                      transition={{
-                        duration: reduceMotion ? 0 : 0.8,
-                        delay: active && !reduceMotion ? 0.55 : 0,
-                        ease,
-                      }}
-                    >
-                      <Link
-                        href={slide.primaryBtnLink}
-                        className={pill}
-                      >
-                        {slide.primaryBtnText}
-                        <ArrowRight size={19} strokeWidth={1.5} />
-                      </Link>
-                    </motion.div>
-                  </div>
-
-                  {/* Right Image */}
-                  <div className="group relative aspect-[1.5] overflow-hidden rounded-sm bg-stone-300 md:aspect-[1.92]">
-                    <motion.div
-                      className="absolute inset-0 [&>img]:object-cover"
-                      initial={reduceMotion ? false : { scale: 1.08, opacity: 0.72 }}
-                      animate={{
-                        scale: active || reduceMotion ? 1 : 1.12,
-                        opacity: 1,
-                      }}
-                      transition={{
-                        duration: reduceMotion ? 0 : 1.8,
-                        ease,
-                      }}
-                    >
-                      <Image
-                        src={slide.image}
-                        alt={slide.imageAlt}
-                        className={imageZoom}
-                        fill
-                        sizes="(max-width: 767px) 100vw, 68vw"
-                        loading={index === 0 ? "eager" : "lazy"}
-                          unoptimized={/^https?:/.test(slide.image)}
-                        fetchPriority={index === 0 ? "high" : "auto"}
-                      />
-                    </motion.div>
-
-                    <div className="pointer-events-none absolute inset-0 ring-1 ring-inset ring-black/10" />
-                  </div>
-                </div>
-              </SwiperSlide>
-            );
-          })}
-        </Swiper>
-
-        {/* Slider Controls */}
-        <div className="mt-4 grid md:grid-cols-[.84fr_2fr] md:gap-5">
-          <div className="flex items-center justify-between gap-3 md:col-start-2">
-              <div
-            className="flex items-center gap-1"
-            role="group"
-            aria-label="Choose a slide"
+    <section ref={viewport} className="relative isolate flex min-h-[min(820px,calc(100svh-66px))] flex-col justify-end overflow-hidden bg-bg-light text-text" aria-roledescription="carousel" aria-label="Featured spaces">
+      <motion.div className="absolute inset-0 -z-30" style={reduced ? undefined : { y: drift, scale }}>
+        <AnimatePresence initial={false}>
+          <motion.div
+            key={slide.image}
+            className="absolute inset-0"
+            initial={reduced ? false : { opacity: 0, clipPath: "inset(0 0 0 100%)", scale: 1.1 }}
+            animate={{ opacity: 1, clipPath: "inset(0 0 0 0%)", scale: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: reduced ? 0 : .84, ease }}
           >
-            {slides.map((slide, index) => (
-              <button
-                key={`${slide.image}-dot-${index}`}
-                type="button"
-                className="inline-grid h-11 w-8 place-items-center rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 after:h-1.5 after:w-3 after:rounded-full after:border after:border-stone-700 aria-[current=true]:after:w-5 aria-[current=true]:after:bg-stone-900"
-                aria-label={`Go to slide ${index + 1}`}
-                aria-current={
-                  activeIndex === index ? "true" : undefined
-                }
-                onClick={() => swiper.current?.slideTo(index)}
-              />
-            ))}
-          </div>
+            <Image src={slide.image} alt={slide.imageAlt} fill sizes="100vw" className="object-cover object-[center_34%]" unoptimized={/^https?:/.test(slide.image)} priority={index === 0} />
+          </motion.div>
+        </AnimatePresence>
+      </motion.div>
+      <div className="absolute inset-0 -z-20 bg-[linear-gradient(90deg,rgba(248,248,243,.86),rgba(248,248,243,.51)_40%,rgba(248,248,243,0)_78%)]" />
+      <div className="absolute inset-0 -z-10 bg-[linear-gradient(0deg,#f8f8f3_5%,rgba(248,248,243,.98)_14%,rgba(248,248,243,.83)_31%,transparent_69%)]" />
 
-          <div className="flex items-center gap-2">
-            <button
-              className={circle}
-                type="button"
-              onClick={() => swiper.current?.slidePrev()}
-              aria-label="Previous slide"
-            >
-              <ArrowLeft size={21} strokeWidth={1.4} />
-            </button>
+      <div className="mx-auto grid w-full max-w-[1560px] items-end gap-8 px-5 pb-9 pt-24 sm:px-10 sm:pb-12 lg:grid-cols-[minmax(0,1fr)_minmax(240px,320px)] lg:gap-12 lg:px-14 lg:pb-16">
+        <div>
+          <motion.p initial={reduced ? false : { opacity: 0, x: -18 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: .6, ease }} className="mb-5 inline-flex items-center gap-2 border border-border bg-surface px-3 py-2 text-[.72rem] font-bold uppercase tracking-[.18em]">
+            <span className="size-2 rounded-full bg-accent" aria-hidden="true" /> Residential design &amp; renovation
+          </motion.p>
+          <AnimatePresence mode="wait" initial>
+            <motion.h1 key={index} exit={reduced ? undefined : { opacity: 0, x: -14 }} transition={{ duration: .17 }} className="max-w-[11ch] font-heading text-[clamp(3.15rem,7.9vw,8.1rem)] font-bold leading-[.82] tracking-[-.09em]">
+              {slide.title.map((line, position) => (
+                <span key={line} className={`block overflow-hidden pb-[.13em] ${position === slide.title.length - 1 ? "text-accent" : ""}`}>
+                  <motion.span className="block" initial={reduced ? false : { y: "107%", opacity: .15 }} animate={{ y: "0%", opacity: 1 }} transition={{ duration: reduced ? 0 : .92, delay: reduced ? 0 : .08 + position * .115, ease }}>{line}{" "}</motion.span>
+                </span>
+              ))}
+            </motion.h1>
+          </AnimatePresence>
+        </div>
+        <motion.div
+          key={slide.description}
+          initial={reduced ? false : { opacity: 0, y: 26 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: reduced ? 0 : .65, delay: reduced ? 0 : .19, ease }}
+          className="grid gap-4 border-l border-accent pl-4 sm:pl-6 lg:mb-3"
+        >
+          <p aria-live="polite" className="max-w-[30ch] text-sm leading-relaxed text-text sm:text-base">{slide.description}</p>
+          <Link href={slide.primaryBtnLink} className="group inline-flex w-fit items-center gap-6 bg-accent px-5 py-3 text-sm font-extrabold text-on-accent hover:bg-accent-hover">
+            {slide.primaryBtnText}<ArrowUpRight size={18} className="motion-safe:transition-transform motion-safe:group-hover:-translate-y-0.5 motion-safe:group-hover:translate-x-0.5" aria-hidden="true" />
+          </Link>
+        </motion.div>
+      </div>
 
-            <button
-              className={circle}
-                type="button"
-              onClick={() => swiper.current?.slideNext()}
-              aria-label="Next slide"
-            >
-              <ArrowRight size={21} strokeWidth={1.4} />
-            </button>
-          </div>
+      <div className="border-t border-border bg-bg-light backdrop-blur-md">
+        <div className="mx-auto flex max-w-[1560px] flex-wrap items-center justify-between gap-2 px-5 py-2 sm:px-10 lg:px-14">
+          <Link href={data.secondaryBtnLink} className="group flex min-h-11 items-center gap-2 text-xs font-bold uppercase tracking-[.13em] text-text hover:text-accent">
+            <ArrowDown size={16} aria-hidden="true" className="text-accent motion-safe:transition-transform motion-safe:group-hover:translate-y-1" />{data.secondaryBtnText}
+          </Link>
+          {data.slides.length > 1 && (
+            <div className="flex items-center gap-2 sm:gap-4" role="group" aria-label="Slideshow controls">
+              <span className="text-[.72rem] tabular-nums text-text-light"><span className="text-accent">{String(index + 1).padStart(2, "0")}</span> / {String(data.slides.length).padStart(2, "0")}</span>
+              <div className="flex gap-1.5">
+                <button type="button" className="grid size-10 place-items-center border border-border text-text transition-colors hover:border-accent hover:bg-accent hover:text-on-accent" aria-label="Previous slide" onClick={() => advance(-1)}><ArrowLeft size={18} /></button>
+                <button type="button" className="grid size-10 place-items-center border border-border text-text transition-colors hover:border-accent hover:bg-accent hover:text-on-accent" aria-label="Next slide" onClick={() => advance(1)}><ArrowRight size={18} /></button>
+              </div>
             </div>
-          </div>
-
-        <p className="sr-only" aria-live="polite">
-          {`Slide ${activeIndex + 1} of ${slides.length}`}
-        </p>
+          )}
+        </div>
       </div>
     </section>
   );
 }
+

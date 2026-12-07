@@ -4,5 +4,25 @@ import QuoteFeaturesSection from "@/components/sections/Quote/QuoteFeaturesSecti
 import QuoteFormSection from "@/components/sections/Quote/QuoteFormSection";
 import QuoteHeaderSection from "@/components/sections/Quote/QuoteHeaderSection";
 import QuoteSidebarWidget from "@/components/sections/Quote/QuoteSidebarWidget";
-const sections=data.categories.Realestate.sections;
-export default function Quote(){ return <><PageBanner data={sections.PageBanner.variants.RealEstateQuotePageBanner1}/><section className="bg-[var(--color-bg-alt)] py-[30px]"><div className="mx-auto w-full max-w-[1320px] px-[24px] max-[768px]:overflow-x-hidden max-[768px]:px-[20px]"><QuoteHeaderSection data={sections.QuoteHeader.variants.QuoteHeaderSection}/><div className="flex items-start gap-[40px] max-[768px]:flex-col max-[768px]:items-stretch max-[768px]:gap-[24px]"><QuoteFormSection data={sections.QuoteFormSection.variants.RealEstateQuoteForm1}/><QuoteSidebarWidget data={sections.QuoteSidebar.variants.QuoteSidebarWidget} contact={sections.ContactDetails.variants.RealEstateContactDetails1}/></div></div></section><QuoteFeaturesSection data={sections.QuoteFeatures.variants.QuoteFeaturesSection}/></>; }
+import PageBody, { splitGrid } from "@/components/common/PageBody";
+
+const sections = data.categories.Realestate.sections;
+
+export default function Quote() {
+  return (
+    <>
+      <PageBanner data={sections.PageBanner.variants.RealEstateQuotePageBanner1} />
+      <PageBody>
+        <QuoteHeaderSection data={sections.QuoteHeader.variants.QuoteHeaderSection} />
+        <div className={splitGrid}>
+          <aside className="min-w-0 self-start rounded-lg border border-border bg-bg-alt p-3 sm:p-4">
+            <QuoteSidebarWidget data={sections.QuoteSidebar.variants.QuoteSidebarWidget} contact={sections.ContactDetails.variants.RealEstateContactDetails1} />
+          </aside>
+          <QuoteFormSection data={sections.QuoteFormSection.variants.RealEstateQuoteForm1} />
+        </div>
+      </PageBody>
+      <QuoteFeaturesSection data={sections.QuoteFeatures.variants.QuoteFeaturesSection} />
+    </>
+  );
+}
+
