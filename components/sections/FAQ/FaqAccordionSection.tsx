@@ -13,18 +13,40 @@ export default function FaqAccordionSection({ faqs }: { faqs: FaqItem[] }) {
   return (
     <div className="overflow-hidden rounded-lg border border-border bg-surface">
       {faqs.map((faq, index) => (
-        <Reveal key={faq.question} className="border-b border-border last:border-b-0">
+        <Reveal
+          key={faq.question}
+          className="border-b border-border last:border-b-0"
+        >
           <h2 className="!text-left !text-xl sm:!text-2xl">
-            <button type="button" aria-expanded={open === index} aria-controls={`${id}-${index}`} onClick={() => setOpen(open === index ? null : index)} className="flex w-full items-center justify-between gap-4 p-5 text-left transition-colors hover:bg-bg-alt aria-expanded:bg-accent-soft aria-expanded:text-text sm:px-7">
+            <button
+              type="button"
+              aria-expanded={open === index}
+              aria-controls={`${id}-${index}`}
+              onClick={() => setOpen(open === index ? null : index)}
+              className="flex w-full items-center justify-between gap-4 p-5 text-left transition-colors hover:bg-bg-alt aria-expanded:bg-accent-soft aria-expanded:text-text sm:px-7"
+            >
               <span>{faq.question}</span>
-              <span aria-hidden="true" className="inline-grid size-8 shrink-0 place-items-center rounded-full border border-current font-primary text-lg">{open === index ? "−" : "+"}</span>
+              <span
+                aria-hidden="true"
+                className="inline-grid size-8 shrink-0 place-items-center rounded-full border border-current font-primary text-lg"
+              >
+                {open === index ? "−" : "+"}
+              </span>
             </button>
           </h2>
           <div id={`${id}-${index}`}>
             <AnimatePresence initial={false}>
               {open === index && (
-                <motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }} transition={{ duration: reduced ? 0 : .25 }} className="overflow-hidden">
-                  <p className="p-5 text-sm leading-relaxed text-text-light sm:px-7">{faq.answer}</p>
+                <motion.div
+                  initial={{ height: 0, opacity: 0 }}
+                  animate={{ height: "auto", opacity: 1 }}
+                  exit={{ height: 0, opacity: 0 }}
+                  transition={{ duration: reduced ? 0 : 0.25 }}
+                  className="overflow-hidden"
+                >
+                  <p className="p-5 text-sm leading-relaxed text-text-light sm:px-7">
+                    {faq.answer}
+                  </p>
                 </motion.div>
               )}
             </AnimatePresence>
@@ -34,4 +56,3 @@ export default function FaqAccordionSection({ faqs }: { faqs: FaqItem[] }) {
     </div>
   );
 }
-

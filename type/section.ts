@@ -7,6 +7,7 @@ export interface MetadataData {
   }
 
 export interface HeaderData {
+    logo?: string;
     logoText: string;
     navigation: Array<{
       label: string;
@@ -23,7 +24,6 @@ export interface HeaderData {
       label: string;
       url: string;
     }>;
-    logo: string;
     logoAlt: string;
     contactPhone: string;
     servicesNav: Array<{
@@ -83,7 +83,7 @@ export interface NotFoundData {
 
 export interface PageBannerData {
     title: string;
-    backgroundImage: string;
+    backgroundImage?: string;
     backgroundImageAlt: string;
     breadcrumbs: Array<{
       label: string;
@@ -104,7 +104,6 @@ export interface StatsData {
       value: string;
       label: string;
     }>;
-    backgroundImage: string;
   }
 
 export interface HomeHeroData {
@@ -196,7 +195,6 @@ export interface TestimonialData {
       name: string;
       role: string;
       content: string;
-      image: string;
       rating: number;
     }>;
     gridSubtitle: string;
@@ -277,7 +275,6 @@ export interface AwardsData {
       year: string;
       title: string;
       desc: string;
-      image: string;
     }>;
     ui: {
       subtitle: string;
@@ -675,7 +672,6 @@ export interface PropertyCatalogData {
       daysOnMarket: string;
       pricePerSqft: string;
       monthlyPayment: string;
-      mapImage: string;
     }>;
     ui: {
       priceLabel: string;
@@ -810,7 +806,6 @@ export interface ServiceListingData {
       detailImage: string;
       description1: string;
       description2: string;
-      benefitsImage: string;
       benefits: string[];
       processDesc: string;
       processSteps: Array<{

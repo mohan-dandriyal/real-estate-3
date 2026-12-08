@@ -7,10 +7,18 @@ import StatsSection from "@/components/sections/Stats/StatsSection";
 const sections = data.categories.Realestate.sections;
 
 export default function Awards() {
-  return <>
-    <PageBanner data={sections.PageBanner.variants.RealEstateAwardsPageBanner1} />
-    <AwardsGridSection data={sections.AwardsListing.variants.RealEstateAwardsListing1} />
-    <StatsSection data={sections.Stats.variants.Stats} />
-    <PartnersGridSection data={sections.RecognitionPartners.variants.PartnersGridSection} />
-  </>;
+  return (
+    <>
+      <PageBanner
+        data={sections.PageBanner.variants.RealEstateAwardsPageBanner1}
+      />
+      <AwardsGridSection
+        data={sections.AwardsListing.variants.RealEstateAwardsListing1}
+      />
+      <StatsSection data={sections.Stats.variants.Stats} />
+      <PartnersGridSection
+        data={sections.RecognitionPartners.variants.PartnersGridSection}
+      />
+    </>
+  );
 }

@@ -11,18 +11,30 @@ const sections = data.categories.Realestate.sections;
 export default function Quote() {
   return (
     <>
-      <PageBanner data={sections.PageBanner.variants.RealEstateQuotePageBanner1} />
+      <PageBanner
+        data={sections.PageBanner.variants.RealEstateQuotePageBanner1}
+      />
       <PageBody>
-        <QuoteHeaderSection data={sections.QuoteHeader.variants.QuoteHeaderSection} />
+        <QuoteHeaderSection
+          data={sections.QuoteHeader.variants.QuoteHeaderSection}
+        />
         <div className={splitGrid}>
           <aside className="min-w-0 self-start rounded-lg border border-border bg-bg-alt p-3 sm:p-4">
-            <QuoteSidebarWidget data={sections.QuoteSidebar.variants.QuoteSidebarWidget} contact={sections.ContactDetails.variants.RealEstateContactDetails1} />
+            <QuoteSidebarWidget
+              data={sections.QuoteSidebar.variants.QuoteSidebarWidget}
+              contact={
+                sections.ContactDetails.variants.RealEstateContactDetails1
+              }
+            />
           </aside>
-          <QuoteFormSection data={sections.QuoteFormSection.variants.RealEstateQuoteForm1} />
+          <QuoteFormSection
+            data={sections.QuoteFormSection.variants.RealEstateQuoteForm1}
+          />
         </div>
       </PageBody>
-      <QuoteFeaturesSection data={sections.QuoteFeatures.variants.QuoteFeaturesSection} />
+      <QuoteFeaturesSection
+        data={sections.QuoteFeatures.variants.QuoteFeaturesSection}
+      />
     </>
   );
 }
-

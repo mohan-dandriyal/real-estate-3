@@ -26,7 +26,8 @@ export default function CountUp({ value }: { value: string | number }) {
     const controls = animate(0, target, {
       duration: 1.15,
       ease: "easeOut",
-      onUpdate: (latest) => setDisplay(`${prefix}${format.format(latest)}${suffix}`),
+      onUpdate: (latest) =>
+        setDisplay(`${prefix}${format.format(latest)}${suffix}`),
       onComplete: () => setDisplay(text),
     });
     return () => controls.stop();
@@ -39,4 +40,3 @@ export default function CountUp({ value }: { value: string | number }) {
     </span>
   );
 }
-

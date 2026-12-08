@@ -8,12 +8,22 @@ import PageBanner from "@/components/sections/Breadcrumb/PageBanner";
 const sections = data.categories.Realestate.sections;
 
 export default function Enquiry() {
-  return <>
-    <PageBanner data={sections.PageBanner.variants.RealEstateEnquiryPageBanner1} />
-    <PageBody className={splitGrid}>
-      <EnquiryContentSection data={sections.EnquiryIntro.variants.EnquiryContentSection} />
-        <EnquiryFormSection data={sections.EnquiryFormSection.variants.RealEstateEnquiryForm1} />
-    </PageBody>
-    <EnquiryFeaturesSection data={sections.EnquiryFeatures.variants.EnquiryFeaturesSection} />
-  </>;
+  return (
+    <>
+      <PageBanner
+        data={sections.PageBanner.variants.RealEstateEnquiryPageBanner1}
+      />
+      <PageBody className={splitGrid}>
+        <EnquiryContentSection
+          data={sections.EnquiryIntro.variants.EnquiryContentSection}
+        />
+        <EnquiryFormSection
+          data={sections.EnquiryFormSection.variants.RealEstateEnquiryForm1}
+        />
+      </PageBody>
+      <EnquiryFeaturesSection
+        data={sections.EnquiryFeatures.variants.EnquiryFeaturesSection}
+      />
+    </>
+  );
 }

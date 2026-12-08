@@ -14,10 +14,13 @@ export default function NotFound() {
       </div>
       <Reveal className="flex min-h-full flex-col items-start justify-center rounded-lg border border-border bg-surface p-7 sm:p-10">
         <h2>{content.title}</h2>
-        <p className="my-4 max-w-prose text-text-light">{content.description}</p>
-        <Link href={content.buttonUrl} className={pill}>{content.buttonText} <span aria-hidden="true">↗</span></Link>
+        <p className="my-4 max-w-prose text-text-light">
+          {content.description}
+        </p>
+        <Link href={content.buttonUrl} className={pill}>
+          {content.buttonText} <span aria-hidden="true">↗</span>
+        </Link>
       </Reveal>
     </PageBody>
   );
 }
-

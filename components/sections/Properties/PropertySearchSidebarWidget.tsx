@@ -2,25 +2,51 @@ import { Search } from "lucide-react";
 import type { PropertySearchData } from "@/type/section";
 import { pill } from "../Home/HomeStyles";
 
-export default function PropertySearchSidebarWidget({ data, locations, query, place }: { data: PropertySearchData; locations: string[]; query: string; place: string }) {
-  const field = "block min-h-11 w-full border border-border bg-surface px-3 text-sm text-text";
-  const label = "grid min-w-0 gap-1.5 text-xs font-bold uppercase tracking-wide text-text-light";
+export default function PropertySearchSidebarWidget({
+  data,
+  locations,
+  query,
+  place,
+}: {
+  data: PropertySearchData;
+  locations: string[];
+  query: string;
+  place: string;
+}) {
+  const field =
+    "block min-h-11 w-full border border-border bg-surface px-3 text-sm text-text";
+  const label =
+    "grid min-w-0 gap-1.5 text-xs font-bold uppercase tracking-wide text-text-light";
 
   return (
-    <form key={`${query}|${place}`} action="/properties" method="get" className="prop-search-sidebar grid items-end gap-3 border border-border bg-surface p-4 sm:grid-cols-[1fr_.65fr_auto] lg:p-5">
+    <form
+      key={`${query}|${place}`}
+      action="/properties"
+      method="get"
+      className="prop-search-sidebar grid items-end gap-3 border border-border bg-surface p-4 sm:grid-cols-[1fr_.65fr_auto] lg:p-5"
+    >
       <label className={label}>
         {data.searchLabel}
-        <input type="search" name="q" defaultValue={query} placeholder={data.searchPlaceholder} className={field} />
+        <input
+          type="search"
+          name="q"
+          defaultValue={query}
+          placeholder={data.searchPlaceholder}
+          className={field}
+        />
       </label>
       <label className={label}>
         {data.locationLabel}
         <select name="location" defaultValue={place} className={field}>
           <option value="">All locations</option>
-          {locations.map((option) => <option key={option}>{option}</option>)}
+          {locations.map((option) => (
+            <option key={option}>{option}</option>
+          ))}
         </select>
       </label>
-      <button type="submit" className={pill}><Search size={16} aria-hidden="true" /> Search</button>
+      <button type="submit" className={pill}>
+        <Search size={16} aria-hidden="true" /> Search
+      </button>
     </form>
   );
 }
-

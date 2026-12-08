@@ -9,12 +9,24 @@ import WorkProcessSection from "@/components/sections/About/WorkProcessSection";
 const sections = data.categories.Realestate.sections;
 
 export default function About() {
-  return <>
-    <PageBanner data={sections.PageBanner.variants.RealEstateAboutPageBanner1} />
-    <AboutWeAreSection data={sections.AboutStory.variants.RealEstateAboutStory1} />
-    <AchievementsSection data={sections.CompanyStatistics.variants.RealEstateCompanyStatistics1} />
-    <HistoryTabsSection data={sections.HistoryTabs.variants.HistoryTabsSection} />
-    <TeamSection data={sections.TeamMembers.variants.TeamGrid} />
-    <WorkProcessSection data={sections.WorkProcess.variants.WorkProcessSection} />
-  </>;
+  return (
+    <>
+      <PageBanner
+        data={sections.PageBanner.variants.RealEstateAboutPageBanner1}
+      />
+      <AboutWeAreSection
+        data={sections.AboutStory.variants.RealEstateAboutStory1}
+      />
+      <AchievementsSection
+        data={sections.CompanyStatistics.variants.RealEstateCompanyStatistics1}
+      />
+      <HistoryTabsSection
+        data={sections.HistoryTabs.variants.HistoryTabsSection}
+      />
+      <TeamSection data={sections.TeamMembers.variants.TeamGrid} />
+      <WorkProcessSection
+        data={sections.WorkProcess.variants.WorkProcessSection}
+      />
+    </>
+  );
 }

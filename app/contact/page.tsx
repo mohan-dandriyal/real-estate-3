@@ -12,15 +12,22 @@ export default function Contact() {
 
   return (
     <>
-      <PageBanner data={sections.PageBanner.variants.RealEstateContactPageBanner1} />
+      <PageBanner
+        data={sections.PageBanner.variants.RealEstateContactPageBanner1}
+      />
       <PageBody className="grid items-stretch gap-px border-y border-border lg:grid-cols-[1.4fr_1fr]">
-        <ContactFormSection data={sections.ContactFormSection.variants.RealEstateContactForm1} />
+        <ContactFormSection
+          data={sections.ContactFormSection.variants.RealEstateContactForm1}
+        />
         <ContactInfoSection contact={contact} />
       </PageBody>
       <div className="pb-[var(--section-padding)]">
-        <MapSection contact={contact} settings={sections.MapSettings.variants.MapSection} cta={sections.CtaBanner.variants.CtaBanner} />
+        <MapSection
+          contact={contact}
+          settings={sections.MapSettings.variants.MapSection}
+          cta={sections.CtaBanner.variants.CtaBanner}
+        />
       </div>
     </>
   );
 }
-

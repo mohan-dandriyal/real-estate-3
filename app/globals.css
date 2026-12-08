@@ -51,15 +51,25 @@
   text-wrap: balance;
 }
 
-.site-interior h1 { font-size: clamp(2.35rem, 6.3vw, 5.45rem); }
-.section-heading,
-.site-interior h2 {
+.site-interior h1 {
+  font-size: clamp(1.85rem, 3.6vw, 3.55rem);
+  line-height: 1.04;
+  letter-spacing: -.045em;
+}
+
+.section-heading {
   font-family: var(--font-heading);
   font-size: clamp(2.15rem, 4.6vw, 4.9rem);
   font-weight: 700;
   line-height: .91;
   letter-spacing: -.075em;
   text-wrap: balance;
+}
+
+.site-interior h2 {
+  font-size: clamp(1.65rem, 2.65vw, 2.7rem);
+  line-height: 1.1;
+  letter-spacing: -.045em;
 }
 
 .section-kicker {
@@ -172,21 +182,57 @@
   }
 }
 
+:root :where(
+  button:not([data-button-motion]), input:is([type="button"], [type="reset"], [type="submit"]),
+  summary, [role="button"],
+  a[href]:is(.button-hover, .button-motion, .btn-primary, .btn-secondary, .btn-rounded, .cta-banner-phone-link)
+):not(:disabled, [aria-disabled="true"]):is(:hover, :focus-visible) {
+  background-color: var(--color-accent-hover);
+  border-color: var(--color-accent-hover);
+  color: var(--color-on-accent);
+}
+
+:root :where(
+  button:not([data-button-motion="card"]), input:is([type="button"], [type="reset"], [type="submit"]),
+  summary, [role="button"],
+  a[href]:is(.button-hover, .button-motion, .btn-primary, .btn-secondary, .btn-rounded, .cta-banner-phone-link),
+  article:has(> button[data-button-motion="card"])
+):not(:disabled, [aria-disabled="true"]):is(:hover, :focus-visible) {
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / .1), 0 4px 6px -4px rgb(0 0 0 / .1);
+}
+
+:where(a, button):not(:disabled, [aria-disabled="true"]):is(:hover, :focus-visible) > .button-icon {
+  background-color: var(--color-on-accent);
+  color: var(--color-accent);
+}
+
 @media (prefers-reduced-motion: no-preference) {
+  .button-icon {
+    transition: background-color 300ms ease, color 300ms ease;
+  }
+
+  :where(.button-hover, .btn-primary, .btn-secondary, .btn-rounded) :is(.lucide-arrow-up-right, .button-arrow) {
+    transition: translate 300ms ease;
+  }
+
+  :where(.button-hover, .btn-primary, .btn-secondary, .btn-rounded):not(:disabled, [aria-disabled="true"]):is(:hover, :focus-visible) :is(.lucide-arrow-up-right, .button-arrow) {
+    translate: 2px -2px;
+  }
+
   :root :where(
     button:not([data-button-motion="card"]), input:is([type="button"], [type="reset"], [type="submit"]),
-    summary, [role="button"], a[href]:is(.button-motion, .inline-flex, .bg-accent, [class*="btn-"], .cta-banner-phone-link),
+    summary, [role="button"], a[href]:is(.button-hover, .button-motion, .inline-flex, .bg-accent, [class*="btn-"], .cta-banner-phone-link),
     article:has(> button[data-button-motion="card"])
   ) {
     transition-property: translate, scale, background-color, border-color, color, box-shadow, opacity;
-    transition-duration: 190ms;
+    transition-duration: 300ms;
     transition-timing-function: cubic-bezier(.22, 1, .36, 1);
   }
 
   @media (hover: hover) {
     :where(
       button:not([data-button-motion="card"]), input:is([type="button"], [type="reset"], [type="submit"]),
-      summary, [role="button"], a[href]:is(.button-motion, .inline-flex, .bg-accent, [class*="btn-"], .cta-banner-phone-link),
+      summary, [role="button"], a[href]:is(.button-hover, .button-motion, .inline-flex, .bg-accent, [class*="btn-"], .cta-banner-phone-link),
       article:has(> button[data-button-motion="card"])
     ):not(:disabled, [aria-disabled="true"]):hover {
       translate: 0 var(--button-lift, -2px);
@@ -195,7 +241,7 @@
 
   :where(
     button:not([data-button-motion="card"]), input:is([type="button"], [type="reset"], [type="submit"]),
-    summary, [role="button"], a[href]:is(.button-motion, .inline-flex, .bg-accent, [class*="btn-"], .cta-banner-phone-link)
+    summary, [role="button"], a[href]:is(.button-hover, .button-motion, .inline-flex, .bg-accent, [class*="btn-"], .cta-banner-phone-link)
   ):not(:disabled, [aria-disabled="true"]):is(:active, :focus-visible),
   article:has(> button[data-button-motion="card"]:is(:active, :focus-visible)) {
     translate: 0 var(--button-lift, -2px);
@@ -203,7 +249,7 @@
 
   :where(
     button:not([data-button-motion="card"]), input:is([type="button"], [type="reset"], [type="submit"]),
-    summary, [role="button"], a[href]:is(.button-motion, .inline-flex, .bg-accent, [class*="btn-"], .cta-banner-phone-link)
+    summary, [role="button"], a[href]:is(.button-hover, .button-motion, .inline-flex, .bg-accent, [class*="btn-"], .cta-banner-phone-link)
   ):not(:disabled, [aria-disabled="true"]):active,
   article:has(> button[data-button-motion="card"]:active) {
     translate: 0 0;
@@ -234,11 +280,11 @@
 .home-hero-overlay {
   background: linear-gradient(
     to top,
-    color-mix(in srgb, var(--color-bg-light) 84%, transparent) 8%,
-    color-mix(in srgb, var(--color-bg-light) 80%, transparent) 26%,
-    color-mix(in srgb, var(--color-bg-light) 66%, transparent) 55%,
-    color-mix(in srgb, var(--color-bg-light) 22%, transparent) 75%,
-    transparent 94%
+    color-mix(in srgb, var(--color-bg-light) 84%, transparent) 4%,
+    color-mix(in srgb, var(--color-bg-light) 76%, transparent) 26%,
+    color-mix(in srgb, var(--color-bg-light) 60%, transparent) 51%,
+    color-mix(in srgb, var(--color-bg-light) 16%, transparent) 69%,
+    transparent 82%
   );
 }
 
@@ -246,16 +292,17 @@
   .home-hero-overlay {
     background:
       radial-gradient(
-        ellipse at 10% 76%,
-        color-mix(in srgb, var(--color-bg-light) 82%, transparent),
-        transparent 68%
+        ellipse 69% 66% at 10% 88%,
+        color-mix(in srgb, var(--color-bg-light) 72%, transparent),
+        color-mix(in srgb, var(--color-bg-light) 52%, transparent) 48%,
+        transparent 100%
       ),
       linear-gradient(
         to top,
-        color-mix(in srgb, var(--color-bg-light) 80%, transparent) 8%,
-        color-mix(in srgb, var(--color-bg-light) 75%, transparent) 22%,
-        color-mix(in srgb, var(--color-bg-light) 45%, transparent) 42%,
-        transparent 70%
+        color-mix(in srgb, var(--color-bg-light) 78%, transparent) 5%,
+        color-mix(in srgb, var(--color-bg-light) 66%, transparent) 18%,
+        color-mix(in srgb, var(--color-bg-light) 25%, transparent) 37%,
+        transparent 59%
       );
   }
 }
