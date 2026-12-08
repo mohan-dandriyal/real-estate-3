@@ -38,7 +38,7 @@ export default function GalleryGridSection({ data }: { data: GalleryData }) {
               <button
                 type="button"
                 data-button-motion="photo"
-                aria-label="Enlarge gallery photo"
+                aria-label={ui.enlargeLabel}
                 onClick={() => dialog.current?.showModal()}
                 className="group relative aspect-[1.75] overflow-hidden bg-primary"
               >
@@ -80,14 +80,14 @@ export default function GalleryGridSection({ data }: { data: GalleryData }) {
                 <div className="mt-4 flex gap-2 border-t border-border pt-4 [&_button]:grid [&_button]:size-10 [&_button]:place-items-center [&_button]:border [&_button]:border-border [&_button:hover]:bg-accent [&_button:hover]:text-on-accent">
                   <button
                     type="button"
-                    aria-label="Previous photo"
+                    aria-label={ui.previousPhotoLabel}
                     onClick={() => move(-1)}
                   >
                     <ArrowLeft size={16} />
                   </button>
                   <button
                     type="button"
-                    aria-label="Next photo"
+                    aria-label={ui.nextPhotoLabel}
                     onClick={() => move(1)}
                   >
                     <ArrowRight size={16} />
@@ -98,7 +98,7 @@ export default function GalleryGridSection({ data }: { data: GalleryData }) {
             <div
               className="mt-3 flex gap-2 overflow-x-auto pb-2"
               role="group"
-              aria-label="Choose a gallery photo"
+              aria-label={ui.selectionLabel}
             >
               {portfolio.map((item, position) => (
                 <button
@@ -157,20 +157,20 @@ export default function GalleryGridSection({ data }: { data: GalleryData }) {
               <div className="flex gap-1.5 [&_button]:grid [&_button]:size-9 [&_button]:place-items-center [&_button]:border [&_button]:border-border [&_button:hover]:bg-accent [&_button:hover]:text-on-accent">
                 <button
                   type="button"
-                  aria-label="Previous fullscreen photo"
+                  aria-label={ui.previousFullscreenLabel}
                   onClick={() => move(-1)}
                 >
                   <ArrowLeft size={16} />
                 </button>
                 <button
                   type="button"
-                  aria-label="Next fullscreen photo"
+                  aria-label={ui.nextFullscreenLabel}
                   onClick={() => move(1)}
                 >
                   <ArrowRight size={16} />
                 </button>
                 <form method="dialog">
-                  <button aria-label="Close gallery">
+                  <button aria-label={ui.closeGalleryLabel}>
                     <X size={16} />
                   </button>
                 </form>

@@ -18,7 +18,7 @@ export default function PolicyContentSection({
       {!policyData.content && terms.length > 0 && (
         <nav
           className="border border-border bg-bg-alt p-4 lg:p-5"
-          aria-label="On this page"
+          aria-label={policyData.contentsLabel}
         >
           <ul className="flex flex-wrap gap-2">
             {terms.map((term, index) => (

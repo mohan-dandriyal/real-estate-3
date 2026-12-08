@@ -4,11 +4,13 @@ import { pill } from "../Home/HomeStyles";
 
 export default function PropertySearchSidebarWidget({
   data,
+  action,
   locations,
   query,
   place,
 }: {
   data: PropertySearchData;
+  action: string;
   locations: string[];
   query: string;
   place: string;
@@ -21,7 +23,7 @@ export default function PropertySearchSidebarWidget({
   return (
     <form
       key={`${query}|${place}`}
-      action="/properties"
+      action={action}
       method="get"
       className="prop-search-sidebar grid items-end gap-3 border border-border bg-surface p-4 sm:grid-cols-[1fr_.65fr_auto] lg:p-5"
     >
@@ -38,14 +40,14 @@ export default function PropertySearchSidebarWidget({
       <label className={label}>
         {data.locationLabel}
         <select name="location" defaultValue={place} className={field}>
-          <option value="">All locations</option>
+          <option value="">{data.allLocationsLabel}</option>
           {locations.map((option) => (
             <option key={option}>{option}</option>
           ))}
         </select>
       </label>
       <button type="submit" className={pill}>
-        <Search size={16} aria-hidden="true" /> Search
+        <Search size={16} aria-hidden="true" /> {data.searchButtonLabel}
       </button>
     </form>
   );

@@ -16,19 +16,18 @@ export default async function PropertyDetail({
     sections.PropertyCatalog.variants.RealEstatePropertyCatalog1.properties;
   const property = properties.find((item) => item.id === id);
   if (!property) notFound();
+  const detail = sections.PropertyDetailContent.variants.PropertyDetailContentSection;
   return (
     <>
       <PropertyDetailHeroSection
         property={property}
         data={sections.PropertyDetailHero.variants.PropertyDetailHeroSection}
       />
-      <PropertyDetailGallerySection property={property} />
+      <PropertyDetailGallerySection property={property} photoLabel={detail.galleryPhotoLabel} />
       <PageBody className={editorialGrid}>
         <PropertyDetailContentSection
           property={property}
-          data={
-            sections.PropertyDetailContent.variants.PropertyDetailContentSection
-          }
+          data={detail}
         />
         <PropertyDetailSidebarWidget
           property={property}

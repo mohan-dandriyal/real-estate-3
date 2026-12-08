@@ -13,9 +13,7 @@ export default function CareerApplyFormSection({
     e.preventDefault();
     setIsSubmitting(true);
     setTimeout(() => {
-      alert(
-        "Application submitted successfully! We will review your profile and get back to you.",
-      );
+      alert(data.successMessage);
       setIsSubmitting(false);
       (e.target as HTMLFormElement).reset();
     }, 1000);
@@ -35,7 +33,7 @@ export default function CareerApplyFormSection({
               <label className="career-label [display:block] [margin-bottom:8px] [font-weight:600] [font-size:0.9rem]">
                 {data.fullNameLabel}{" "}
                 <span className="career-required [color:var(--color-accent)]">
-                  *
+                  {data.requiredMarker}
                 </span>
               </label>
               <input
@@ -48,7 +46,7 @@ export default function CareerApplyFormSection({
               <label className="career-label [display:block] [margin-bottom:8px] [font-weight:600] [font-size:0.9rem]">
                 {data.emailLabel}{" "}
                 <span className="career-required [color:var(--color-accent)]">
-                  *
+                  {data.requiredMarker}
                 </span>
               </label>
               <input
@@ -61,7 +59,7 @@ export default function CareerApplyFormSection({
               <label className="career-label [display:block] [margin-bottom:8px] [font-weight:600] [font-size:0.9rem]">
                 {data.phoneLabel}{" "}
                 <span className="career-required [color:var(--color-accent)]">
-                  *
+                  {data.requiredMarker}
                 </span>
               </label>
               <input
@@ -74,7 +72,7 @@ export default function CareerApplyFormSection({
               <label className="career-label [display:block] [margin-bottom:8px] [font-weight:600] [font-size:0.9rem]">
                 {data.locationLabel}{" "}
                 <span className="career-required [color:var(--color-accent)]">
-                  *
+                  {data.requiredMarker}
                 </span>
               </label>
               <input
@@ -106,7 +104,7 @@ export default function CareerApplyFormSection({
                 <label className="career-label [display:block] [margin-bottom:8px] [font-weight:600] [font-size:0.9rem]">
                   {data.totalExperienceLabel}{" "}
                   <span className="career-required [color:var(--color-accent)]">
-                    *
+                    {data.requiredMarker}
                   </span>
                 </label>
                 <div className="career-input-wrap [position:relative]">
@@ -164,7 +162,7 @@ export default function CareerApplyFormSection({
               <label className="career-label [display:block] [margin-bottom:8px] [font-weight:600] [font-size:0.9rem]">
                 {data.uploadResumeLabel}{" "}
                 <span className="career-required [color:var(--color-accent)]">
-                  *
+                  {data.requiredMarker}
                 </span>
               </label>
               <div className="career-upload-box [border:2px_dashed_var(--color-border)] [border-radius:4px] [padding:32px] [text-align:center] [background-color:var(--color-bg-alt)] [cursor:pointer]">

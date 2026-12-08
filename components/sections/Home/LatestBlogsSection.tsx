@@ -17,7 +17,7 @@ export default function LatestBlogsSection({ data }: { data: HomeBlogData }) {
             href={data.detailBasePath}
             className="inline-flex items-center gap-2 text-sm font-bold text-accent hover:underline"
           >
-            View all <ArrowUpRight size={17} aria-hidden="true" />
+            {data.viewAllText} <ArrowUpRight size={17} aria-hidden="true" />
           </Link>
         </Reveal>
         <div className="grid gap-3 md:grid-cols-3">

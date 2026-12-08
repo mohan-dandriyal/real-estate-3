@@ -39,6 +39,7 @@ export default async function Properties({
       <PageBody className="grid gap-5 lg:gap-8">
         <PropertySearchSidebarWidget
           data={sections.PropertySearch.variants.PropertySearchSidebarWidget}
+          action={catalog.ui.detailBasePath}
           locations={locations}
           query={query}
           place={place}
@@ -46,11 +47,11 @@ export default async function Properties({
         <div className="flex items-center justify-between gap-3 border-b border-border pb-3 text-xs font-semibold text-text-light">
           <p>
             {properties.length}{" "}
-            {properties.length === 1 ? "property" : "properties"}
+            {properties.length === 1 ? catalog.ui.singularLabel : catalog.ui.pluralLabel}
           </p>
           {(query || place) && (
-            <Link href="/properties" className="text-accent hover:underline">
-              Clear filters
+            <Link href={catalog.ui.detailBasePath} className="text-accent hover:underline">
+              {catalog.ui.clearFiltersLabel}
             </Link>
           )}
         </div>
@@ -61,7 +62,7 @@ export default async function Properties({
           />
         ) : (
           <p className="border border-border bg-surface p-6 text-text-light">
-            No properties match your search.
+            {catalog.ui.emptyLabel}
           </p>
         )}
       </PageBody>

@@ -40,8 +40,8 @@ export default function HomeHero({ data }: { data: HomeHeroData }) {
     <section
       ref={viewport}
       className="relative isolate flex min-h-[min(820px,calc(100svh-66px))] flex-col justify-end overflow-hidden bg-bg-light text-text"
-      aria-roledescription="carousel"
-      aria-label="Featured spaces"
+      aria-roledescription={data.ui.carouselDescription}
+      aria-label={data.ui.carouselLabel}
     >
       <motion.div
         className="absolute inset-0 -z-30"
@@ -89,7 +89,7 @@ export default function HomeHero({ data }: { data: HomeHeroData }) {
               className="size-2 rounded-full bg-accent"
               aria-hidden="true"
             />{" "}
-            Residential design &amp; renovation
+            {data.ui.eyebrow}
           </motion.p>
           <AnimatePresence mode="wait" initial>
             <motion.h1
@@ -166,7 +166,7 @@ export default function HomeHero({ data }: { data: HomeHeroData }) {
             <div
               className="flex items-center gap-2 sm:gap-4"
               role="group"
-              aria-label="Slideshow controls"
+              aria-label={data.ui.controlsLabel}
             >
               <span className="text-[.72rem] tabular-nums text-text-light">
                 <span className="text-accent">
@@ -178,7 +178,7 @@ export default function HomeHero({ data }: { data: HomeHeroData }) {
                 <button
                   type="button"
                   className="grid size-10 place-items-center border border-border text-text transition-colors hover:border-accent hover:bg-accent hover:text-on-accent"
-                  aria-label="Previous slide"
+                  aria-label={data.ui.previousLabel}
                   onClick={() => advance(-1)}
                 >
                   <ArrowLeft size={18} />
@@ -186,7 +186,7 @@ export default function HomeHero({ data }: { data: HomeHeroData }) {
                 <button
                   type="button"
                   className="grid size-10 place-items-center border border-border text-text transition-colors hover:border-accent hover:bg-accent hover:text-on-accent"
-                  aria-label="Next slide"
+                  aria-label={data.ui.nextLabel}
                   onClick={() => advance(1)}
                 >
                   <ArrowRight size={18} />

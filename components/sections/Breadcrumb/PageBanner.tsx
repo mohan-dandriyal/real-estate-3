@@ -5,7 +5,7 @@ import type { PageBannerData } from "@/type/section";
 import { shell } from "@/components/sections/Home/HomeStyles";
 
 export default function PageBanner({ data }: { data: PageBannerData }) {
-  const { backgroundImage, backgroundImageAlt, breadcrumbs, title } = data;
+  const { backgroundImage, backgroundImageAlt, breadcrumbLabel, breadcrumbs, title } = data;
 
   return (
     <section className="border-b border-border bg-bg-light">
@@ -16,7 +16,7 @@ export default function PageBanner({ data }: { data: PageBannerData }) {
           className={`${shell} flex min-w-0 flex-col justify-center py-7 text-text sm:py-10 lg:py-12`}
         >
           <nav
-            aria-label="Breadcrumb"
+            aria-label={breadcrumbLabel}
             className="mb-4 flex flex-wrap items-center gap-2 text-[.72rem] font-bold uppercase tracking-[.14em] [overflow-wrap:anywhere] sm:text-xs"
           >
             {breadcrumbs.map((crumb, index) => (

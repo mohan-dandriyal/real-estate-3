@@ -8,6 +8,7 @@ import PartnerLogoGridSection from "@/components/sections/Partners/PartnerLogoGr
 const sections = data.categories.Realestate.sections;
 
 export default function Partners() {
+  const partners = sections.PartnerGrid.variants.PartnerGrid;
   const { phone, phoneLink } = sections.CtaBanner.variants.CtaBanner;
 
   return (
@@ -16,7 +17,7 @@ export default function Partners() {
         data={sections.PageBanner.variants.RealEstatePartnersPageBanner1}
       />
       <PartnerLogoGridSection
-        data={sections.PartnerGrid.variants.PartnerGrid}
+        data={partners}
       />
       <section
         aria-labelledby="partner-enquiries"
@@ -24,10 +25,9 @@ export default function Partners() {
       >
         <div className="flex flex-wrap items-center justify-between gap-6 border-y border-border py-7 sm:py-9">
           <div>
-            <h2 id="partner-enquiries">Work with us</h2>
+            <h2 id="partner-enquiries">{partners.ui.contactTitle}</h2>
             <p className="mt-2 max-w-prose text-sm text-text-light">
-              Tell us about your organization and how you would like to
-              collaborate.
+              {partners.ui.contactDescription}
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
@@ -37,8 +37,8 @@ export default function Partners() {
             >
               {phone}
             </a>
-            <Link href="/contact" className={pill}>
-              Contact us <ArrowUpRight size={16} aria-hidden="true" />
+            <Link href={partners.ui.contactUrl} className={pill}>
+              {partners.ui.contactLabel} <ArrowUpRight size={16} aria-hidden="true" />
             </Link>
           </div>
         </div>

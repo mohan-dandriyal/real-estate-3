@@ -120,13 +120,13 @@ export default function Header({
           href={data.logoUrl}
           onClick={closeMenu}
           aria-label={
-            data.logoText || "Associates Property home"
+            data.ui.logoLinkLabel
           }
           className="relative flex shrink-0 items-center"
         >
           <img
-            src={data.logo || "/images/logo.webp"}
-            alt={data.logoText || "Associates Property"}
+            src={data.logo}
+            alt={data.logoText}
             className={`
               w-auto max-w-[180px] object-contain
               transition-all duration-500
@@ -141,7 +141,7 @@ export default function Header({
 
         {/* Desktop Navigation */}
         <nav
-          aria-label="Main navigation"
+          aria-label={data.ui.mainNavigationLabel}
           className="
             hidden items-center gap-5
             xl:flex 2xl:gap-8
@@ -220,7 +220,7 @@ export default function Header({
                   {hasDropdown && (
                     <button
                       type="button"
-                      aria-label={`Toggle ${item.label} submenu`}
+                      aria-label={data.ui.submenuToggleLabel.replace("{label}", () => item.label)}
                       aria-expanded={
                         activeDropdown === item.url
                       }
@@ -289,7 +289,7 @@ export default function Header({
                                 text-text-light
                               "
                             >
-                              Explore {item.label}
+                              {data.ui.exploreLabel} {item.label}
                             </span>
                           </div>
 
@@ -342,7 +342,7 @@ export default function Header({
         <div className="flex shrink-0 items-center gap-3">
           {/* CTA Button */}
           <Link
-            href={data.ctaUrl || "/quote"}
+            href={data.ctaUrl}
             onClick={closeMenu}
             className="
               button-hover relative hidden items-center gap-3
@@ -353,7 +353,7 @@ export default function Header({
             "
           >
             <span className="relative z-10">
-              {data.ctaText || "Get a Quote"}
+              {data.ctaText}
             </span>
 
             <span
@@ -371,7 +371,7 @@ export default function Header({
           <button
             type="button"
             id="site-menu-trigger"
-            aria-label={open ? "Close menu" : "Open menu"}
+            aria-label={open ? data.ui.closeMenuLabel : data.ui.openMenuLabel}
             aria-expanded={open}
             aria-controls="site-menu"
             onClick={() => {
@@ -494,12 +494,12 @@ export default function Header({
                         tracking-[0.25em] text-accent
                       "
                     >
-                      Navigation
+                      {data.ui.navigationLabel}
                     </span>
                   </div>
 
                   <nav
-                    aria-label="Site menu"
+                    aria-label={data.ui.siteMenuLabel}
                     className="
                       grid content-start gap-x-8
                       sm:grid-cols-2
@@ -651,7 +651,7 @@ export default function Header({
                         text-white/60
                       "
                     >
-                      What We Offer
+                      {data.ui.servicesEyebrow}
                     </span>
 
                     <h3
@@ -660,7 +660,7 @@ export default function Header({
                         text-2xl font-semibold
                       "
                     >
-                      Explore Our Services
+                      {data.ui.servicesTitle}
                     </h3>
 
                     <div className="grid">
@@ -694,7 +694,7 @@ export default function Header({
                     </div>
 
                     <Link
-                      href={data.ctaUrl || "/quote"}
+                      href={data.ctaUrl}
                       onClick={closeMenu}
                       className="
                         button-hover mt-7 inline-flex items-center
@@ -703,7 +703,7 @@ export default function Header({
                         font-semibold text-[#1d302b]
                       "
                     >
-                      {data.ctaText || "Get a Quote"}
+                      {data.ctaText}
 
                       <span
                         className="

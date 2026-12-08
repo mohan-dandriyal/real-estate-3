@@ -4,6 +4,7 @@ import React, { useState } from "react";
 
 export default function QuoteFormSection({ data }: { data: QuoteFormData }) {
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [messageLength, setMessageLength] = useState(0);
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -20,6 +21,7 @@ export default function QuoteFormSection({ data }: { data: QuoteFormData }) {
       <div className="quote-form-wrapper [flex:1] [background-color:var(--color-surface)] [border-radius:8px] [padding:40px] [box-shadow:0_4px_20px_rgba(0,0,0,0.03)] [border:1px_solid_var(--color-border)]">
         <form
           onSubmit={handleSubmit}
+          onReset={() => setMessageLength(0)}
           className="quote-form [display:flex] [flex-direction:column] [gap:40px]"
         >
           {/* Project Information */}
@@ -47,7 +49,7 @@ export default function QuoteFormSection({ data }: { data: QuoteFormData }) {
                   <label className="quote-label [display:block] [margin-bottom:8px] [font-weight:600] [font-size:0.9rem]">
                     {data.projectTypeLabel}{" "}
                     <span className="quote-required [color:var(--color-accent)]">
-                      *
+                      {data.requiredMarker}
                     </span>
                   </label>
                   <div className="quote-input-wrap [position:relative]">
@@ -76,7 +78,7 @@ export default function QuoteFormSection({ data }: { data: QuoteFormData }) {
                   <label className="quote-label [display:block] [margin-bottom:8px] [font-weight:600] [font-size:0.9rem]">
                     {data.propertyTypeLabel}{" "}
                     <span className="quote-required [color:var(--color-accent)]">
-                      *
+                      {data.requiredMarker}
                     </span>
                   </label>
                   <div className="quote-input-wrap [position:relative]">
@@ -107,7 +109,7 @@ export default function QuoteFormSection({ data }: { data: QuoteFormData }) {
                   <label className="quote-label [display:block] [margin-bottom:8px] [font-weight:600] [font-size:0.9rem]">
                     {data.projectLocationLabel}{" "}
                     <span className="quote-required [color:var(--color-accent)]">
-                      *
+                      {data.requiredMarker}
                     </span>
                   </label>
                   <input
@@ -120,7 +122,7 @@ export default function QuoteFormSection({ data }: { data: QuoteFormData }) {
                   <label className="quote-label [display:block] [margin-bottom:8px] [font-weight:600] [font-size:0.9rem]">
                     {data.estimatedAreaLabel}{" "}
                     <span className="quote-required [color:var(--color-accent)]">
-                      *
+                      {data.requiredMarker}
                     </span>
                   </label>
                   <input
@@ -157,7 +159,7 @@ export default function QuoteFormSection({ data }: { data: QuoteFormData }) {
                   <label className="quote-label [display:block] [margin-bottom:8px] [font-weight:600] [font-size:0.9rem]">
                     {data.fullNameLabel}{" "}
                     <span className="quote-required [color:var(--color-accent)]">
-                      *
+                      {data.requiredMarker}
                     </span>
                   </label>
                   <div className="quote-input-wrap [position:relative]">
@@ -184,7 +186,7 @@ export default function QuoteFormSection({ data }: { data: QuoteFormData }) {
                   <label className="quote-label [display:block] [margin-bottom:8px] [font-weight:600] [font-size:0.9rem]">
                     {data.emailAddressLabel}{" "}
                     <span className="quote-required [color:var(--color-accent)]">
-                      *
+                      {data.requiredMarker}
                     </span>
                   </label>
                   <div className="quote-input-wrap [position:relative]">
@@ -213,7 +215,7 @@ export default function QuoteFormSection({ data }: { data: QuoteFormData }) {
                   <label className="quote-label [display:block] [margin-bottom:8px] [font-weight:600] [font-size:0.9rem]">
                     {data.phoneNumberLabel}{" "}
                     <span className="quote-required [color:var(--color-accent)]">
-                      *
+                      {data.requiredMarker}
                     </span>
                   </label>
                   <div className="quote-input-wrap [position:relative]">
@@ -357,16 +359,20 @@ export default function QuoteFormSection({ data }: { data: QuoteFormData }) {
                 <label className="quote-label [display:block] [margin-bottom:8px] [font-weight:600] [font-size:0.9rem]">
                   {data.projectDescriptionLabel}{" "}
                   <span className="quote-required [color:var(--color-accent)]">
-                    *
+                    {data.requiredMarker}
                   </span>
                 </label>
                 <textarea
                   placeholder={data.projectDescriptionPlaceholder}
+                  maxLength={data.messageMaxLength}
+                  onChange={(event) => setMessageLength(event.currentTarget.value.length)}
                   rows={5}
                   className="quote-input quote-textarea [width:100%] [padding:12px] [border:1px_solid_var(--color-border)] [border-radius:4px] [resize:vertical]"
                 ></textarea>
                 <div className="quote-char-count [text-align:right] [font-size:0.8rem] [color:var(--color-text-light)] [margin-top:4px]">
-                  0/500
+                  {data.messageCountFormat
+                    .replace("{count}", String(messageLength))
+                    .replace("{limit}", String(data.messageMaxLength))}
                 </div>
               </div>
             </div>

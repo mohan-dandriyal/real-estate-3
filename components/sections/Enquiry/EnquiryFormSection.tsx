@@ -8,6 +8,7 @@ export default function EnquiryFormSection({
   data: EnquiryFormData;
 }) {
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [messageLength, setMessageLength] = useState(0);
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -48,6 +49,7 @@ export default function EnquiryFormSection({
 
           <form
             onSubmit={handleSubmit}
+          onReset={() => setMessageLength(0)}
             className="enquiry-form [display:flex] [flex-direction:column] [gap:20px]"
           >
             <div className="enquiry-form-row [display:flex] [gap:20px]">
@@ -55,7 +57,7 @@ export default function EnquiryFormSection({
                 <label className="enquiry-label [display:block] [margin-bottom:8px] [font-weight:600] [font-size:0.9rem]">
                   {data.nameLabel}{" "}
                   <span className="enquiry-required [color:var(--color-accent)]">
-                    *
+                    {data.requiredMarker}
                   </span>
                 </label>
                 <div className="enquiry-input-wrap [position:relative]">
@@ -82,7 +84,7 @@ export default function EnquiryFormSection({
                 <label className="enquiry-label [display:block] [margin-bottom:8px] [font-weight:600] [font-size:0.9rem]">
                   {data.emailLabel}{" "}
                   <span className="enquiry-required [color:var(--color-accent)]">
-                    *
+                    {data.requiredMarker}
                   </span>
                 </label>
                 <div className="enquiry-input-wrap [position:relative]">
@@ -112,7 +114,7 @@ export default function EnquiryFormSection({
                 <label className="enquiry-label [display:block] [margin-bottom:8px] [font-weight:600] [font-size:0.9rem]">
                   {data.phoneLabel}{" "}
                   <span className="enquiry-required [color:var(--color-accent)]">
-                    *
+                    {data.requiredMarker}
                   </span>
                 </label>
                 <div className="enquiry-input-wrap [position:relative]">
@@ -138,7 +140,7 @@ export default function EnquiryFormSection({
                 <label className="enquiry-label [display:block] [margin-bottom:8px] [font-weight:600] [font-size:0.9rem]">
                   {data.projectTypeLabel}{" "}
                   <span className="enquiry-required [color:var(--color-accent)]">
-                    *
+                    {data.requiredMarker}
                   </span>
                 </label>
                 <div className="enquiry-input-wrap [position:relative]">
@@ -169,7 +171,7 @@ export default function EnquiryFormSection({
               <label className="enquiry-label [display:block] [margin-bottom:8px] [font-weight:600] [font-size:0.9rem]">
                 {data.subjectLabel}{" "}
                 <span className="enquiry-required [color:var(--color-accent)]">
-                  *
+                  {data.requiredMarker}
                 </span>
               </label>
               <input
@@ -183,16 +185,20 @@ export default function EnquiryFormSection({
               <label className="enquiry-label [display:block] [margin-bottom:8px] [font-weight:600] [font-size:0.9rem]">
                 {data.messageLabel}{" "}
                 <span className="enquiry-required [color:var(--color-accent)]">
-                  *
+                  {data.requiredMarker}
                 </span>
               </label>
               <textarea
                 placeholder={data.messagePlaceholder}
+                maxLength={data.messageMaxLength}
+                onChange={(event) => setMessageLength(event.currentTarget.value.length)}
                 rows={4}
                 className="enquiry-input enquiry-textarea [width:100%] [padding:14px] [border:1px_solid_var(--color-border)] [border-radius:6px] [resize:vertical]"
               ></textarea>
               <div className="enquiry-char-count [text-align:right] [font-size:0.8rem] [color:var(--color-text-light)] [margin-top:4px]">
-                0/500
+                {data.messageCountFormat
+                    .replace("{count}", String(messageLength))
+                    .replace("{limit}", String(data.messageMaxLength))}
               </div>
             </div>
 

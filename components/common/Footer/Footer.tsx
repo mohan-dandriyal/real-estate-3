@@ -3,6 +3,14 @@ import { ArrowUpRight } from "lucide-react";
 import Link from "next/link";
 import { shell } from "@/components/sections/Home/HomeStyles";
 
+const socialIcons: Record<string, string> = {
+  facebook: "M14 21v-8h2.7l.4-3H14V8.1c0-.9.3-1.6 1.6-1.6h1.7V3.8c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2H8v3h2.6v8H14Z",
+  instagram: "M7.2 2h9.6A5.2 5.2 0 0 1 22 7.2v9.6a5.2 5.2 0 0 1-5.2 5.2H7.2A5.2 5.2 0 0 1 2 16.8V7.2A5.2 5.2 0 0 1 7.2 2Zm0 1.8a3.4 3.4 0 0 0-3.4 3.4v9.6a3.4 3.4 0 0 0 3.4 3.4h9.6a3.4 3.4 0 0 0 3.4-3.4V7.2a3.4 3.4 0 0 0-3.4-3.4H7.2Zm4.8 3a5.2 5.2 0 1 1 0 10.4 5.2 5.2 0 0 1 0-10.4Zm0 1.8a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 0 0 0-6.8Zm5.4-3.1a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4Z",
+  linkedin: "M5.2 3.5a1.9 1.9 0 1 1 0 3.8 1.9 1.9 0 0 1 0-3.8ZM3.6 9h3.2v11.4H3.6V9ZM9 9h3.1v1.5h.1a3.5 3.5 0 0 1 3.2-1.8c3.4 0 4 2.2 4 5.1v6.6h-3.2v-5.9c0-1.4 0-3.2-1.9-3.2s-2.2 1.5-2.2 3.1v6H9V9Z",
+  youtube: "M21.6 7a2.8 2.8 0 0 0-2-2C17.8 4.5 12 4.5 12 4.5s-5.8 0-7.6.5a2.8 2.8 0 0 0-2 2C2 8.8 2 12 2 12s0 3.2.4 5a2.8 2.8 0 0 0 2 2c1.8.5 7.6.5 7.6.5s5.8 0 7.6-.5a2.8 2.8 0 0 0 2-2c.4-1.8.4-5 .4-5s0-3.2-.4-5ZM10 15.2V8.8l5.5 3.2-5.5 3.2Z",
+  twitter: "M17.3 3h3.1l-6.8 7.8 8 10.2h-6.3l-4.9-6.3L4.9 21H1.8l7.3-8.4L1.4 3h6.5l4.4 5.8L17.3 3Zm-1.1 16.2h1.7L7 4.7H5.1l11.1 14.5Z",
+};
+
 export default function Footer({ data }: { data: FooterData }) {
   const groups = [
     { title: data.columnTitles.company, links: data.company },
@@ -21,14 +29,14 @@ export default function Footer({ data }: { data: FooterData }) {
               href={data.logoUrl}
               className="inline-block max-w-full font-heading text-[clamp(2.35rem,7.3vw,7rem)] font-bold leading-[.86] tracking-[-.09em] text-accent"
             >
-              Associates<span className="text-text">.</span>
+              {data.brandName}<span className="text-text">{data.brandSuffix}</span>
             </Link>
             <p className="mt-3 max-w-[47ch] text-sm text-text-light">
               {data.description}
             </p>
           </div>
           <Link
-            href="/contact"
+            href={data.contactUrl}
             className="button-hover inline-flex w-fit items-center gap-3 border border-accent py-1 pl-4 pr-1 text-sm font-bold text-accent"
           >
             {data.columnTitles.contact}
@@ -77,9 +85,14 @@ export default function Footer({ data }: { data: FooterData }) {
                     key={social.label}
                     href={social.url}
                     title={social.label}
+                    aria-label={social.label}
                     className="button-motion grid size-8 place-items-center border border-border text-xs font-bold hover:bg-accent hover:text-on-accent"
                   >
-                    {social.label}
+                    {socialIcons[social.icon] ? (
+                      <svg viewBox="0 0 24 24" className="size-4 fill-current" aria-hidden="true">
+                        <path d={socialIcons[social.icon]} />
+                      </svg>
+                    ) : social.label}
                   </a>
                 ))}
               </div>
@@ -92,7 +105,7 @@ export default function Footer({ data }: { data: FooterData }) {
             {data.copyright}
             {data.designCredit && (
               <>
-                {" | Designed by "}
+                {data.designCreditPrefix}
                 <a
                   href={data.designCredit.url}
                   className="font-bold underline underline-offset-4 hover:text-accent"

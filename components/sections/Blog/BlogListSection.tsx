@@ -71,7 +71,7 @@ export default function BlogListSection({ data }: { data: BlogListingData }) {
         ))}
       </div>
       {pageCount > 1 && (
-        <nav aria-label="Journal pages" className="mt-6 flex gap-2">
+        <nav aria-label={data.ui.paginationLabel} className="mt-6 flex gap-2">
           {Array.from({ length: pageCount }, (_, index) => (
             <button
               type="button"

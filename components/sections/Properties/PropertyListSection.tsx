@@ -89,7 +89,7 @@ export default function PropertyListSection({
       </div>
       {pageCount > 1 && (
         <nav
-          aria-label="Property pages"
+          aria-label={data.ui.paginationLabel}
           className="mt-6 flex justify-center gap-2"
         >
           {Array.from({ length: pageCount }, (_, index) => (

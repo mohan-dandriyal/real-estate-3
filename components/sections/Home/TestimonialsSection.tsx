@@ -17,7 +17,7 @@ export default function TestimonialsSection({
       >
         <div className="lg:sticky lg:top-24 lg:self-start">
           <Reveal>
-            <p className={kicker}>From our clients</p>
+            <p className={kicker}>{data.ui.eyebrow}</p>
             <h2 className={`${heading} mt-3`}>{data.ui.sectionTitle}</h2>
           </Reveal>
         </div>

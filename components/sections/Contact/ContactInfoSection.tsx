@@ -9,19 +9,21 @@ export default function ContactInfoSection({
 }) {
   const rows = [
     {
+      id: "phone",
       label: contact.ui.callLabel,
       icon: Phone,
       lines: [contact.phone1, contact.phone2],
       href: (line: string) => `tel:${line}`,
     },
     {
+      id: "email",
       label: contact.ui.emailLabel,
       icon: Mail,
       lines: [contact.email1, contact.email2],
       href: (line: string) => `mailto:${line}`,
     },
-    { label: contact.ui.visitLabel, icon: MapPin, lines: [contact.address] },
-    { label: contact.ui.hoursLabel, icon: Clock, lines: [contact.hours] },
+    { id: "address", label: contact.ui.visitLabel, icon: MapPin, lines: [contact.address] },
+    { id: "hours", label: contact.ui.hoursLabel, icon: Clock, lines: [contact.hours] },
   ];
 
   return (
@@ -36,8 +38,8 @@ export default function ContactInfoSection({
         {contact.introText}
       </p>
       <dl className="mt-7 grid divide-y divide-border border-y border-border">
-        {rows.map(({ label, icon: Icon, lines, href }) => (
-          <div key={label} className="grid grid-cols-[auto_1fr] gap-3 py-3.5">
+        {rows.map(({ id, label, icon: Icon, lines, href }) => (
+          <div key={id} className="grid grid-cols-[auto_1fr] gap-3 py-3.5">
             <Icon
               size={18}
               className="mt-1 text-[var(--color-accent)]"
@@ -46,7 +48,7 @@ export default function ContactInfoSection({
             <div className="min-w-0">
               <dt className="mb-1 text-sm font-bold">{label}</dt>
               <dd className="grid gap-0.5 break-words text-sm text-text-light">
-                {lines.filter(Boolean).map((line) =>
+                {[...new Set(lines.map((line) => line.trim()).filter(Boolean))].map((line) =>
                   href ? (
                     <a
                       key={line}

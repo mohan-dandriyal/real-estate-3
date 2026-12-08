@@ -40,7 +40,7 @@ export default function LatestProjectsSection({
       <div className={shell}>
         <Reveal className="mb-6 flex flex-wrap items-end justify-between gap-4 border-b border-border pb-5 md:mb-8">
           <div>
-            <p className={kicker}>Portfolio</p>
+            <p className={kicker}>{data.ui.eyebrow}</p>
             <h2 className={`${heading} mt-3`}>{data.title}</h2>
             <p className="mt-3 max-w-[60ch] text-sm leading-relaxed text-text-light">
               {data.summary}
@@ -116,7 +116,7 @@ export default function LatestProjectsSection({
                     setIndex(position);
                     dialog.current?.showModal();
                   }}
-                  aria-label={`Enlarge ${item.title}`}
+                  aria-label={data.ui.enlargeLabel.replace("{title}", () => item.title)}
                   className="absolute inset-0 focus-visible:outline-offset-[-3px]"
                 />
               </article>
@@ -125,7 +125,7 @@ export default function LatestProjectsSection({
         </div>
         {!projects.length && (
           <p className="py-4 text-sm text-text-light">
-            No projects in this category yet.
+            {data.ui.emptyLabel}
           </p>
         )}
       </div>
@@ -159,20 +159,20 @@ export default function LatestProjectsSection({
               <div className="flex gap-2 [&_button]:grid [&_button]:size-9 [&_button]:place-items-center [&_button]:border [&_button]:border-border [&_button:hover]:bg-accent [&_button:hover]:text-on-accent">
                 <button
                   type="button"
-                  aria-label="Previous photo"
+                  aria-label={data.ui.previousLabel}
                   onClick={() => move(-1)}
                 >
                   <ArrowLeft size={16} />
                 </button>
                 <button
                   type="button"
-                  aria-label="Next photo"
+                  aria-label={data.ui.nextLabel}
                   onClick={() => move(1)}
                 >
                   <ArrowRight size={16} />
                 </button>
                 <form method="dialog">
-                  <button aria-label="Close project">
+                  <button aria-label={data.ui.closeLabel}>
                     <X size={16} />
                   </button>
                 </form>

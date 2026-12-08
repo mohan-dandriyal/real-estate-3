@@ -7,7 +7,19 @@ export interface MetadataData {
   }
 
 export interface HeaderData {
-    logo?: string;
+    ui: {
+      logoLinkLabel: string;
+      mainNavigationLabel: string;
+      submenuToggleLabel: string;
+      openMenuLabel: string;
+      closeMenuLabel: string;
+      siteMenuLabel: string;
+      exploreLabel: string;
+      navigationLabel: string;
+      servicesEyebrow: string;
+      servicesTitle: string;
+    };
+    logo: string;
     logoText: string;
     navigation: Array<{
       label: string;
@@ -35,6 +47,10 @@ export interface HeaderData {
   }
 
 export interface FooterData {
+    brandSuffix: string;
+    brandName: string;
+    contactUrl: string;
+    designCreditPrefix: string;
     description: string;
     company: Array<{
       label: string;
@@ -55,6 +71,7 @@ export interface FooterData {
       social: Array<{
         label: string;
         url: string;
+        icon: string;
       }>;
     };
     logo: string;
@@ -82,6 +99,7 @@ export interface NotFoundData {
   }
 
 export interface PageBannerData {
+    breadcrumbLabel: string;
     title: string;
     backgroundImage?: string;
     backgroundImageAlt: string;
@@ -107,6 +125,14 @@ export interface StatsData {
   }
 
 export interface HomeHeroData {
+    ui: {
+      carouselDescription: string;
+      carouselLabel: string;
+      eyebrow: string;
+      controlsLabel: string;
+      previousLabel: string;
+      nextLabel: string;
+    };
   slides: {
     title: string[];
     description: string;
@@ -169,12 +195,19 @@ export interface LatestProjectsData {
     imageAlt: string;
     lightboxImageAlt: string;
     ui: {
+      eyebrow: string;
+      emptyLabel: string;
+      enlargeLabel: string;
+      previousLabel: string;
+      nextLabel: string;
+      closeLabel: string;
       allTabLabel: string;
       itemsPerSlide: number;
     };
   }
 
 export interface HomeBlogData {
+    viewAllText: string;
     blogs: Array<{
       id: string;
       title: string;
@@ -201,6 +234,7 @@ export interface TestimonialData {
     gridTitle: string;
     gridDescription: string;
     ui: {
+      eyebrow: string;
       sectionTitle: string;
     };
   }
@@ -311,6 +345,7 @@ export interface BlogListingData {
       extraImage2Alt: string;
     }>;
     ui: {
+      paginationLabel: string;
       itemsPerPage: number;
       detailBasePath: string;
       byLabel: string;
@@ -428,6 +463,7 @@ export interface CareerIntroData {
   }
 
 export interface CareerFormData {
+    requiredMarker: string;
     personalInfoLabel: string;
     fullNameLabel: string;
     fullNamePlaceholder: string;
@@ -538,6 +574,8 @@ export interface EnquiryFeaturesData {
   }
 
 export interface EnquiryFormData {
+    requiredMarker: string;
+    messageCountFormat: string;
     successMessage: string;
     title: string;
     subtitle: string;
@@ -598,6 +636,13 @@ export interface GalleryData {
       image: string;
     }>;
     ui: {
+      enlargeLabel: string;
+      selectionLabel: string;
+      previousPhotoLabel: string;
+      nextPhotoLabel: string;
+      previousFullscreenLabel: string;
+      nextFullscreenLabel: string;
+      closeGalleryLabel: string;
       fullscreenAlt: string;
       previousLabel: string;
       nextLabel: string;
@@ -616,6 +661,7 @@ export interface PackageData {
       features: string[];
     }>;
     ui: {
+      priceFormat: string;
       periodSuffix: string;
       subtitle: string;
       title: string;
@@ -648,6 +694,7 @@ export interface PartnersGridData {
   }
 
 export interface LegalVariant {
+    contentsLabel: string;
     content: string;
     terms: Array<{
       title: string;
@@ -674,6 +721,11 @@ export interface PropertyCatalogData {
       monthlyPayment: string;
     }>;
     ui: {
+      singularLabel: string;
+      pluralLabel: string;
+      clearFiltersLabel: string;
+      emptyLabel: string;
+      paginationLabel: string;
       priceLabel: string;
       ratingLabel: string;
       itemsPerPage: number;
@@ -688,6 +740,8 @@ export interface PropertyCatalogData {
   }
 
 export interface PropertySearchData {
+    allLocationsLabel: string;
+    searchButtonLabel: string;
     searchLabel: string;
     searchPlaceholder: string;
     categoryLabel: string;
@@ -698,6 +752,8 @@ export interface PropertySearchData {
   }
 
 export interface PropertyDetailContentData {
+    mapTitle: string;
+    galleryPhotoLabel: string;
     sqftSuffix: string;
     bedsLabel: string;
     bathsLabel: string;
@@ -705,6 +761,7 @@ export interface PropertyDetailContentData {
   }
 
 export interface PropertyDetailHeroData {
+    breadcrumbLabel: string;
     detailLabel: string;
     homeLabel: string;
     homeUrl: string;
@@ -732,6 +789,9 @@ export interface QuoteHeaderData {
   }
 
 export interface QuoteFormData {
+    requiredMarker: string;
+    messageMaxLength: number;
+    messageCountFormat: string;
     successMessage: string;
     projectInformationLabel: string;
     projectTypeLabel: string;
@@ -816,6 +876,7 @@ export interface ServiceListingData {
     }>;
     title: string;
     ui: {
+      eyebrow: string;
       detailBasePath: string;
     };
   }

@@ -162,7 +162,19 @@
               "url": "/services/home-office"
             }
           ],
-          "logoUrl": "/"
+          "logoUrl": "/",
+          "ui": {
+            "logoLinkLabel": "Associates Property home",
+            "mainNavigationLabel": "Main navigation",
+            "submenuToggleLabel": "Toggle {label} submenu",
+            "openMenuLabel": "Open menu",
+            "closeMenuLabel": "Close menu",
+            "siteMenuLabel": "Site menu",
+            "exploreLabel": "Explore",
+            "navigationLabel": "Navigation",
+            "servicesEyebrow": "What We Offer",
+            "servicesTitle": "Explore Our Services"
+          }
         }
       }
     },
@@ -242,16 +254,29 @@
             "email": "info@xyz.com",
             "social": [
               {
-                "label": "f",
-                "url": "#"
+                "label": "Facebook",
+                "url": "https://www.facebook.com/",
+                "icon": "facebook"
               },
               {
-                "label": "X",
-                "url": "#"
+                "label": "Instagram",
+                "url": "https://www.instagram.com/",
+                "icon": "instagram"
               },
               {
-                "label": "O",
-                "url": "#"
+                "label": "LinkedIn",
+                "url": "https://www.linkedin.com/",
+                "icon": "linkedin"
+              },
+              {
+                "label": "YouTube",
+                "url": "https://www.youtube.com/",
+                "icon": "youtube"
+              },
+              {
+                "label": "Twitter / X",
+                "url": "https://x.com/",
+                "icon": "twitter"
               }
             ]
           },
@@ -285,7 +310,11 @@
             "explore": "Explore",
             "contact": "Contact"
           },
-          "logoUrl": "/"
+          "logoUrl": "/",
+          "brandName": "Associates",
+          "contactUrl": "/contact",
+          "designCreditPrefix": " | Designed by ",
+          "brandSuffix": "."
         }
       }
     },
@@ -1015,7 +1044,15 @@
                 }
               ],
               "secondaryBtnText": "Explore our properties",
-              "secondaryBtnLink": "#latest-projects"
+              "secondaryBtnLink": "#latest-projects",
+              "ui": {
+                "carouselDescription": "carousel",
+                "carouselLabel": "Featured spaces",
+                "eyebrow": "Residential design & renovation",
+                "controlsLabel": "Slideshow controls",
+                "previousLabel": "Previous slide",
+                "nextLabel": "Next slide"
+              }
             }
           }
         },
@@ -1224,7 +1261,13 @@
               "lightboxImageAlt": "Fullscreen Project",
               "ui": {
                 "allTabLabel": "ALL",
-                "itemsPerSlide": 6
+                "itemsPerSlide": 6,
+                "eyebrow": "Portfolio",
+                "emptyLabel": "No projects in this category yet.",
+                "enlargeLabel": "Enlarge {title}",
+                "previousLabel": "Previous photo",
+                "nextLabel": "Next photo",
+                "closeLabel": "Close project"
               }
             }
           }
@@ -1321,7 +1364,8 @@
               "gridTitle": "What Our Clients Say",
               "gridDescription": "Sample client experiences covering property searches, purchases and investment guidance.",
               "ui": {
-                "sectionTitle": "What our clients say"
+                "sectionTitle": "What our clients say",
+                "eyebrow": "From our clients"
               }
             }
           }
@@ -1460,7 +1504,8 @@
               "subtitle": "Latest News",
               "title": "Our Latest Blogs",
               "readMoreText": "Read More",
-              "detailBasePath": "/blogs"
+              "detailBasePath": "/blogs",
+              "viewAllText": "View all"
             }
           }
         },
@@ -1740,7 +1785,8 @@
                 "byLabel": "By",
                 "readMoreText": "READ MORE +",
                 "commentsLabel": "Comments",
-                "nextPageLabel": "»"
+                "nextPageLabel": "»",
+                "paginationLabel": "Journal pages"
               }
             }
           }
@@ -1929,7 +1975,12 @@
                 "bathsSuffix": "Baths",
                 "ratingStars": "★★★★★",
                 "ratingText": "5.0(30)",
-                "nextPageLabel": "»"
+                "nextPageLabel": "»",
+                "singularLabel": "property",
+                "pluralLabel": "properties",
+                "clearFiltersLabel": "Clear filters",
+                "emptyLabel": "No properties match your search.",
+                "paginationLabel": "Property pages"
               }
             }
           }
@@ -2035,7 +2086,8 @@
               "coverLetterPlaceholder": "Write a few lines about yourself and why you are a good fit for this role...",
               "submitButtonText": "Submit Application",
               "submittingText": "Submitting...",
-              "successMessage": "Application submitted successfully!"
+              "successMessage": "Application submitted successfully! We will review your profile and get back to you.",
+              "requiredMarker": "*"
             }
           }
         },
@@ -2122,7 +2174,8 @@
                   "desc": "You can set your browser to refuse all or some browser cookies, or to alert you when websites set or access cookies. If you disable or refuse cookies, please note that some parts of this website may become inaccessible or not function properly."
                 }
               ],
-              "introText": "This Cookie Policy explains how we use cookies and similar technologies to improve your browsing experience and understand how our website is used."
+              "introText": "This Cookie Policy explains how we use cookies and similar technologies to improve your browsing experience and understand how our website is used.",
+              "contentsLabel": "On this page"
             },
             "RealEstateDisclaimerContent1": {
               "content": "",
@@ -2136,7 +2189,8 @@
                   "desc": "From our website, you can visit other websites by following hyperlinks to such external sites. While we strive to provide only quality links to useful and ethical websites, we have no control over the content and nature of these sites."
                 }
               ],
-              "introText": "The information provided on this website is for general informational purposes only. Please review this disclaimer to understand the limitations of our responsibility and liability."
+              "introText": "The information provided on this website is for general informational purposes only. Please review this disclaimer to understand the limitations of our responsibility and liability.",
+              "contentsLabel": "On this page"
             },
             "RealEstatePrivacyContent1": {
               "content": "",
@@ -2154,7 +2208,8 @@
                   "desc": "We adopt appropriate data collection, storage and processing practices and security measures to protect against unauthorized access, alteration, disclosure or destruction of your personal information, username, password, transaction information and data stored on our Site."
                 }
               ],
-              "introText": "Your privacy is important to us. This Privacy Policy explains how we collect, use, protect, and handle your personal information when you use our website and services."
+              "introText": "Your privacy is important to us. This Privacy Policy explains how we collect, use, protect, and handle your personal information when you use our website and services.",
+              "contentsLabel": "On this page"
             },
             "RealEstateRefundContent1": {
               "content": "",
@@ -2172,7 +2227,8 @@
                   "desc": "If you are approved, then your refund will be processed, and a credit will automatically be applied to your credit card or original method of payment, within a certain amount of days."
                 }
               ],
-              "introText": "We want you to be completely satisfied with our services. This Refund Policy outlines the terms under which refunds are provided and the process for requesting one."
+              "introText": "We want you to be completely satisfied with our services. This Refund Policy outlines the terms under which refunds are provided and the process for requesting one.",
+              "contentsLabel": "On this page"
             },
             "RealEstateTermsContent1": {
               "content": "",
@@ -2210,7 +2266,8 @@
                   "desc": "These Terms & Conditions shall be governed by and construed in accordance with the laws of the United States, without regard to its conflict of law provisions."
                 }
               ],
-              "introText": "Please read these terms and conditions carefully before using our website and services."
+              "introText": "Please read these terms and conditions carefully before using our website and services.",
+              "contentsLabel": "On this page"
             }
           }
         },
@@ -2268,7 +2325,14 @@
                 "closeLabel": "Close",
                 "subtitle": "OUR WORK",
                 "title": "Explore Our Recent Projects",
-                "description": "Discover how we bring bold ideas to life with precision, creativity, and uncompromising quality."
+                "description": "Discover how we bring bold ideas to life with precision, creativity, and uncompromising quality.",
+                "enlargeLabel": "Enlarge gallery photo",
+                "selectionLabel": "Choose a gallery photo",
+                "previousPhotoLabel": "Previous photo",
+                "nextPhotoLabel": "Next photo",
+                "previousFullscreenLabel": "Previous fullscreen photo",
+                "nextFullscreenLabel": "Next fullscreen photo",
+                "closeGalleryLabel": "Close gallery"
               }
             }
           }
@@ -2689,7 +2753,8 @@
               ],
               "title": "Our Services",
               "ui": {
-                "detailBasePath": "/services"
+                "detailBasePath": "/services",
+                "eyebrow": "What we build"
               }
             }
           }
@@ -3005,7 +3070,8 @@
                 "subtitle": "Pricing Package",
                 "title": "Our Real Estate Service Packages",
                 "chooseText": "CHOOSE PACKAGE",
-                "chooseUrl": "/contact"
+                "chooseUrl": "/contact",
+                "priceFormat": "${price}.00"
               }
             }
           }
@@ -3039,7 +3105,11 @@
               "ui": {
                 "subtitle": "OUR PARTNERS",
                 "title": "Building Strong Partnerships for Better Living",
-                "description": "We collaborate with industry-leading organizations and trusted brands to deliver excellence in real estate."
+                "description": "We collaborate with industry-leading organizations and trusted brands to deliver excellence in real estate.",
+                "contactTitle": "Work with us",
+                "contactDescription": "Tell us about your organization and how you would like to collaborate.",
+                "contactLabel": "Contact us",
+                "contactUrl": "/contact"
               }
             }
           }
@@ -3182,7 +3252,10 @@
               "projectDescriptionPlaceholder": "Describe your project, requirements, and any specific needs...",
               "submitButtonText": "SUBMIT REQUEST",
               "submittingText": "SUBMITTING...",
-              "securityDisclaimer": "Your information is 100% secure and will not be shared."
+              "securityDisclaimer": "Your information is 100% secure and will not be shared.",
+              "requiredMarker": "*",
+              "messageMaxLength": 500,
+              "messageCountFormat": "{count}/{limit}"
             }
           }
         },
@@ -3216,7 +3289,9 @@
               "messagePlaceholder": "Write your message here...",
               "submitButtonText": "SEND ENQUIRY",
               "submittingText": "SENDING...",
-              "messageMaxLength": 500
+              "messageMaxLength": 500,
+              "requiredMarker": "*",
+              "messageCountFormat": "{count}/{limit}"
             }
           }
         },
@@ -3234,7 +3309,8 @@
                 {
                   "label": "About Us"
                 }
-              ]
+              ],
+              "breadcrumbLabel": "Breadcrumb"
             },
             "RealEstateAwardsPageBanner1": {
               "title": "Our Awards",
@@ -3248,7 +3324,8 @@
                   "label": "Our Awards"
                 }
               ],
-              "backgroundImage": "/images/real-estate/banners/awards.webp"
+              "backgroundImage": "/images/real-estate/banners/awards.webp",
+              "breadcrumbLabel": "Breadcrumb"
             },
             "RealEstateBlogPageBanner1": {
               "title": "The Property Journal",
@@ -3262,7 +3339,8 @@
                 {
                   "label": "The Property Journal"
                 }
-              ]
+              ],
+              "breadcrumbLabel": "Breadcrumb"
             },
             "RealEstateBuyPropertyPageBanner1": {
               "title": "Properties",
@@ -3275,7 +3353,8 @@
                 {
                   "label": "Properties"
                 }
-              ]
+              ],
+              "breadcrumbLabel": "Breadcrumb"
             },
             "RealEstateCareersPageBanner1": {
               "title": "Careers",
@@ -3289,7 +3368,8 @@
                   "label": "Careers"
                 }
               ],
-              "backgroundImage": "/images/real-estate/banners/careers.webp"
+              "backgroundImage": "/images/real-estate/banners/careers.webp",
+              "breadcrumbLabel": "Breadcrumb"
             },
             "RealEstateCommunityPageBanner1": {
               "title": "Community",
@@ -3302,7 +3382,8 @@
                 {
                   "label": "Community"
                 }
-              ]
+              ],
+              "breadcrumbLabel": "Breadcrumb"
             },
             "RealEstateContactPageBanner1": {
               "title": "Contact Us",
@@ -3316,7 +3397,8 @@
                   "label": "Contact Us"
                 }
               ],
-              "backgroundImage": "/images/real-estate/banners/contact.webp"
+              "backgroundImage": "/images/real-estate/banners/contact.webp",
+              "breadcrumbLabel": "Breadcrumb"
             },
             "RealEstateCookiePolicyPageBanner1": {
               "title": "Cookie Policy",
@@ -3330,7 +3412,8 @@
                   "label": "Cookie Policy"
                 }
               ],
-              "backgroundImage": "/images/real-estate/banners/cookies.webp"
+              "backgroundImage": "/images/real-estate/banners/cookies.webp",
+              "breadcrumbLabel": "Breadcrumb"
             },
             "RealEstateDisclaimerPageBanner1": {
               "title": "Disclaimer",
@@ -3344,7 +3427,8 @@
                   "label": "Disclaimer"
                 }
               ],
-              "backgroundImage": "/images/real-estate/banners/disclaimer.webp"
+              "backgroundImage": "/images/real-estate/banners/disclaimer.webp",
+              "breadcrumbLabel": "Breadcrumb"
             },
             "RealEstateGalleryPageBanner1": {
               "title": "Our Gallery",
@@ -3358,7 +3442,8 @@
                 {
                   "label": "Our Gallery"
                 }
-              ]
+              ],
+              "breadcrumbLabel": "Breadcrumb"
             },
             "RealEstateMissionPageBanner1": {
               "title": "About Us",
@@ -3371,7 +3456,8 @@
                 {
                   "label": "About Us"
                 }
-              ]
+              ],
+              "breadcrumbLabel": "Breadcrumb"
             },
             "RealEstateProjectsPageBanner1": {
               "title": "Our Gallery",
@@ -3384,7 +3470,8 @@
                 {
                   "label": "Our Gallery"
                 }
-              ]
+              ],
+              "breadcrumbLabel": "Breadcrumb"
             },
             "RealEstatePropertiesPageBanner1": {
               "title": "Properties",
@@ -3398,7 +3485,8 @@
                 {
                   "label": "Properties"
                 }
-              ]
+              ],
+              "breadcrumbLabel": "Breadcrumb"
             },
             "RealEstatePrivacyPageBanner1": {
               "title": "Privacy Policy",
@@ -3412,7 +3500,8 @@
                   "label": "Privacy Policy"
                 }
               ],
-              "backgroundImage": "/images/real-estate/banners/privacy.webp"
+              "backgroundImage": "/images/real-estate/banners/privacy.webp",
+              "breadcrumbLabel": "Breadcrumb"
             },
             "RealEstateRefundPolicyPageBanner1": {
               "title": "Refund Policy",
@@ -3426,7 +3515,8 @@
                   "label": "Refund Policy"
                 }
               ],
-              "backgroundImage": "/images/real-estate/banners/refunds.webp"
+              "backgroundImage": "/images/real-estate/banners/refunds.webp",
+              "breadcrumbLabel": "Breadcrumb"
             },
             "RealEstateRentPageBanner1": {
               "title": "Rent",
@@ -3439,7 +3529,8 @@
                 {
                   "label": "Rent"
                 }
-              ]
+              ],
+              "breadcrumbLabel": "Breadcrumb"
             },
             "RealEstateServicesPageBanner1": {
               "title": "Our Services",
@@ -3453,7 +3544,8 @@
                 {
                   "label": "Our Services"
                 }
-              ]
+              ],
+              "breadcrumbLabel": "Breadcrumb"
             },
             "RealEstateSitemapPageBanner1": {
               "title": "Sitemap",
@@ -3467,7 +3559,8 @@
                   "label": "Sitemap"
                 }
               ],
-              "backgroundImage": "/images/real-estate/banners/sitemap.webp"
+              "backgroundImage": "/images/real-estate/banners/sitemap.webp",
+              "breadcrumbLabel": "Breadcrumb"
             },
             "RealEstateTermsPageBanner1": {
               "title": "Terms & Conditions",
@@ -3481,7 +3574,8 @@
                   "label": "Terms & Conditions"
                 }
               ],
-              "backgroundImage": "/images/real-estate/banners/terms.webp"
+              "backgroundImage": "/images/real-estate/banners/terms.webp",
+              "breadcrumbLabel": "Breadcrumb"
             },
             "RealEstateTeamsPageBanner1": {
               "title": "Our Team",
@@ -3495,7 +3589,8 @@
                   "label": "Our Team"
                 }
               ],
-              "backgroundImage": "/images/real-estate/banners/teams.webp"
+              "backgroundImage": "/images/real-estate/banners/teams.webp",
+              "breadcrumbLabel": "Breadcrumb"
             },
             "RealEstateTeamDetailPageBanner1": {
               "title": "Team Member",
@@ -3509,7 +3604,8 @@
                   "label": "Team Member",
                   "url": "/teams"
                 }
-              ]
+              ],
+              "breadcrumbLabel": "Breadcrumb"
             },
             "RealEstatePackagePageBanner1": {
               "title": "Real Estate Service Packages",
@@ -3523,7 +3619,8 @@
                   "label": "Real Estate Service Packages"
                 }
               ],
-              "backgroundImage": "/images/real-estate/banners/packages.webp"
+              "backgroundImage": "/images/real-estate/banners/packages.webp",
+              "breadcrumbLabel": "Breadcrumb"
             },
             "RealEstatePartnersPageBanner1": {
               "title": "Our Partners",
@@ -3537,7 +3634,8 @@
                 {
                   "label": "Our Partners"
                 }
-              ]
+              ],
+              "breadcrumbLabel": "Breadcrumb"
             },
             "RealEstateFaqPageBanner1": {
               "title": "Property FAQs",
@@ -3551,7 +3649,8 @@
                   "label": "Property FAQs"
                 }
               ],
-              "backgroundImage": "/images/real-estate/banners/faq.webp"
+              "backgroundImage": "/images/real-estate/banners/faq.webp",
+              "breadcrumbLabel": "Breadcrumb"
             },
             "RealEstateBrochurePageBanner1": {
               "title": "Our Brochures",
@@ -3565,7 +3664,8 @@
                   "label": "Our Brochures"
                 }
               ],
-              "backgroundImage": "/images/real-estate/banners/brochures.webp"
+              "backgroundImage": "/images/real-estate/banners/brochures.webp",
+              "breadcrumbLabel": "Breadcrumb"
             },
             "RealEstateQuotePageBanner1": {
               "title": "Request a Property Consultation",
@@ -3579,7 +3679,8 @@
                   "label": "Request a Property Consultation"
                 }
               ],
-              "backgroundImage": "/images/real-estate/banners/consultation.webp"
+              "backgroundImage": "/images/real-estate/banners/consultation.webp",
+              "breadcrumbLabel": "Breadcrumb"
             },
             "RealEstateEnquiryPageBanner1": {
               "title": "Property Enquiries",
@@ -3593,7 +3694,8 @@
                   "label": "Property Enquiries"
                 }
               ],
-              "backgroundImage": "/images/real-estate/banners/enquiries.webp"
+              "backgroundImage": "/images/real-estate/banners/enquiries.webp",
+              "breadcrumbLabel": "Breadcrumb"
             },
             "RealEstateTestimonialPageBanner1": {
               "title": "Client Experiences",
@@ -3607,7 +3709,8 @@
                   "label": "Client Experiences"
                 }
               ],
-              "backgroundImage": "/images/real-estate/banners/testimonials.webp"
+              "backgroundImage": "/images/real-estate/banners/testimonials.webp",
+              "breadcrumbLabel": "Breadcrumb"
             },
             "RealEstateBlogDetailPageBanner1": {
               "title": "Property Journal",
@@ -3624,7 +3727,8 @@
                 {
                   "label": "Property Journal"
                 }
-              ]
+              ],
+              "breadcrumbLabel": "Breadcrumb"
             },
             "RealEstateCareerDetailPageBanner1": {
               "title": "Apply Now",
@@ -3641,7 +3745,8 @@
                 {
                   "label": "Apply Now"
                 }
-              ]
+              ],
+              "breadcrumbLabel": "Breadcrumb"
             },
             "RealEstateServiceDetailPageBanner1": {
               "title": "Service Details",
@@ -3655,7 +3760,8 @@
                   "label": "Services",
                   "url": "/services"
                 }
-              ]
+              ],
+              "breadcrumbLabel": "Breadcrumb"
             },
             "RealEstateBlogCategoryPageBanner1": {
               "title": "The Property Journal",
@@ -3669,7 +3775,8 @@
                   "label": "The Property Journal",
                   "url": "/blogs"
                 }
-              ]
+              ],
+              "breadcrumbLabel": "Breadcrumb"
             },
             "RealEstateBookPageBanner1": {
               "title": "Property Enquiries",
@@ -3683,7 +3790,8 @@
                   "label": "Property Enquiries"
                 }
               ],
-              "backgroundImage": "/images/real-estate/banners/booking.webp"
+              "backgroundImage": "/images/real-estate/banners/booking.webp",
+              "breadcrumbLabel": "Breadcrumb"
             }
           }
         },
@@ -3828,7 +3936,9 @@
                 "New York",
                 "Los Angeles"
               ],
-              "buttonText": "Apply Now"
+              "buttonText": "Apply Now",
+              "allLocationsLabel": "All locations",
+              "searchButtonLabel": "Search"
             }
           }
         },
@@ -4040,7 +4150,9 @@
               "sqftSuffix": "sqf",
               "bedsLabel": "Beds",
               "bathsLabel": "Baths",
-              "mapFallbackLabel": "Property location"
+              "mapFallbackLabel": "Property location",
+              "mapTitle": "Map of {address}",
+              "galleryPhotoLabel": "{title} gallery photo {number}"
             }
           }
         },
@@ -4110,7 +4222,8 @@
               "homeLabel": "Home",
               "homeUrl": "/",
               "propertyDetailLabel": "Property Detail",
-              "titlePrefix": "Property"
+              "titlePrefix": "Property",
+              "breadcrumbLabel": "Breadcrumb"
             }
           }
         }

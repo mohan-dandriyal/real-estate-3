@@ -12,6 +12,7 @@ export default function PropertyDetailHeroSection({
     <PageBanner
       data={{
         title: property.title,
+        breadcrumbLabel: data.breadcrumbLabel,
         backgroundImage: property.image,
         backgroundImageAlt: "",
         breadcrumbs: [

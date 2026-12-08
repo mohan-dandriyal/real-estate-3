@@ -37,7 +37,7 @@ export default function PackageListSection({ data }: { data: PackageData }) {
 
                   <div className="pkg-price-wrap mb-6 flex flex-wrap items-baseline gap-2 border-b border-border pb-4">
                     <span className="pkg-price font-heading text-[clamp(2.25rem,4vw,3.25rem)] font-medium leading-none">
-                      ${pkg.price}.00
+                      {data.ui.priceFormat.replace("{price}", String(pkg.price))}
                     </span>
                     <span
                       className={`pkg-period [font-size:0.9rem] ${pkg.recommended ? "pkg-period-recommended [color:var(--color-text-light)]" : "pkg-period-normal [color:var(--color-text-light)]"}`}
